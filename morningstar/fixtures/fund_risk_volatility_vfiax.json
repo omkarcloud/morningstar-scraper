@@ -1,0 +1,136 @@
+{
+ "fundName": "Vanguard 500 Index Admiral",
+ "categoryName": "Large Blend",
+ "indexName": "Morningstar US Large Cap TR USD",
+ "calculationBenchmark": "Morningstar US Total Market TR USD",
+ "extendedPerformanceData": {
+  "ePUsedFor1YearFlag": false,
+  "ePUsedFor3YearFlag": false,
+  "ePUsedFor5YearFlag": false,
+  "ePUsedFor10YearFlag": false,
+  "ePUsedFor15YearFlag": false
+ },
+ "fundRiskVolatility": {
+  "primaryIndexNameNew": "Morningstar US Total Market TR USD",
+  "bestFitIndexName": "S&P 500 (TR) (1970)",
+  "bestFitAlphaFor3Year": -0.043,
+  "bestFitBetaFor3Year": 1.0,
+  "bestFitRSquaredFor3Year": 100.0,
+  "endDate": "2026-11-30T06:00:00.000",
+  "for1Year": {
+   "alpha": -0.281,
+   "beta": 1.016,
+   "rSquared": 99.49,
+   "standardDeviation": 13.885,
+   "sharpeRatio": 0.368
+  },
+  "for3Year": {
+   "alpha": 0.497,
+   "beta": 0.972,
+   "rSquared": 99.007,
+   "standardDeviation": 11.827,
+   "sharpeRatio": 1.135
+  },
+  "for5Year": {
+   "alpha": 0.862,
+   "beta": 0.979,
+   "rSquared": 99.307,
+   "standardDeviation": 15.527,
+   "sharpeRatio": 0.522
+  },
+  "for10Year": {
+   "alpha": 0.804,
+   "beta": 0.969,
+   "rSquared": 99.274,
+   "standardDeviation": 15.387,
+   "sharpeRatio": 0.801
+  },
+  "for15Year": {
+   "alpha": 0.682,
+   "beta": 0.969,
+   "rSquared": 99.187,
+   "standardDeviation": 13.884,
+   "sharpeRatio": 0.926
+  },
+  "forLongestTenure": null
+ },
+ "categoryRiskVolatility": {
+  "endDate": "2026-11-30T06:00:00.000",
+  "for1Year": {
+   "alpha": -0.418,
+   "beta": 0.925,
+   "rSquared": 81.559,
+   "standardDeviation": 14.267,
+   "sharpeRatio": 0.323
+  },
+  "for3Year": {
+   "alpha": -0.638,
+   "beta": 0.936,
+   "rSquared": 85.712,
+   "standardDeviation": 12.35,
+   "sharpeRatio": 0.963
+  },
+  "for5Year": {
+   "alpha": -0.18,
+   "beta": 0.94,
+   "rSquared": 91.13,
+   "standardDeviation": 15.582,
+   "sharpeRatio": 0.435
+  },
+  "for10Year": {
+   "alpha": -0.176,
+   "beta": 0.951,
+   "rSquared": 93.49,
+   "standardDeviation": 15.563,
+   "sharpeRatio": 0.716
+  },
+  "for15Year": {
+   "alpha": -0.348,
+   "beta": 0.965,
+   "rSquared": 94.175,
+   "standardDeviation": 14.198,
+   "sharpeRatio": 0.832
+  },
+  "forLongestTenure": null
+ },
+ "indexRiskVolatility": {
+  "endDate": "2026-11-30T06:00:00.000",
+  "for1Year": {
+   "alpha": null,
+   "beta": null,
+   "rSquared": null,
+   "standardDeviation": 13.997,
+   "sharpeRatio": 0.351
+  },
+  "for3Year": {
+   "alpha": null,
+   "beta": null,
+   "rSquared": null,
+   "standardDeviation": 11.983,
+   "sharpeRatio": 1.132
+  },
+  "for5Year": {
+   "alpha": null,
+   "beta": null,
+   "rSquared": null,
+   "standardDeviation": 15.673,
+   "sharpeRatio": 0.502
+  },
+  "for10Year": {
+   "alpha": null,
+   "beta": null,
+   "rSquared": null,
+   "standardDeviation": 15.561,
+   "sharpeRatio": 0.796
+  },
+  "for15Year": {
+   "alpha": null,
+   "beta": null,
+   "rSquared": null,
+   "standardDeviation": 14.026,
+   "sharpeRatio": 0.918
+  },
+  "forLongestTenure": null
+ },
+ "cur": "USD"
+}

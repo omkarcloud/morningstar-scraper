@@ -1,0 +1,213 @@
+{
+ "userType": "Free",
+ "baseCurrency": "USD",
+ "domicileCountryId": "USA",
+ "asOfDate": "2026-12-10T00:00:00.000",
+ "startDate": "2016-01-01T00:00:00.000",
+ "categoryName": "US Fund Large Blend",
+ "indexName": "Morningstar US Large Cap TR USD",
+ "table": {
+  "columnDefs": [
+   "2016",
+   "2017",
+   "2018",
+   "2019",
+   "2020",
+   "2021",
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "YTD"
+  ],
+  "growth10KReturnData": [
+   {
+    "label": "fund",
+    "endDate": "2026-12-08T00:00:00.000",
+    "datum": [
+     "11.92625",
+     "21.78581",
+     "-4.42758",
+     "31.45596",
+     "18.36619",
+     "28.66467",
+     "-18.14969",
+     "26.23901",
+     "24.96727",
+     "17.82873",
+     "7.13665"
+    ],
+    "epFlag": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   {
+    "label": "category",
+    "endDate": "2026-12-09T00:00:00.000",
+    "datum": [
+     "10.36891",
+     "20.43837",
+     "-6.26928",
+     "28.77649",
+     "15.82748",
+     "26.06759",
+     "-16.95545",
+     "22.31864",
+     "21.44601",
+     "15.54386",
+     null
+    ],
+    "epFlag": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   {
+    "label": "index",
+    "endDate": "2026-12-09T00:00:00.000",
+    "datum": [
+     "11.747",
+     "22.06869",
+     "-4.4425",
+     "31.43878",
+     "21.09101",
+     "27.06512",
+     "-19.6661",
+     "27.27535",
+     "25.15239",
+     "18.13757",
+     null
+    ],
+    "epFlag": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   {
+    "label": "percentileRank",
+    "endDate": "2026-12-08T00:00:00.000",
+    "datum": [
+     "27",
+     "29",
+     "27",
+     "24",
+     "38",
+     "23",
+     "52",
+     "27",
+     "24",
+     "25",
+     null
+    ],
+    "epFlag": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   {
+    "label": "fundNumber",
+    "endDate": "2026-12-08T00:00:00.000",
+    "datum": [
+     "1409",
+     "1396",
+     "1402",
+     "1387",
+     "1363",
+     "1382",
+     "1358",
+     "1430",
+     "1386",
+     "1314",
+     "1231"
+    ],
+    "epFlag": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   {
+    "label": "categoryName",
+    "endDate": null,
+    "datum": [
+     "US Fund Large Blend",
+     "US Fund Large Blend",
+     "US Fund Large Blend",
+     "US Fund Large Blend",
+     "US Fund Large Blend",
+     "US Fund Large Blend",
+     "US Fund Large Blend",
+     "US Fund Large Blend",
+     "US Fund Large Blend",
+     "US Fund Large Blend",
+     "US Fund Large Blend"
+    ],
+    "epFlag": []
+   },
+   {
+    "label": "categoryNameAbbr",
+    "endDate": null,
+    "datum": [
+     "LB",
+     "LB",
+     "LB",
+     "LB",
+     "LB",
+     "LB",
+     "LB",
+     "LB",
+     "LB",
+     "LB",
+     "LB"
+    ],
+    "epFlag": []
+   }
+  ]
+ },
+ "restructureDate": null
+}

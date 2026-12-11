@@ -1,0 +1,75 @@
+{
+ "feeLevelComparisonGroup": "Large Cap Institutional",
+ "currentYear": "2026",
+ "fundExpenseHistoryList": [
+  {
+   "annualReportDate": "2022-12-31T06:00:00.000",
+   "netExpenseRatio": 0.04,
+   "managementExpenseRatio": null
+  },
+  {
+   "annualReportDate": "2023-12-31T06:00:00.000",
+   "netExpenseRatio": 0.04,
+   "managementExpenseRatio": null
+  },
+  {
+   "annualReportDate": "2024-12-31T06:00:00.000",
+   "netExpenseRatio": 0.04,
+   "managementExpenseRatio": null
+  },
+  {
+   "annualReportDate": "2025-12-31T06:00:00.000",
+   "netExpenseRatio": 0.04,
+   "managementExpenseRatio": null
+  }
+ ],
+ "feeLevelMedianList": [
+  {
+   "date": "2022-12-31T06:00:00.000",
+   "median": 0.7
+  },
+  {
+   "date": "2023-12-31T06:00:00.000",
+   "median": 0.7
+  },
+  {
+   "date": "2024-12-31T06:00:00.000",
+   "median": 0.69
+  },
+  {
+   "date": "2025-12-31T06:00:00.000",
+   "median": 0.68
+  },
+  {
+   "date": "2026-11-30T06:00:00.000",
+   "median": 0.67
+  }
+ ],
+ "categoryExpenseAverageList": [
+  {
+   "year": "2026",
+   "categoryExpenseRatio": 0.864,
+   "categoryManagementExpenseRatio": null
+  },
+  {
+   "year": "2022",
+   "categoryExpenseRatio": 0.808,
+   "categoryManagementExpenseRatio": null
+  },
+  {
+   "year": "2023",
+   "categoryExpenseRatio": 0.819,
+   "categoryManagementExpenseRatio": null
+  },
+  {
+   "year": "2024",
+   "categoryExpenseRatio": 0.802,
+   "categoryManagementExpenseRatio": null
+  },
+  {
+   "year": "2025",
+   "categoryExpenseRatio": 0.802,
+   "categoryManagementExpenseRatio": null
+  }
+ ]
+}

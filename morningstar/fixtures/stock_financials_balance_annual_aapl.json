@@ -1,0 +1,2259 @@
+{
+ "_meta": {
+  "companyId": "0C00000ADA",
+  "statementType": "balance-sheet"
+ },
+ "columnDefs": [
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "2026"
+ ],
+ "filingIdList": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  "414768168",
+  "476593548",
+  "546303341",
+  "627518997",
+  "687687878"
+ ],
+ "rows": [
+  {
+   "label": "BalanceSheet",
+   "dataPointId": "IFBS000000",
+   "subLevel": [
+    {
+     "label": "Total Assets",
+     "dataPointId": "IFBS002270",
+     "datum": [
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      352755.0,
+      352583.0,
+      364980.0,
+      359241.0,
+      404548.0
+     ],
+     "subLevel": [
+      {
+       "label": "Total Current Assets",
+       "dataPointId": "IFBS000470",
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        135405.0,
+        143566.0,
+        152987.0,
+        147957.0,
+        173857.0
+       ],
+       "subLevel": [
+        {
+         "label": "Cash, Cash Equivalents and Short Term Investments",
+         "dataPointId": "IFBS000350",
+         "datum": [
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          48304.0,
+          61555.0,
+          65171.0,
+          54697.0,
+          56722.0
+         ],
+         "subLevel": [
+          {
+           "label": "Cash and Cash Equivalents",
+           "dataPointId": "IFBS000320",
+           "datum": [
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            23646.0,
+            29965.0,
+            29943.0,
+            35934.0,
+            36305.0
+           ],
+           "subLevel": [
+            {
+             "label": "Cash",
+             "dataPointId": "IFBS000300",
+             "collapsed": true,
+             "datum": [
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              18546.0,
+              28359.0,
+              27199.0,
+              28267.0,
+              32686.0
+             ]
+            },
+            {
+             "label": "Cash Equivalents",
+             "dataPointId": "IFBS000310",
+             "collapsed": true,
+             "datum": [
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              5100.0,
+              1606.0,
+              2744.0,
+              7667.0,
+              3619.0
+             ]
+            }
+           ]
+          },
+          {
+           "label": "Short Term Investments",
+           "dataPointId": "IFBS001690",
+           "datum": [
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            24658.0,
+            31590.0,
+            35228.0,
+            18763.0,
+            20417.0
+           ],
+           "subLevel": [
+            {
+             "label": "Other Short Term Investments",
+             "dataPointId": "IFBS002712",
+             "collapsed": true,
+             "datum": [
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              24658.0,
+              31590.0,
+              35228.0,
+              18763.0,
+              20417.0
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "label": "Inventories",
+         "dataPointId": "IFBS001130",
+         "datum": [
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          4946.0,
+          6331.0,
+          7286.0,
+          5718.0,
+          14541.0
+         ],
+         "subLevel": [
+          {
+           "label": "Finished Goods and Merchandise",
+           "dataPointId": "IFBS000890",
+           "collapsed": true,
+           "datum": [
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            null,
+            null,
+            null,
+            null,
+            4094.0
+           ]
+          }
+         ]
+        },
+        {
+         "label": "Trade and Other Receivables, Current",
+         "dataPointId": "IFBS200660",
+         "datum": [
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          60932.0,
+          60985.0,
+          66243.0,
+          72957.0,
+          83713.0
+         ],
+         "subLevel": [
+          {
+           "label": "Trade/Accounts Receivable, Current",
+           "dataPointId": "IFBS000020",
+           "datum": [
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            28184.0,
+            29508.0,
+            33410.0,
+            39777.0,
+            43817.0
+           ],
+           "subLevel": [
+            {
+             "label": "Gross Trade/Accounts Receivable, Current",
+             "dataPointId": "IFBS000030",
+             "collapsed": true,
+             "datum": [
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              null,
+              null,
+              null,
+              null,
+              null
+             ]
+            },
+            {
+             "label": "Allowance/Adjustments for Trade/Accounts Receivable, Current",
+             "dataPointId": "IFBS000160",
+             "collapsed": true,
+             "datum": [
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              null,
+              null,
+              null,
+              null,
+              null
+             ]
+            }
+           ]
+          },
+          {
+           "label": "Other Receivables, Current",
+           "dataPointId": "IFBS001680",
+           "collapsed": true,
+           "datum": [
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            32748.0,
+            31477.0,
+            32833.0,
+            33180.0,
+            39896.0
+           ]
+          }
+         ]
+        },
+        {
+         "label": "Other Current Assets",
+         "dataPointId": "IFBS001550",
+         "collapsed": true,
+         "datum": [
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          21223.0,
+          14695.0,
+          14287.0,
+          14585.0,
+          18881.0
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Total Non-Current Assets",
+       "dataPointId": "IFBS002330",
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        217350.0,
+        209017.0,
+        211993.0,
+        211284.0,
+        230691.0
+       ],
+       "subLevel": [
+        {
+         "label": "Net Property, Plant and Equipment",
+         "dataPointId": "IFBS001450",
+         "datum": [
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          52534.0,
+          43715.0,
+          45680.0,
+          49834.0,
+          52084.0
+         ],
+         "subLevel": [
+          {
+           "label": "Gross Property, Plant and Equipment",
+           "dataPointId": "IFBS001050",
+           "datum": [
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            124874.0,
+            114599.0,
+            119128.0,
+            125848.0,
+            129935.0
+           ],
+           "subLevel": [
+            {
+             "label": "Properties",
+             "dataPointId": "IFBS001880",
+             "datum": [
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              33397.0,
+              36285.0,
+              38923.0,
+              42428.0,
+              45556.0
+             ],
+             "subLevel": [
+              {
+               "label": "Land and Improvements",
+               "dataPointId": "IFBS001200",
+               "collapsed": true,
+               "datum": [
+                "_PO_",
+                "_PO_",
+                "_PO_",
+                "_PO_",
+                "_PO_",
+                22126.0,
+                23446.0,
+                24690.0,
+                27337.0,
+                29413.0
+               ]
+              },
+              {
+               "label": "Leasehold and Improvements",
+               "dataPointId": "IFBS002670",
+               "collapsed": true,
+               "datum": [
+                "_PO_",
+                "_PO_",
+                "_PO_",
+                "_PO_",
+                "_PO_",
+                11271.0,
+                12839.0,
+                14233.0,
+                15091.0,
+                16143.0
+               ]
+              }
+             ]
+            },
+            {
+             "label": "Machinery, Furniture and Equipment",
+             "dataPointId": "IFBS001340",
+             "datum": [
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              81060.0,
+              78314.0,
+              80205.0,
+              83420.0,
+              84379.0
+             ],
+             "subLevel": [
+              {
+               "label": "Plant and Machinery",
+               "dataPointId": "IFBS002718",
+               "collapsed": true,
+               "datum": [
+                "_PO_",
+                "_PO_",
+                "_PO_",
+                "_PO_",
+                "_PO_",
+                81060.0,
+                78314.0,
+                80205.0,
+                83420.0,
+                84379.0
+               ]
+              }
+             ]
+            },
+            {
+             "label": "Leased Property, Plant and Equipment",
+             "dataPointId": "IFBS002838",
+             "collapsed": true,
+             "datum": [
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              10417.0,
+              null,
+              null,
+              null,
+              null
+             ]
+            }
+           ]
+          },
+          {
+           "label": "Accumulated Depreciation and Impairment",
+           "dataPointId": "IFBS002567",
+           "collapsed": true,
+           "datum": [
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            -72340.0,
+            -70884.0,
+            -73448.0,
+            -76014.0,
+            -77851.0
+           ],
+           "subLevel": [
+            {
+             "label": "Accumulated Depreciation",
+             "dataPointId": "IFBS000090",
+             "datum": [
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              -72340.0,
+              -70884.0,
+              -73448.0,
+              -76014.0,
+              -77851.0
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "label": "Net Intangible Assets",
+         "dataPointId": "IFBS001020",
+         "datum": [
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          null,
+          null,
+          null,
+          null,
+          20278.0
+         ],
+         "subLevel": [
+          {
+           "label": "Gross Goodwill and Other Intangible Assets",
+           "dataPointId": "IFBS002655",
+           "datum": [
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            null,
+            null,
+            null,
+            null,
+            null
+           ],
+           "subLevel": [
+            {
+             "label": "Goodwill",
+             "dataPointId": "IFBS001010",
+             "collapsed": true,
+             "datum": [
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              null,
+              null,
+              null,
+              null,
+              null
+             ]
+            },
+            {
+             "label": "Intangibles other than Goodwill",
+             "dataPointId": "IFBS003302",
+             "datum": [
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              null,
+              null,
+              null,
+              null,
+              null
+             ],
+             "subLevel": [
+              {
+               "label": "Trademarks and Patents",
+               "dataPointId": "IFBS002771",
+               "collapsed": true,
+               "datum": [
+                "_PO_",
+                "_PO_",
+                "_PO_",
+                "_PO_",
+                "_PO_",
+                null,
+                null,
+                null,
+                null,
+                null
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "label": "Accumulated Amortization and Impairment",
+           "dataPointId": "IFBS002549",
+           "datum": [
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            null,
+            null,
+            null,
+            null,
+            null
+           ],
+           "subLevel": [
+            {
+             "label": "Accumulated Amortization of Intangible Assets",
+             "dataPointId": "IFBS002551",
+             "datum": [
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              null,
+              null,
+              null,
+              null,
+              null
+             ],
+             "subLevel": [
+              {
+               "label": "Accumulated Amortization of Intangibles other than Goodwill",
+               "dataPointId": "IFBS003304",
+               "datum": [
+                "_PO_",
+                "_PO_",
+                "_PO_",
+                "_PO_",
+                "_PO_",
+                null,
+                null,
+                null,
+                null,
+                null
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "label": "Total Long Term Investments",
+         "dataPointId": "IFBS002310",
+         "datum": [
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          120805.0,
+          100544.0,
+          91479.0,
+          77723.0,
+          80213.0
+         ],
+         "subLevel": [
+          {
+           "label": "Investment in Financial Assets, Non-Current",
+           "dataPointId": "IFBS100685",
+           "datum": [
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            120805.0,
+            100544.0,
+            91479.0,
+            77723.0,
+            80213.0
+           ],
+           "subLevel": [
+            {
+             "label": "Financial Investment Securities, Available-for-Sale & Held-to-Maturity, Non-Current",
+             "dataPointId": "IFBS002642",
+             "datum": [
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              null,
+              100544.0,
+              null,
+              null,
+              null
+             ],
+             "subLevel": [
+              {
+               "label": "Available-for-Sale Securities, Non-Current",
+               "dataPointId": "IFBS000220",
+               "collapsed": true,
+               "datum": [
+                "_PO_",
+                "_PO_",
+                "_PO_",
+                "_PO_",
+                "_PO_",
+                null,
+                100544.0,
+                null,
+                null,
+                null
+               ]
+              }
+             ]
+            },
+            {
+             "label": "Other Financial Assets, Non-Current",
+             "dataPointId": "IFBS003306",
+             "collapsed": true,
+             "datum": [
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              120805.0,
+              null,
+              91479.0,
+              77723.0,
+              80213.0
+             ]
+            }
+           ]
+          },
+          {
+           "label": "Other Investments, Non-Current",
+           "dataPointId": "IFBS100721",
+           "collapsed": true,
+           "datum": [
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            null,
+            null,
+            null,
+            null,
+            null
+           ]
+          }
+         ]
+        },
+        {
+         "label": "Deferred Tax Assets, Non-Current",
+         "dataPointId": "IFBS000700",
+         "collapsed": true,
+         "datum": [
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          null,
+          17852.0,
+          19499.0,
+          20777.0,
+          20379.0
+         ]
+        },
+        {
+         "label": "Other Non-Current Assets",
+         "dataPointId": "IFBS001650",
+         "collapsed": true,
+         "datum": [
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          44011.0,
+          46906.0,
+          55335.0,
+          62950.0,
+          57737.0
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Total Liabilities",
+     "dataPointId": "IFBS002646",
+     "datum": [
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      302083.0,
+      290437.0,
+      308030.0,
+      285508.0,
+      292455.0
+     ],
+     "subLevel": [
+      {
+       "label": "Total Current Liabilities",
+       "dataPointId": "IFBS000500",
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        153982.0,
+        145308.0,
+        176392.0,
+        165631.0,
+        169915.0
+       ],
+       "subLevel": [
+        {
+         "label": "Payables and Accrued Expenses, Current",
+         "dataPointId": "IFBS002716",
+         "datum": [
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          64115.0,
+          71430.0,
+          95561.0,
+          91795.0,
+          94533.0
+         ],
+         "subLevel": [
+          {
+           "label": "Trade and Other Payables, Current",
+           "dataPointId": "IFBS001710",
+           "datum": [
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            64115.0,
+            71430.0,
+            95561.0,
+            82876.0,
+            87539.0
+           ],
+           "subLevel": [
+            {
+             "label": "Trade/Accounts Payable, Current",
+             "dataPointId": "IFBS000010",
+             "collapsed": true,
+             "datum": [
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              64115.0,
+              62611.0,
+              68960.0,
+              69860.0,
+              82252.0
+             ]
+            },
+            {
+             "label": "Taxes Payable, Current",
+             "dataPointId": "IFBS002240",
+             "datum": [
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              null,
+              8819.0,
+              26601.0,
+              13016.0,
+              5287.0
+             ],
+             "subLevel": [
+              {
+               "label": "Income Tax Payable, Current",
+               "dataPointId": "IFBS001080",
+               "collapsed": true,
+               "datum": [
+                "_PO_",
+                "_PO_",
+                "_PO_",
+                "_PO_",
+                "_PO_",
+                null,
+                8819.0,
+                26601.0,
+                13016.0,
+                5287.0
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "label": "Accrued Expenses, Current",
+           "dataPointId": "IFBS002541",
+           "collapsed": true,
+           "datum": [
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            null,
+            null,
+            null,
+            8919.0,
+            6994.0
+           ]
+          }
+         ]
+        },
+        {
+         "label": "Financial Liabilities, Current",
+         "dataPointId": "IFBS100734",
+         "datum": [
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          22773.0,
+          17382.0,
+          20879.0,
+          20329.0,
+          11903.0
+         ],
+         "subLevel": [
+          {
+           "label": "Current Debt and Capital Lease Obligation",
+           "dataPointId": "IFBS002965",
+           "datum": [
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            22773.0,
+            17382.0,
+            20879.0,
+            20329.0,
+            11903.0
+           ],
+           "subLevel": [
+            {
+             "label": "Current Debt",
+             "dataPointId": "IFBS000480",
+             "datum": [
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              9982.0,
+              5985.0,
+              9967.0,
+              7979.0,
+              1997.0
+             ],
+             "subLevel": [
+              {
+               "label": "Commercial Paper",
+               "dataPointId": "IFBS000390",
+               "collapsed": true,
+               "datum": [
+                "_PO_",
+                "_PO_",
+                "_PO_",
+                "_PO_",
+                "_PO_",
+                9982.0,
+                5985.0,
+                9967.0,
+                7979.0,
+                1997.0
+               ]
+              }
+             ]
+            },
+            {
+             "label": "Current Portion of Long Term Debt and Capital Lease",
+             "dataPointId": "IFBS003330",
+             "datum": [
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              12791.0,
+              11397.0,
+              10912.0,
+              12350.0,
+              9906.0
+             ],
+             "subLevel": [
+              {
+               "label": "Current Portion of Long Term Debt",
+               "dataPointId": "IFBS002617",
+               "datum": [
+                "_PO_",
+                "_PO_",
+                "_PO_",
+                "_PO_",
+                "_PO_",
+                11128.0,
+                9822.0,
+                10912.0,
+                12350.0,
+                9906.0
+               ],
+               "subLevel": [
+                {
+                 "label": "Bank/Institutional Loans, Current Portion of LT Debt",
+                 "dataPointId": "IFBS100690",
+                 "collapsed": true,
+                 "datum": [
+                  "_PO_",
+                  "_PO_",
+                  "_PO_",
+                  "_PO_",
+                  "_PO_",
+                  null,
+                  null,
+                  null,
+                  null,
+                  null
+                 ]
+                },
+                {
+                 "label": "Other Current Portion of LT Debt",
+                 "dataPointId": "IFBS002703",
+                 "collapsed": true,
+                 "datum": [
+                  "_PO_",
+                  "_PO_",
+                  "_PO_",
+                  "_PO_",
+                  "_PO_",
+                  11128.0,
+                  9822.0,
+                  10912.0,
+                  12350.0,
+                  9906.0
+                 ]
+                }
+               ]
+              },
+              {
+               "label": "Capital Lease Obligations, Current",
+               "dataPointId": "IFBS100694",
+               "collapsed": true,
+               "datum": [
+                "_PO_",
+                "_PO_",
+                "_PO_",
+                "_PO_",
+                "_PO_",
+                1663.0,
+                1575.0,
+                null,
+                null,
+                null
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "label": "Deferred Liabilities, Current",
+         "dataPointId": "IFBS000610",
+         "datum": [
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          7912.0,
+          8061.0,
+          8249.0,
+          9055.0,
+          9636.0
+         ],
+         "subLevel": [
+          {
+           "label": "Deferred Income/Customer Advances/Billings in Excess of Cost, Current",
+           "dataPointId": "IFBS002625",
+           "collapsed": true,
+           "datum": [
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            7912.0,
+            8061.0,
+            8249.0,
+            9055.0,
+            9636.0
+           ]
+          }
+         ]
+        },
+        {
+         "label": "Other Current Liabilities",
+         "dataPointId": "IFBS001570",
+         "collapsed": true,
+         "datum": [
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          59182.0,
+          48435.0,
+          51703.0,
+          44452.0,
+          53843.0
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Total Non-Current Liabilities",
+       "dataPointId": "IFBS002647",
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        148101.0,
+        145129.0,
+        131638.0,
+        119877.0,
+        122540.0
+       ],
+       "subLevel": [
+        {
+         "label": "Financial Liabilities, Non-Current",
+         "dataPointId": "IFBS100735",
+         "datum": [
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          109707.0,
+          106548.0,
+          85750.0,
+          78328.0,
+          68208.0
+         ],
+         "subLevel": [
+          {
+           "label": "Long Term Debt and Capital Lease Obligation",
+           "dataPointId": "IFBS002961",
+           "datum": [
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            109707.0,
+            106548.0,
+            85750.0,
+            78328.0,
+            68208.0
+           ],
+           "subLevel": [
+            {
+             "label": "Long Term Debt",
+             "dataPointId": "IFBS001290",
+             "datum": [
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              98959.0,
+              95281.0,
+              85750.0,
+              78328.0,
+              68208.0
+             ],
+             "subLevel": [
+              {
+               "label": "Notes Payables, Non-Current",
+               "dataPointId": "IFBS002695",
+               "collapsed": true,
+               "datum": [
+                "_PO_",
+                "_PO_",
+                "_PO_",
+                "_PO_",
+                "_PO_",
+                98959.0,
+                95281.0,
+                85750.0,
+                78328.0,
+                68208.0
+               ]
+              },
+              {
+               "label": "Bank/Institutional Loans, Non-Current",
+               "dataPointId": "IFBS100697",
+               "collapsed": true,
+               "datum": [
+                "_PO_",
+                "_PO_",
+                "_PO_",
+                "_PO_",
+                "_PO_",
+                null,
+                null,
+                null,
+                null,
+                null
+               ]
+              }
+             ]
+            },
+            {
+             "label": "Capital Lease Obligations, Non-Current",
+             "dataPointId": "IFBS100700",
+             "datum": [
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              10748.0,
+              11267.0,
+              null,
+              null,
+              null
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "label": "Tax Liabilities, Non-Current",
+         "dataPointId": "IFBS003143",
+         "datum": [
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          null,
+          null,
+          null,
+          null,
+          null
+         ],
+         "subLevel": [
+          {
+           "label": "Deferred Tax Liabilities, Non-Current",
+           "dataPointId": "IFBS000710",
+           "collapsed": true,
+           "datum": [
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            null,
+            null,
+            null,
+            null,
+            null
+           ]
+          }
+         ]
+        },
+        {
+         "label": "Deferred Liabilities, Non-Current",
+         "dataPointId": "IFBS002805",
+         "datum": [
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          null,
+          null,
+          null,
+          null,
+          null
+         ],
+         "subLevel": [
+          {
+           "label": "Deferred Income/Customer Advances/Billings in Excess of Cost, Non-Current",
+           "dataPointId": "IFBS000660",
+           "collapsed": true,
+           "datum": [
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            null,
+            null,
+            null,
+            null,
+            null
+           ]
+          }
+         ]
+        },
+        {
+         "label": "Payables and Accrued Expenses, Non-Current",
+         "dataPointId": "IFBS002717",
+         "datum": [
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          16657.0,
+          15457.0,
+          9254.0,
+          null,
+          null
+         ],
+         "subLevel": [
+          {
+           "label": "Trade and Other Payables, Non-Current",
+           "dataPointId": "IFBS200170",
+           "datum": [
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            16657.0,
+            15457.0,
+            9254.0,
+            null,
+            null
+           ],
+           "subLevel": [
+            {
+             "label": "Taxes Payable, Non-Current",
+             "dataPointId": "IFBS002761",
+             "collapsed": true,
+             "datum": [
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              "_PO_",
+              16657.0,
+              15457.0,
+              9254.0,
+              null,
+              null
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "label": "Other Non-Current Liabilities",
+         "dataPointId": "IFBS002480",
+         "collapsed": true,
+         "datum": [
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          21737.0,
+          23124.0,
+          36634.0,
+          41549.0,
+          54332.0
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Total Equity",
+     "dataPointId": "IFBS002220",
+     "datum": [
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      50672.0,
+      62146.0,
+      56950.0,
+      73733.0,
+      112093.0
+     ],
+     "subLevel": [
+      {
+       "label": "Equity Attributable to Parent Stockholders",
+       "dataPointId": "IFBS200140",
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        50672.0,
+        62146.0,
+        56950.0,
+        73733.0,
+        112093.0
+       ],
+       "subLevel": [
+        {
+         "label": "Paid in Capital",
+         "dataPointId": "IFBS003308",
+         "datum": [
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          64849.0,
+          73812.0,
+          83276.0,
+          93568.0,
+          104815.0
+         ],
+         "subLevel": [
+          {
+           "label": "Capital Stock",
+           "dataPointId": "IFBS000290",
+           "datum": [
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            64849.0,
+            73812.0,
+            83276.0,
+            93568.0,
+            104815.0
+           ]
+          }
+         ]
+        },
+        {
+         "label": "Retained Earnings/Accumulated Deficit",
+         "dataPointId": "IFBS002100",
+         "collapsed": true,
+         "datum": [
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          -3068.0,
+          -214.0,
+          -19154.0,
+          -14264.0,
+          13700.0
+         ]
+        },
+        {
+         "label": "Reserves/Accumulated Comprehensive Income/Losses",
+         "dataPointId": "IFBS002737",
+         "datum": [
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          -11109.0,
+          -11452.0,
+          -7172.0,
+          -5571.0,
+          -6422.0
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Debt Maturity Schedule Total",
+     "dataPointId": "DMBS000001",
+     "datum": [
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      120069.0,
+      111088.0,
+      106629.0,
+      98657.0,
+      80111.0
+     ],
+     "subLevel": [
+      {
+       "label": "Debt due in Year 1",
+       "dataPointId": "DMBS000002",
+       "collapsed": true,
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        21121.0,
+        15928.0,
+        20897.0,
+        20372.0,
+        11988.0
+       ]
+      },
+      {
+       "label": "Debt due in Year 2",
+       "dataPointId": "DMBS000003",
+       "collapsed": true,
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        9910.0,
+        10775.0,
+        12342.0,
+        10078.0,
+        9300.0
+       ]
+      },
+      {
+       "label": "Debt due in Year 3",
+       "dataPointId": "DMBS000004",
+       "collapsed": true,
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        10645.0,
+        12265.0,
+        9936.0,
+        9300.0,
+        5175.0
+       ]
+      },
+      {
+       "label": "Debt due in Year 4",
+       "dataPointId": "DMBS000005",
+       "collapsed": true,
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        11209.0,
+        9786.0,
+        7800.0,
+        5235.0,
+        4956.0
+       ]
+      },
+      {
+       "label": "Debt due in Year 5",
+       "dataPointId": "DMBS000006",
+       "collapsed": true,
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        9631.0,
+        7800.0,
+        5153.0,
+        4972.0,
+        3750.0
+       ]
+      },
+      {
+       "label": "Debt due Beyond",
+       "dataPointId": "DMBS000007",
+       "collapsed": true,
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        59290.0,
+        56003.0,
+        51180.0,
+        49303.0,
+        45506.0
+       ]
+      },
+      {
+       "label": "Debt - Interests Charges and Other Adjustments",
+       "dataPointId": "DMBS000008",
+       "collapsed": true,
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        -1737.0,
+        -1469.0,
+        -679.0,
+        -603.0,
+        -564.0
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Capital Lease Obligation Maturity Schedule Total",
+     "dataPointId": "DMBS000009",
+     "datum": [
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      941.0,
+      1024.0,
+      896.0,
+      1230.0,
+      1456.0
+     ],
+     "subLevel": [
+      {
+       "label": "Capital Lease due in Year 1",
+       "dataPointId": "DMBS000010",
+       "collapsed": true,
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        155.0,
+        196.0,
+        171.0,
+        563.0,
+        725.0
+       ]
+      },
+      {
+       "label": "Capital Lease due in Year 2",
+       "dataPointId": "DMBS000011",
+       "collapsed": true,
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        130.0,
+        151.0,
+        131.0,
+        73.0,
+        69.0
+       ]
+      },
+      {
+       "label": "Capital Lease due in Year 3",
+       "dataPointId": "DMBS000012",
+       "collapsed": true,
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        81.0,
+        120.0,
+        59.0,
+        51.0,
+        125.0
+       ]
+      },
+      {
+       "label": "Capital Lease due in Year 4",
+       "dataPointId": "DMBS000013",
+       "collapsed": true,
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        48.0,
+        52.0,
+        38.0,
+        48.0,
+        56.0
+       ]
+      },
+      {
+       "label": "Capital Lease due in Year 5",
+       "dataPointId": "DMBS000014",
+       "collapsed": true,
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        34.0,
+        34.0,
+        36.0,
+        43.0,
+        47.0
+       ]
+      },
+      {
+       "label": "Capital Lease due Beyond",
+       "dataPointId": "DMBS000015",
+       "collapsed": true,
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        906.0,
+        872.0,
+        837.0,
+        801.0,
+        764.0
+       ]
+      },
+      {
+       "label": "Capital Lease - Interests Charges and Other Adjustments",
+       "dataPointId": "DMBS000016",
+       "collapsed": true,
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        -413.0,
+        -401.0,
+        -376.0,
+        -349.0,
+        -330.0
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Operating Lease Obligation Maturity Schedule Total",
+     "dataPointId": "DMBS000017",
+     "datum": [
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      11470.0,
+      11818.0,
+      11534.0,
+      12490.0,
+      12912.0
+     ],
+     "subLevel": [
+      {
+       "label": "Operating Lease due in Year 1",
+       "dataPointId": "DMBS000018",
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        1758.0,
+        1719.0,
+        1820.0,
+        1967.0,
+        1980.0
+       ]
+      },
+      {
+       "label": "Operating Lease due in Year 2",
+       "dataPointId": "DMBS000019",
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        1742.0,
+        1875.0,
+        1914.0,
+        1988.0,
+        2053.0
+       ]
+      },
+      {
+       "label": "Operating Lease due in Year 3",
+       "dataPointId": "DMBS000020",
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        1677.0,
+        1732.0,
+        1674.0,
+        1848.0,
+        1921.0
+       ]
+      },
+      {
+       "label": "Operating Lease due in Year 4",
+       "dataPointId": "DMBS000021",
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        1382.0,
+        1351.0,
+        1360.0,
+        1585.0,
+        1617.0
+       ]
+      },
+      {
+       "label": "Operating Lease due in Year 5",
+       "dataPointId": "DMBS000022",
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        1143.0,
+        1181.0,
+        1187.0,
+        1381.0,
+        1410.0
+       ]
+      },
+      {
+       "label": "Operating Lease due Beyond",
+       "dataPointId": "DMBS000023",
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        5080.0,
+        5983.0,
+        5563.0,
+        5956.0,
+        6362.0
+       ]
+      },
+      {
+       "label": "Operating Lease - Interests Charges and Other Adjustments",
+       "dataPointId": "DMBS000024",
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        -1312.0,
+        -2023.0,
+        -1984.0,
+        -2235.0,
+        -2431.0
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Other Contractual Obligations Maturity Schedule Total",
+     "dataPointId": "DMBS000025",
+     "datum": [
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "subLevel": [
+      {
+       "label": "Other Contractual Obligations due in Year 1",
+       "dataPointId": "DMBS000026",
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        null,
+        null,
+        null,
+        null,
+        null
+       ]
+      },
+      {
+       "label": "Other Contractual Obligations due in Year 3",
+       "dataPointId": "DMBS000028",
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        null,
+        null,
+        null,
+        null,
+        null
+       ]
+      },
+      {
+       "label": "Other Contractual Obligations due in Year 5",
+       "dataPointId": "DMBS000030",
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        null,
+        null,
+        null,
+        null,
+        null
+       ]
+      },
+      {
+       "label": "Other Contractual Obligations due Beyond",
+       "dataPointId": "DMBS000031",
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        null,
+        null,
+        null,
+        null,
+        null
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Total Lease Liability",
+     "dataPointId": "DMBS000033",
+     "datum": [
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      12411.0,
+      12842.0,
+      12430.0,
+      13720.0,
+      14368.0
+     ],
+     "subLevel": [
+      {
+       "label": "Total Lease Liability - Due in year 1",
+       "dataPointId": "DMBS000034",
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        1913.0,
+        1915.0,
+        1991.0,
+        2530.0,
+        2705.0
+       ]
+      },
+      {
+       "label": "Total Lease Liability - Due in year 2",
+       "dataPointId": "DMBS000035",
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        1872.0,
+        2026.0,
+        2045.0,
+        2061.0,
+        2122.0
+       ]
+      },
+      {
+       "label": "Total Lease Liability - Due in year 3",
+       "dataPointId": "DMBS000036",
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        1758.0,
+        1852.0,
+        1733.0,
+        1899.0,
+        2046.0
+       ]
+      },
+      {
+       "label": "Total Lease Liability - Due in year 4",
+       "dataPointId": "DMBS000037",
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        1430.0,
+        1403.0,
+        1398.0,
+        1633.0,
+        1673.0
+       ]
+      },
+      {
+       "label": "Total Lease Liability - Due in year 5",
+       "dataPointId": "DMBS000038",
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        1177.0,
+        1215.0,
+        1223.0,
+        1424.0,
+        1457.0
+       ]
+      },
+      {
+       "label": "Total Lease Liability - Beyond",
+       "dataPointId": "DMBS000039",
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        5986.0,
+        6855.0,
+        6400.0,
+        6757.0,
+        7126.0
+       ]
+      },
+      {
+       "label": "Total Lease Liability - Interest Charges and Other Adjustments",
+       "dataPointId": "DMBS000040",
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        -1725.0,
+        -2424.0,
+        -2360.0,
+        -2584.0,
+        -2761.0
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Total Contractual Obligations",
+     "dataPointId": "DMBS000041",
+     "datum": [
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      132480.0,
+      123930.0,
+      119059.0,
+      112377.0,
+      94479.0
+     ],
+     "subLevel": [
+      {
+       "label": "Total Contractual Obligations due in Year 1",
+       "dataPointId": "DMBS000042",
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        23034.0,
+        17843.0,
+        22888.0,
+        22902.0,
+        14693.0
+       ]
+      },
+      {
+       "label": "Total Contractual Obligations due in Year 2",
+       "dataPointId": "DMBS000043",
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        11782.0,
+        12801.0,
+        14387.0,
+        12139.0,
+        11422.0
+       ]
+      },
+      {
+       "label": "Total Contractual Obligations due in Year 3",
+       "dataPointId": "DMBS000044",
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        12403.0,
+        14117.0,
+        11669.0,
+        11199.0,
+        7221.0
+       ]
+      },
+      {
+       "label": "Total Contractual Obligations due in Year 4",
+       "dataPointId": "DMBS000045",
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        12639.0,
+        11189.0,
+        9198.0,
+        6868.0,
+        6629.0
+       ]
+      },
+      {
+       "label": "Total Contractual Obligations due in Year 5",
+       "dataPointId": "DMBS000046",
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        10808.0,
+        9015.0,
+        6376.0,
+        6396.0,
+        5207.0
+       ]
+      },
+      {
+       "label": "Total Contractual Obligations due Beyond",
+       "dataPointId": "DMBS000047",
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        65276.0,
+        62858.0,
+        57580.0,
+        56060.0,
+        52632.0
+       ]
+      },
+      {
+       "label": "Total Contractual Obligations - Interests Charges and Other Adjustments",
+       "dataPointId": "DMBS000048",
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        -3462.0,
+        -3893.0,
+        -3039.0,
+        -3187.0,
+        -3325.0
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "footer": {
+  "currency": "USD",
+  "currencySymbol": "$",
+  "orderOfMagnitude": "Million",
+  "fiscalYearEndDate": "09-25"
+ },
+ "userType": "Free"
+}

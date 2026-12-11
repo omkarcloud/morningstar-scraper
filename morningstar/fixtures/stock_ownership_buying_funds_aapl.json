@@ -1,0 +1,270 @@
+{
+ "isRestricted": false,
+ "userType": "Free",
+ "country": "USA",
+ "rows": [
+  {
+   "secId": "FOUSA05CLH",
+   "name": "DFA U.S. Core Equity 2 Instl",
+   "securityType": "FO",
+   "ticker": "DFQTX",
+   "totalSharesHeld": 0.10143341860155619,
+   "totalAssets": 5.77711,
+   "currentShares": 14740489,
+   "changeAmount": 8038890,
+   "changePercentage": 119.95480481598496,
+   "date": "2026-10-31T00:00:00.000",
+   "trend": "_PO_",
+   "starRating": "3",
+   "domicileCountryId": "USA"
+  },
+  {
+   "secId": "FOUSA00FS1",
+   "name": "Vanguard 500 Index Investor",
+   "securityType": "FO",
+   "ticker": "VFINX",
+   "totalSharesHeld": 2.668701382903132,
+   "totalAssets": 7.69989,
+   "currentShares": 387820542,
+   "changeAmount": 4527223,
+   "changePercentage": 1.1811379889979245,
+   "date": "2026-10-31T00:00:00.000",
+   "trend": "_PO_",
+   "starRating": "4",
+   "domicileCountryId": "USA"
+  },
+  {
+   "secId": "F000002LER",
+   "name": "MUAM Foreign Equity Index Mother",
+   "securityType": "FO",
+   "ticker": null,
+   "totalSharesHeld": 0.11055090694570162,
+   "totalAssets": 5.16107,
+   "currentShares": 16065459,
+   "changeAmount": 3390073,
+   "changePercentage": 26.745323574366886,
+   "date": "2026-05-20T00:00:00.000",
+   "trend": "_PO_",
+   "starRating": "",
+   "domicileCountryId": "JPN"
+  },
+  {
+   "secId": "FOUSA00CJE",
+   "name": "Fidelity Select Technology",
+   "securityType": "FO",
+   "ticker": "FSPTX",
+   "totalSharesHeld": 0.15151481725180707,
+   "totalAssets": 20.72474,
+   "currentShares": 22018409,
+   "changeAmount": 1244000,
+   "changePercentage": 5.988136654092061,
+   "date": "2026-10-31T00:00:00.000",
+   "trend": "_PO_",
+   "starRating": "5",
+   "domicileCountryId": "USA"
+  },
+  {
+   "secId": "F00000ZXDE",
+   "name": "Strategic Advisers Fidelity US TtlStk",
+   "securityType": "FO",
+   "ticker": "FCTDX",
+   "totalSharesHeld": 0.18033355211213292,
+   "totalAssets": 3.3669,
+   "currentShares": 26206400,
+   "changeAmount": 1168380,
+   "changePercentage": 4.666423303440128,
+   "date": "2026-10-31T00:00:00.000",
+   "trend": "_PO_",
+   "starRating": "4",
+   "domicileCountryId": "USA"
+  },
+  {
+   "secId": "FVUSA0002H",
+   "name": "American Funds IS® Growth 1",
+   "securityType": "FV",
+   "ticker": null,
+   "totalSharesHeld": 0.026059727300415038,
+   "totalAssets": 2.22993,
+   "currentShares": 3787047,
+   "changeAmount": 1046484,
+   "changePercentage": 38.185000673219335,
+   "date": "2026-09-30T00:00:00.000",
+   "trend": "_PO_",
+   "starRating": "5",
+   "domicileCountryId": "USA"
+  },
+  {
+   "secId": "F00000HHAC",
+   "name": "AP7 Aktiefond",
+   "securityType": "FO",
+   "ticker": null,
+   "totalSharesHeld": 0.16402101212329986,
+   "totalAssets": 4.11298,
+   "currentShares": 23835832,
+   "changeAmount": 923652,
+   "changePercentage": 4.031270704053477,
+   "date": "2026-06-30T00:00:00.000",
+   "trend": "_PO_",
+   "starRating": "5",
+   "domicileCountryId": "SWE"
+  },
+  {
+   "secId": "FOUSA00FVR",
+   "name": "Vanguard Windsor Investor Shares",
+   "securityType": "FO",
+   "ticker": "VWNDX",
+   "totalSharesHeld": 0.005559227100238629,
+   "totalAssets": 1.11149,
+   "currentShares": 807877,
+   "changeAmount": 807877,
+   "changePercentage": null,
+   "date": "2026-09-30T00:00:00.000",
+   "trend": "_PO_",
+   "starRating": "3",
+   "domicileCountryId": "USA"
+  },
+  {
+   "secId": "F0GBR055UP",
+   "name": "HSBC Islamic Global Equity Index AD",
+   "securityType": "FO",
+   "ticker": null,
+   "totalSharesHeld": 0.0054582649735600616,
+   "totalAssets": 8.2105,
+   "currentShares": 793205,
+   "changeAmount": 793205,
+   "changePercentage": null,
+   "date": "2026-09-30T00:00:00.000",
+   "trend": "_PO_",
+   "starRating": "5",
+   "domicileCountryId": "LUX"
+  },
+  {
+   "secId": "FEUSA04ACD",
+   "name": "Vanguard Information Technology ETF",
+   "securityType": "FE",
+   "ticker": "VGT",
+   "totalSharesHeld": 0.5915584252936001,
+   "totalAssets": 17.6964,
+   "currentShares": 85966347,
+   "changeAmount": 725128,
+   "changePercentage": 0.8506776516182858,
+   "date": "2026-10-31T00:00:00.000",
+   "trend": "_PO_",
+   "starRating": "5",
+   "domicileCountryId": "USA"
+  },
+  {
+   "secId": "F00000W4CF",
+   "name": "Fidelity SAI US Quality Index",
+   "securityType": "FO",
+   "ticker": "FUQIX",
+   "totalSharesHeld": 0.07974509953150875,
+   "totalAssets": 10.20938,
+   "currentShares": 11588703,
+   "changeAmount": 669150,
+   "changePercentage": 6.127998096625384,
+   "date": "2026-10-31T00:00:00.000",
+   "trend": "_PO_",
+   "starRating": "4",
+   "domicileCountryId": "USA"
+  },
+  {
+   "secId": "FOUSA00B4J",
+   "name": "American Funds American Balanced A",
+   "securityType": "FO",
+   "ticker": "ABALX",
+   "totalSharesHeld": 0.06985041200282242,
+   "totalAssets": 1.22092,
+   "currentShares": 10150789,
+   "changeAmount": 650000,
+   "changePercentage": 6.841537055501391,
+   "date": "2026-09-30T00:00:00.000",
+   "trend": "_PO_",
+   "starRating": "5",
+   "domicileCountryId": "USA"
+  },
+  {
+   "secId": "F0000101OL",
+   "name": "MicroSectors™ FANG+™ 3X Leveraged ETN",
+   "securityType": "FE",
+   "ticker": null,
+   "totalSharesHeld": 0.00374772350084798,
+   "totalAssets": 12.03833,
+   "currentShares": 544626,
+   "changeAmount": 544626,
+   "changePercentage": null,
+   "date": "2026-11-30T00:00:00.000",
+   "trend": "_PO_",
+   "starRating": "",
+   "domicileCountryId": "USA"
+  },
+  {
+   "secId": "F00000VAVS",
+   "name": "CREF Global Equities R3",
+   "securityType": "FV",
+   "ticker": "QCGLIX",
+   "totalSharesHeld": 0.03560272641782218,
+   "totalAssets": 4.63925,
+   "currentShares": 5173853,
+   "changeAmount": 527142,
+   "changePercentage": 11.344411132949736,
+   "date": "2026-10-31T00:00:00.000",
+   "trend": "_PO_",
+   "starRating": "4",
+   "domicileCountryId": "USA"
+  },
+  {
+   "secId": null,
+   "name": null,
+   "securityType": null,
+   "ticker": null,
+   "totalSharesHeld": 4.194136696058445,
+   "totalAssets": null,
+   "currentShares": 609499578,
+   "changeAmount": 25055830,
+   "changePercentage": null,
+   "date": null,
+   "trend": "_PO_",
+   "starRating": null,
+   "domicileCountryId": null
+  }
+ ],
+ "columnDefs": [
+  {
+   "columnId": "name",
+   "dataType": "string"
+  },
+  {
+   "columnId": "starRating",
+   "dataType": "string"
+  },
+  {
+   "columnId": "totalSharesHeld",
+   "dataType": "number"
+  },
+  {
+   "columnId": "totalAssets",
+   "dataType": "number"
+  },
+  {
+   "columnId": "trend",
+   "dataType": "number"
+  },
+  {
+   "columnId": "currentShares",
+   "dataType": "number"
+  },
+  {
+   "columnId": "changeAmount",
+   "dataType": "number"
+  },
+  {
+   "columnId": "changePercentage",
+   "dataType": "number"
+  },
+  {
+   "columnId": "date",
+   "dataType": "string"
+  }
+ ]
+}

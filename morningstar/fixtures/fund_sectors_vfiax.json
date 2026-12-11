@@ -1,0 +1,84 @@
+{
+ "FIXEDINCOME": {
+  "fundPortfolio": {
+   "portfolioDate": "2026-10-31T05:00:00.000",
+   "government": 0.0,
+   "municipal": 0.0,
+   "corporate": 0.0,
+   "securitized": 0.0,
+   "cashAndEquivalents": 100.0,
+   "derivative": 0.0
+  },
+  "categoryPortfolio": {
+   "portfolioDate": "2026-10-31T05:00:00.000",
+   "government": 20.37664,
+   "municipal": 0.01536,
+   "corporate": 7.2759,
+   "securitized": 8.30487,
+   "cashAndEquivalents": 64.02565,
+   "derivative": 0.00159
+  },
+  "indexPortfolio": {
+   "portfolioDate": "2026-11-30T06:00:00.000",
+   "government": null,
+   "municipal": null,
+   "corporate": null,
+   "securitized": null,
+   "cashAndEquivalents": null,
+   "derivative": null
+  },
+  "categoryName": "US Fund Large Blend",
+  "indexName": "Morningstar US Large Cap TR USD",
+  "fundName": "Vanguard 500 Index Admiral",
+  "assetType": "FIXEDINCOME"
+ },
+ "EQUITY": {
+  "fundPortfolio": {
+   "portfolioDate": "2026-10-31T05:00:00.000",
+   "basicMaterials": 1.58539,
+   "consumerCyclical": 9.1977,
+   "financialServices": 11.99449,
+   "realEstate": 1.79838,
+   "communicationServices": 8.42312,
+   "energy": 3.91098,
+   "industrials": 7.61206,
+   "technology": 38.25354,
+   "consumerDefensive": 4.87934,
+   "healthcare": 10.25567,
+   "utilities": 2.08932
+  },
+  "categoryPortfolio": {
+   "portfolioDate": "2026-10-31T05:00:00.000",
+   "basicMaterials": 1.86268,
+   "consumerCyclical": 8.77475,
+   "financialServices": 12.31388,
+   "realEstate": 1.4463,
+   "communicationServices": 8.99517,
+   "energy": 3.50687,
+   "industrials": 9.5336,
+   "technology": 36.68171,
+   "consumerDefensive": 4.43849,
+   "healthcare": 10.50628,
+   "utilities": 1.94028
+  },
+  "indexPortfolio": {
+   "portfolioDate": "2026-11-30T06:00:00.000",
+   "basicMaterials": 1.50649,
+   "consumerCyclical": 9.60329,
+   "financialServices": 12.65166,
+   "realEstate": 1.62567,
+   "communicationServices": 9.34167,
+   "energy": 3.61888,
+   "industrials": 7.95619,
+   "technology": 36.17118,
+   "consumerDefensive": 5.08764,
+   "healthcare": 10.45036,
+   "utilities": 1.98696
+  },
+  "categoryName": "US Fund Large Blend",
+  "indexName": "Morningstar US Large Cap TR USD",
+  "fundName": "Vanguard 500 Index Admiral",
+  "assetType": "EQUITY"
+ },
+ "assetType": "EQUITY"
+}

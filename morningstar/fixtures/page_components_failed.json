@@ -1,0 +1,24 @@
+{
+ "page": {},
+ "pageMeta": {},
+ "components": {
+  "usIndexes": {
+   "status": 504
+  },
+  "sectorIndexes": {
+   "status": 504
+  },
+  "privateEquity": {
+   "status": 500
+  },
+  "americasIndexes": {
+   "status": 504
+  },
+  "europeIndexes": {
+   "status": 504
+  },
+  "asiaIndexes": {
+   "status": 504
+  }
+ }
+}

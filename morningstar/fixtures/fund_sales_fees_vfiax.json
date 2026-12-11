@@ -1,0 +1,70 @@
+{
+ "salesFees": {
+  "frontloadFee": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "frontloadFeeLowBreakpoint": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deferredloadFee": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "redemptionFeeLowBreakpoint": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "redemptionFee": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deferredloadFeeLowBreakpoint": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ },
+ "minInitialInvestment": 3000,
+ "currencyId": "USD",
+ "minInvestmentCurrency": "USD",
+ "frontloadFeeBreakpointUnit": null,
+ "frontloadFeeUnit": null,
+ "redemptionFeeBreakpointUnit": null,
+ "redemptionFeeUnit": null,
+ "deferredloadFeeBreakpointUnit": null,
+ "deferredloadFeeUnit": null,
+ "minimumInitialInvestmentUnit": "Monetary"
+}

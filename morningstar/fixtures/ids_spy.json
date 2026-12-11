@@ -1,0 +1,19 @@
+[
+ {
+  "name": "State Street® SPDR® S&P 500® ETF",
+  "performanceID": "0P00002D7X",
+  "securityID": "FEUSA00001",
+  "masterPortfolioID": "14193",
+  "fundID": "FSUSA00B4A",
+  "ticker": "SPY",
+  "exchange": "ARCX",
+  "exchangeCountry": "USA",
+  "investmentType": "FE",
+  "cusip": "78462F103",
+  "isin": "US78462F1030",
+  "type": "FE",
+  "performanceId": "0P00002D7X",
+  "secId": "FEUSA00001",
+  "securityId": "FEUSA00001"
+ }
+]

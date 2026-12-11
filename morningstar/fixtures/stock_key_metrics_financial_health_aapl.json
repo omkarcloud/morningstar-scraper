@@ -1,0 +1,128 @@
+{
+ "currency": "USD",
+ "asOfDate": "2026-09-30T05:00:00.000",
+ "expectedFiscalYearEnd": "2027-09-25T05:00:00.000",
+ "dataList": [
+  {
+   "fiscalPeriodYearMonth": "2017-09",
+   "morningstarEndingDate": "2017-09-30T05:00:00.000",
+   "currentRatio": 1.2761,
+   "quickRatio": 1.0897,
+   "interestCoverage": 26.35,
+   "financialLeverage": 2.7999,
+   "debtEquityRatio": 0.863,
+   "bookValuePerShare": 6.5373,
+   "capExAsPerOfSales": 5.58
+  },
+  {
+   "fiscalPeriodYearMonth": "2018-09",
+   "morningstarEndingDate": "2018-09-30T05:00:00.000",
+   "currentRatio": 1.1238,
+   "quickRatio": 0.9866,
+   "interestCoverage": 21.746,
+   "financialLeverage": 3.4133,
+   "debtEquityRatio": 1.0685,
+   "bookValuePerShare": 5.6334,
+   "capExAsPerOfSales": 5.01
+  },
+  {
+   "fiscalPeriodYearMonth": "2019-09",
+   "morningstarEndingDate": "2019-09-30T05:00:00.000",
+   "currentRatio": 1.5401,
+   "quickRatio": 1.3844,
+   "interestCoverage": 17.9955,
+   "financialLeverage": 3.741,
+   "debtEquityRatio": 1.194,
+   "bookValuePerShare": 5.0913,
+   "capExAsPerOfSales": 4.03
+  },
+  {
+   "fiscalPeriodYearMonth": "2020-09",
+   "morningstarEndingDate": "2020-09-30T05:00:00.000",
+   "currentRatio": 1.3636,
+   "quickRatio": 1.2182,
+   "interestCoverage": 23.0425,
+   "financialLeverage": 4.957,
+   "debtEquityRatio": 1.8714,
+   "bookValuePerShare": 3.8487,
+   "capExAsPerOfSales": 2.6599999999999997
+  },
+  {
+   "fiscalPeriodYearMonth": "2021-09",
+   "morningstarEndingDate": "2021-09-30T05:00:00.000",
+   "currentRatio": 1.0746,
+   "quickRatio": 0.9097,
+   "interestCoverage": 41.2132,
+   "financialLeverage": 5.5635,
+   "debtEquityRatio": 2.1639,
+   "bookValuePerShare": 3.8407,
+   "capExAsPerOfSales": 3.0300000000000002
+  },
+  {
+   "fiscalPeriodYearMonth": "2022-09",
+   "morningstarEndingDate": "2022-09-30T05:00:00.000",
+   "currentRatio": 0.8794,
+   "quickRatio": 0.7094,
+   "interestCoverage": 40.6718,
+   "financialLeverage": 6.9615,
+   "debtEquityRatio": 2.6145,
+   "bookValuePerShare": 3.1782,
+   "capExAsPerOfSales": 2.7199999999999998
+  },
+  {
+   "fiscalPeriodYearMonth": "2023-09",
+   "morningstarEndingDate": "2023-09-30T05:00:00.000",
+   "currentRatio": 0.988,
+   "quickRatio": 0.8433,
+   "interestCoverage": 28.9649,
+   "financialLeverage": 5.6735,
+   "debtEquityRatio": 1.9942,
+   "bookValuePerShare": 3.9965,
+   "capExAsPerOfSales": 2.86
+  },
+  {
+   "fiscalPeriodYearMonth": "2024-09",
+   "morningstarEndingDate": "2024-09-30T05:00:00.000",
+   "currentRatio": 0.8673,
+   "quickRatio": 0.745,
+   "interestCoverage": null,
+   "financialLeverage": 6.4088,
+   "debtEquityRatio": 1.8723,
+   "bookValuePerShare": 3.7673,
+   "capExAsPerOfSales": 2.42
+  },
+  {
+   "fiscalPeriodYearMonth": "2025-09",
+   "morningstarEndingDate": "2025-09-30T05:00:00.000",
+   "currentRatio": 0.8933,
+   "quickRatio": 0.7707,
+   "interestCoverage": null,
+   "financialLeverage": 4.8722,
+   "debtEquityRatio": 1.338,
+   "bookValuePerShare": 4.991,
+   "capExAsPerOfSales": 3.06
+  },
+  {
+   "fiscalPeriodYearMonth": "2026-09",
+   "morningstarEndingDate": "2026-09-30T05:00:00.000",
+   "currentRatio": 1.0232,
+   "quickRatio": 0.8265,
+   "interestCoverage": null,
+   "financialLeverage": 3.609,
+   "debtEquityRatio": 0.7147,
+   "bookValuePerShare": 7.7134,
+   "capExAsPerOfSales": 1.8900000000000001
+  },
+  {
+   "fiscalPeriodYearMonth": "Latest Qtr",
+   "morningstarEndingDate": "2026-09-30T05:00:00.000",
+   "currentRatio": 1.0232,
+   "quickRatio": 0.8265,
+   "interestCoverage": null,
+   "financialLeverage": 3.609,
+   "debtEquityRatio": 0.7147,
+   "bookValuePerShare": 7.7134,
+   "capExAsPerOfSales": 1.8900000000000001
+  }
+ ]
+}

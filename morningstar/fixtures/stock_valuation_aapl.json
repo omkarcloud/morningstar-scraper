@@ -1,0 +1,283 @@
+{
+ "Collapsed": {
+  "rows": [
+   {
+    "label": "Price/Sales",
+    "salDataId": "price.sales.label",
+    "datum": [
+     "2.9542",
+     "3.877",
+     "2.9696",
+     "5.2471",
+     "8.4725",
+     "8.1863",
+     "5.3793",
+     "7.9429",
+     "9.8674",
+     "9.8019",
+     "10.8295",
+     "7.9093",
+     "3.15"
+    ],
+    "subLevel": ""
+   },
+   {
+    "label": "Price/Earnings",
+    "salDataId": "price.earnings.label",
+    "datum": [
+     "13.9374",
+     "18.3746",
+     "13.2443",
+     "24.6972",
+     "40.4543",
+     "31.6524",
+     "21.2651",
+     "31.4078",
+     "41.1875",
+     "36.4424",
+     "39.2283",
+     "30.8121",
+     "22.0361"
+    ],
+    "subLevel": ""
+   },
+   {
+    "label": "Price/Cash Flow",
+    "salDataId": "price.cash.flow.label",
+    "datum": [
+     "9.7497",
+     "12.8528",
+     "18.4538",
+     "18.7318",
+     "31.0175",
+     "27.4872",
+     "17.5378",
+     "25.9938",
+     "33.6684",
+     "29.888",
+     "32.4186",
+     "25.662",
+     "15.1332"
+    ],
+    "subLevel": ""
+   },
+   {
+    "label": "Price/Book",
+    "salDataId": "price.book.label",
+    "datum": [
+     "4.819",
+     "6.4717",
+     "7.0002",
+     "14.4191",
+     "34.4763",
+     "46.234",
+     "40.8811",
+     "48.1745",
+     "66.4714",
+     "54.4703",
+     "45.6699",
+     "44.9433",
+     "4.6189"
+    ],
+    "subLevel": ""
+   }
+  ],
+  "columnDefs": [
+   "Calendar",
+   "2016",
+   "2017",
+   "2018",
+   "2019",
+   "2020",
+   "2021",
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "Current",
+   "5-Yr",
+   "Index"
+  ],
+  "columnDefs_labels": [
+   "tabular.data.label.column.year",
+   "2016",
+   "2017",
+   "2018",
+   "2019",
+   "2020",
+   "2021",
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "valuation.headers.current",
+   "valuation.headers.fiveyear",
+   "valuation.headers.index"
+  ],
+  "userType": null,
+  "footer": {
+   "asOfLabel": "As of",
+   "asOfDate": "2026-12-09T00:00:00.000",
+   "indexLabel": "Index:",
+   "indexName": "Morningstar US Market TR USD",
+   "enterpriseValueCurrency": "USD"
+  }
+ },
+ "Expanded": {
+  "rows": [
+   {
+    "label": "Price/Forward Earnings",
+    "salDataId": "price.forward.earnings.label",
+    "datum": [
+     "12.899",
+     "14.8944",
+     "12.0827",
+     "22.179",
+     "33.4232",
+     "31.5961",
+     "21.2756",
+     "29.1933",
+     "33.6586",
+     "32.7937",
+     "37.0811",
+     "28.3897",
+     null
+    ],
+    "subLevel": ""
+   },
+   {
+    "label": "PEG Ratio",
+    "salDataId": "peg.ratio.label",
+    "datum": [
+     "0.8704",
+     "2.3388",
+     "0.8298",
+     "1.898",
+     "5.534",
+     "1.4401",
+     "0.9866",
+     "2.024",
+     "2.6734",
+     "2.0402",
+     "3.9762",
+     "2.4363",
+     null
+    ],
+    "subLevel": ""
+   },
+   {
+    "label": "Earnings Yield %",
+    "salDataId": "earnings.yield.label",
+    "datum": [
+     "7.17",
+     "5.44",
+     "7.55",
+     "4.05",
+     "2.47",
+     "3.16",
+     "4.7",
+     "3.18",
+     "2.43",
+     "2.74",
+     "2.55",
+     "3.16",
+     null
+    ],
+    "subLevel": ""
+   },
+   {
+    "label": "Enterprise Value (Bil)",
+    "salDataId": "enterprise.value.label",
+    "datum": [
+     "637.47",
+     "902.38",
+     "796.72",
+     "1312.25",
+     "2287.30",
+     "2987.17",
+     "2151.12",
+     "3056.75",
+     "3826.76",
+     "4061.06",
+     "5142.64",
+     null,
+     null
+    ],
+    "subLevel": "",
+    "orderOfMagnitude": "Bil"
+   },
+   {
+    "label": "Enterprise Value/EBIT",
+    "salDataId": "enterprise.value.ebit.label",
+    "datum": [
+     "10.8359",
+     "14.7421",
+     "11.3079",
+     "20.3918",
+     "34.5509",
+     "27.4029",
+     "18.0449",
+     "26.8326",
+     "30.9897",
+     "30.5966",
+     "32.2955",
+     "25.5314",
+     null
+    ],
+    "subLevel": ""
+   },
+   {
+    "label": "Enterprise Value/EBITDA",
+    "salDataId": "enterprise.value.ebitda.label",
+    "datum": [
+     "9.1941",
+     "12.6441",
+     "9.7925",
+     "17.0647",
+     "29.6064",
+     "24.8324",
+     "16.5073",
+     "24.3686",
+     "28.3611",
+     "28.1184",
+     "29.7848",
+     "23.3362",
+     null
+    ],
+    "subLevel": ""
+   }
+  ],
+  "columnDefs": [
+   "Calendar",
+   "2016",
+   "2017",
+   "2018",
+   "2019",
+   "2020",
+   "2021",
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "Current",
+   "5-Yr",
+   "Index"
+  ],
+  "columnDefs_labels": [
+   "tabular.data.label.column.year",
+   "2016",
+   "2017",
+   "2018",
+   "2019",
+   "2020",
+   "2021",
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "valuation.headers.current",
+   "valuation.headers.fiveyear",
+   "valuation.headers.index"
+  ]
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "masterPortfolioId": null,
+ "secId": null,
+ "baseCurrencyId": null,
+ "domicileCountryId": null,
+ "numberOfHolding": 0,
+ "numberOfEquityHolding": 0,
+ "numberOfBondHolding": 0,
+ "numberOfOtherHolding": 0,
+ "numberOfHoldingShort": 0,
+ "numberOfEquityHoldingShort": 0,
+ "numberOfBondHoldingShort": 0,
+ "numberOfOtherHoldingShort": 0,
+ "topNCount": null,
+ "portfolioSuppression": "0",
+ "assetType": null,
+ "holdingSummary": {
+  "portfolioDate": null,
+  "topHoldingWeighting": null,
+  "equityNumberOfHolding": 0,
+  "fixedIncomeNumberOfHolding": 0,
+  "numberOfHolding": 0,
+  "numberOfOtherHolding": 0,
+  "lastTurnover": null,
+  "LastTurnoverDate": null,
+  "secId": null,
+  "averageTurnoverRatio": null,
+  "womenDirectors": null,
+  "womenExecutives": null
+ },
+ "holdingActiveShare": {
+  "activeShareValue": null,
+  "activeShareDate": null,
+  "etfBenchmarkProxyName": null,
+  "primaryProspectusBenchmark": null
+ },
+ "equityHoldingPage": {
+  "pageSize": 25,
+  "pageNumber": 1,
+  "totalPage": 0,
+  "numberOfCurPageHolding": 0,
+  "numberOfAllHolding": 0,
+  "holdingList": [],
+  "previousPeriodsDate": null
+ },
+ "boldHoldingPage": {
+  "pageSize": 25,
+  "pageNumber": 1,
+  "totalPage": 0,
+  "numberOfCurPageHolding": 0,
+  "numberOfAllHolding": 0,
+  "holdingList": [],
+  "previousPeriodsDate": null
+ },
+ "otherHoldingPage": {
+  "pageSize": 25,
+  "pageNumber": 1,
+  "totalPage": 0,
+  "numberOfCurPageHolding": 0,
+  "numberOfAllHolding": 0,
+  "holdingList": [],
+  "previousPeriodsDate": null
+ },
+ "userType": "Free",
+ "portfolioLastestDateFooter": null,
+ "noPremiumChinaFund": false,
+ "numberOfEquityHoldingPer": null,
+ "numberOfBondHoldingPer": null,
+ "numberOfOtherHoldingPer": null
+}

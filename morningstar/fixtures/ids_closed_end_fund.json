@@ -1,0 +1,19 @@
+[
+ {
+  "name": "Sprott Focus Trust",
+  "performanceID": "0P00002CJU",
+  "securityID": "FCUSA0002F",
+  "masterPortfolioID": "14316",
+  "fundID": "FSUSA00B7P",
+  "ticker": "FUND",
+  "exchange": "XNAS",
+  "exchangeCountry": "USA",
+  "investmentType": "FC",
+  "cusip": "85208J109",
+  "isin": "US85208J1097",
+  "type": "FC",
+  "performanceId": "0P00002CJU",
+  "secId": "FCUSA0002F",
+  "securityId": "FCUSA0002F"
+ }
+]

@@ -1,0 +1,379 @@
+{
+ "results": [],
+ "pages": 44,
+ "count": 2155,
+ "facets": {
+  "investmentType": {
+   "values": []
+  },
+  "exchangeCountry": {
+   "values": []
+  },
+  "format": {
+   "values": [
+    {
+     "value": "Article",
+     "count": 2155
+    },
+    {
+     "value": "Video",
+     "count": 321
+    }
+   ]
+  },
+  "author": {
+   "values": [
+    {
+     "value": "7HATNGX6T4QQY56NVLILP5P7UI",
+     "displayAs": "Christine Benz",
+     "count": 394
+    },
+    {
+     "value": "FXK4B6VSAGXFTCEWQ7WASZLK3E",
+     "displayAs": "Jeffrey Ptak, CFA",
+     "count": 265
+    },
+    {
+     "value": "LTPAG7N4U2LXTGNS6AQ6IVSIGA",
+     "displayAs": "Morningstar.com",
+     "count": 191
+    },
+    {
+     "value": "DQV3LVR3LGTQ4YFCR4DWPKNKIM",
+     "displayAs": "Susan Dziubinski",
+     "count": 138
+    },
+    {
+     "value": "2B76HEKWEGO7BT4AVAIVSPAWVQ",
+     "displayAs": "Jess Bebel",
+     "count": 131
+    },
+    {
+     "value": "ZVCVRW7SOTLEKPKY3YVI5K67WY",
+     "displayAs": "David Sekera, CFA",
+     "count": 122
+    },
+    {
+     "value": "AAYN3LS3ER56PRFDFM2CUCYL64",
+     "displayAs": "Amy C. Arnott, CFA",
+     "count": 113
+    },
+    {
+     "value": "Y2JRT4PY7CJ5JQPR7GHSB6SW5U",
+     "displayAs": "Dan Lefkovitz",
+     "count": 84
+    },
+    {
+     "value": "X4NBRWSJWRO3335ZQ34ISCNNRY",
+     "displayAs": "Brian Colello, CPA",
+     "count": 75
+    },
+    {
+     "value": "BZ2LQG6JNNPUO7BNSXUL4XSANE",
+     "displayAs": "William Kerwin, CFA",
+     "count": 72
+    },
+    {
+     "value": "LN7SYYRHRTLLDCNOPVFY2SHQDQ",
+     "displayAs": "Carole Hodorowicz",
+     "count": 66
+    },
+    {
+     "value": "DCFWYFFDQZGBWOF75HL3YF5MLQ",
+     "displayAs": "John Rekenthaler",
+     "count": 62
+    },
+    {
+     "value": "D7EBM5FDOAYNMOI2UKSSDMBWMU",
+     "displayAs": "Abhinav Davuluri",
+     "count": 58
+    },
+    {
+     "value": "QFJWM2O76ZWD3R7HMVRNXCHDOU",
+     "displayAs": "Tom Lauricella",
+     "count": 54
+    },
+    {
+     "value": "shansen",
+     "displayAs": "Sarah Hansen",
+     "count": 54
+    },
+    {
+     "value": "2UPTB7SI2EQCYVFUEHLTQWF44A",
+     "displayAs": "Ben Johnson",
+     "count": 36
+    },
+    {
+     "value": "56OMRXT5P2B6FFIOY7GEYGDOBQ",
+     "displayAs": "Lauren Solberg",
+     "count": 36
+    },
+    {
+     "value": "WTOQCY4IF6XU6WUDYS63UG57DQ",
+     "displayAs": "Jess Liu",
+     "count": 34
+    },
+    {
+     "value": "DVIVXT3IQO2AI7GKUSJ2KXFXSY",
+     "displayAs": "Greggory Warren, CFA",
+     "count": 29
+    },
+    {
+     "value": "RT4LUBG5VAP535ARFYAXTX3Y5E",
+     "displayAs": "Leslie P. Norton",
+     "count": 26
+    },
+    {
+     "value": "4E2SOVQGN22O6XLVZKYV2Q5A6Y",
+     "displayAs": "Dan Kemp",
+     "count": 24
+    },
+    {
+     "value": "G75NEZ5EUMIIIACJCSCJ3PDBBE",
+     "displayAs": "Ali Mogharabi",
+     "count": 23
+    },
+    {
+     "value": "balbrecht",
+     "displayAs": "Bella Albrecht",
+     "count": 22
+    },
+    {
+     "value": "TDMCSSWGEVFJ55TBSBBOLHGJ7Q",
+     "displayAs": "Eric Compton, CFA",
+     "count": 21
+    },
+    {
+     "value": "6SPJSXFHY55GE4O5G3SPROHRIY",
+     "displayAs": "The Morningstar Ultimate Stock-Pickers Team",
+     "count": 20
+    },
+    {
+     "value": "7SBQCYE45YLQSDK74HT7T25TE4",
+     "displayAs": "Russel Kinnel",
+     "count": 20
+    },
+    {
+     "value": "CKFWLM67PC6ZHA4MSJ5YKYAD4U",
+     "displayAs": "Ryan Jackson, CFA",
+     "count": 18
+    },
+    {
+     "value": "YCFB54MZJGBKB5HB3CS47FOHEU",
+     "displayAs": "Jakir Hossain",
+     "count": 18
+    },
+    {
+     "value": "gabrielalpert",
+     "displayAs": "Gabe Alpert",
+     "count": 17
+    },
+    {
+     "value": "NY6EZN6YKMS2L7QOKJI2QOYIZI",
+     "displayAs": "Daniel Sotiroff",
+     "count": 14
+    },
+    {
+     "value": "65PZGHZSLLUFEAQLYVXYKL5PKQ",
+     "displayAs": "Katherine Lynch",
+     "count": 13
+    },
+    {
+     "value": "CZ3XJSYIUAM6EIAKM5CGBWLQ5A",
+     "displayAs": "Neil Macker, CFA",
+     "count": 13
+    },
+    {
+     "value": "UETNHWZ6INTLQBSXP44IVFKNAE",
+     "displayAs": "David Harrell",
+     "count": 13
+    },
+    {
+     "value": "IIKIRDPSEDVHU3F77QKELBSMVY",
+     "displayAs": "Robby Greengold, CFA",
+     "count": 12
+    },
+    {
+     "value": "ZacharyEvens",
+     "displayAs": "Zachary Evens",
+     "count": 11
+    },
+    {
+     "value": "ASOILJVZBL54Q6WGU4BYWMWJBA",
+     "displayAs": "Karen Wallace",
+     "count": 10
+    },
+    {
+     "value": "EW3PVKRUAE34MRSFJS3FC5HTUU",
+     "displayAs": "Phelix Lee",
+     "count": 10
+    },
+    {
+     "value": "UQB5JGVPX6D6CYY3YWXAARNK5Y",
+     "displayAs": "Bryan Armour, CFA",
+     "count": 10
+    },
+    {
+     "value": "WFFFI56BG73TYM5K57PYBNOMXI",
+     "displayAs": "David Kathman",
+     "count": 10
+    },
+    {
+     "value": "KHWDTTMA6LDKN5J4ZEU4HJ66DM",
+     "displayAs": "Sandy Ward",
+     "count": 9
+    },
+    {
+     "value": "cfrancia",
+     "displayAs": "Caryl Anne Francia",
+     "count": 9
+    },
+    {
+     "value": "ZY3HCVFKUZ3LMUWQBPS2SLEYWM",
+     "displayAs": "Malik Ahmed Khan, CFA",
+     "count": 8
+    },
+    {
+     "value": "dnoonan",
+     "displayAs": "Danny Noonan",
+     "count": 8
+    },
+    {
+     "value": "5YAQND5ULULYLMOS6RZKTVCMPY",
+     "displayAs": "Adam McCullough",
+     "count": 7
+    },
+    {
+     "value": "DPG7AD2GV2OYB6WLQXVC2TV3FM",
+     "displayAs": "Michael Hodel, CFA",
+     "count": 7
+    },
+    {
+     "value": "3VZDFX6ZZB3VJKYUDUIQ7N3S5M",
+     "displayAs": "Nupur Balain",
+     "count": 6
+    },
+    {
+     "value": "4XIWNCRLPL3QFIFHMOS7TAGKBY",
+     "displayAs": "Robert Johnson, CFA",
+     "count": 6
+    },
+    {
+     "value": "AECICINGAP3CRDMTMXAVH52UNI",
+     "displayAs": "Lan Anh Tran",
+     "count": 6
+    },
+    {
+     "value": "H43EWOVEZD2Q2JW5BJT7LZITSM",
+     "displayAs": "Morningstar",
+     "count": 6
+    },
+    {
+     "value": "LFPJFRCUURPLFD4ORFPBYSLENM",
+     "displayAs": "Venkata Sai Uppaluri",
+     "count": 6
+    }
+   ]
+  },
+  "section": {
+   "values": [
+    {
+     "value": "/stocks",
+     "displayAs": "Stocks",
+     "count": 943
+    },
+    {
+     "value": "/podcasts",
+     "displayAs": "Podcasts",
+     "count": 456
+    },
+    {
+     "value": "/podcasts/the-long-view",
+     "displayAs": "The Long View",
+     "count": 395
+    },
+    {
+     "value": "/funds",
+     "displayAs": "Funds",
+     "count": 363
+    },
+    {
+     "value": "/markets",
+     "displayAs": "Markets",
+     "count": 334
+    },
+    {
+     "value": "/portfolios",
+     "displayAs": "Portfolios",
+     "count": 268
+    },
+    {
+     "value": "/personal-finance",
+     "displayAs": "Personal Finance",
+     "count": 190
+    },
+    {
+     "value": "/financial-advisors",
+     "displayAs": "Financial Advisors",
+     "count": 158
+    },
+    {
+     "value": "/retirement",
+     "displayAs": "Retirement",
+     "count": 128
+    },
+    {
+     "value": "/sustainable-investing",
+     "displayAs": "Sustainable Investing",
+     "count": 85
+    },
+    {
+     "value": "/columns/rekenthaler-report",
+     "displayAs": "Rekenthaler Report",
+     "count": 61
+    },
+    {
+     "value": "/podcasts/the-morning-filter",
+     "displayAs": "The Morning Filter",
+     "count": 61
+    },
+    {
+     "value": "/economy",
+     "displayAs": "Economy",
+     "count": 49
+    },
+    {
+     "value": "/bonds",
+     "displayAs": "Bonds",
+     "count": 40
+    },
+    {
+     "value": "/alternative-investments",
+     "displayAs": "Alternative Investments",
+     "count": 16
+    },
+    {
+     "value": "/columns",
+     "displayAs": "Columns",
+     "count": 9
+    },
+    {
+     "value": "/columns/markets-brief",
+     "displayAs": "Markets Brief",
+     "count": 7
+    },
+    {
+     "value": "/investing-risk",
+     "displayAs": "Investing Risk",
+     "count": 2
+    },
+    {
+     "value": "/corrections",
+     "displayAs": "Corrections",
+     "count": 1
+    }
+   ]
+  }
+ },
+ "page": "60"
+}

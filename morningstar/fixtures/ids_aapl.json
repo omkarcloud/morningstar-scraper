@@ -1,0 +1,19 @@
+[
+ {
+  "name": "Apple Inc",
+  "performanceID": "0P000000GY",
+  "securityID": "0P000000GY",
+  "masterPortfolioID": null,
+  "fundID": null,
+  "ticker": "AAPL",
+  "exchange": "XNAS",
+  "exchangeCountry": "USA",
+  "investmentType": "EQ",
+  "cusip": "037833100",
+  "isin": "US0378331005",
+  "type": "EQ",
+  "performanceId": "0P000000GY",
+  "secId": "0P000000GY",
+  "securityId": "0P000000GY"
+ }
+]

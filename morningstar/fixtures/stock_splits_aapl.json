@@ -1,0 +1,30 @@
+{
+ "splitHistory": [
+  {
+   "date": "2020-08-31T05:00:00.000",
+   "ratio": "4:1",
+   "splitType": "SS"
+  },
+  {
+   "date": "2014-06-09T05:00:00.000",
+   "ratio": "7:1",
+   "splitType": "SS"
+  },
+  {
+   "date": "2005-02-28T06:00:00.000",
+   "ratio": "2:1",
+   "splitType": "SS"
+  },
+  {
+   "date": "2000-06-21T05:00:00.000",
+   "ratio": "2:1",
+   "splitType": "SS"
+  },
+  {
+   "date": "1987-06-16T05:00:00.000",
+   "ratio": "2:1",
+   "splitType": "SS"
+  }
+ ],
+ "splitOffHistory": []
+}

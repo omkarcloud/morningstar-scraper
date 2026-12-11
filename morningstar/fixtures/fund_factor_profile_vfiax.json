@@ -1,0 +1,170 @@
+{
+ "secId": "FOUSA00L8W",
+ "name": "Vanguard 500 Index Admiral",
+ "categoryId": "$FOCA$LB$$",
+ "categoryName": "Large Blend",
+ "indexId": "F00000P7NH",
+ "indexName": "Morningstar US Large Cap TR USD",
+ "indexEffectiveDate": "2026-10-31",
+ "categoryEffectiveDate": "2026-10-31",
+ "ticker": "VFIAX",
+ "id": "0P00002YHQ",
+ "effectiveDate": "2026-10-31",
+ "endDate": "2026-10-31",
+ "factors": {
+  "style": {
+   "categoryAvg": 53.280034,
+   "indexAvg": 54.305347,
+   "percentile": 50.572396,
+   "historicRange": [
+    {
+     "year": "1",
+     "min": 50.572396,
+     "max": 57.062956
+    },
+    {
+     "year": "3",
+     "min": 45.303069,
+     "max": 57.818783
+    },
+    {
+     "year": "5",
+     "min": 45.303069,
+     "max": 57.818783
+    }
+   ]
+  },
+  "yield": {
+   "categoryAvg": 53.11305,
+   "indexAvg": 63.046256,
+   "percentile": 64.636506,
+   "historicRange": [
+    {
+     "year": "1",
+     "min": 58.841453,
+     "max": 64.636506
+    },
+    {
+     "year": "3",
+     "min": 51.263034,
+     "max": 64.636506
+    },
+    {
+     "year": "5",
+     "min": 38.262554,
+     "max": 64.636506
+    }
+   ]
+  },
+  "quality": {
+   "categoryAvg": 21.0412,
+   "indexAvg": 32.02781,
+   "percentile": 27.154062,
+   "historicRange": [
+    {
+     "year": "1",
+     "min": 27.154062,
+     "max": 31.201919
+    },
+    {
+     "year": "3",
+     "min": 26.21335,
+     "max": 33.054253
+    },
+    {
+     "year": "5",
+     "min": 26.21335,
+     "max": 33.054253
+    }
+   ]
+  },
+  "momentum": {
+   "categoryAvg": 56.026686,
+   "indexAvg": 48.643497,
+   "percentile": 40.476888,
+   "historicRange": [
+    {
+     "year": "1",
+     "min": 40.476888,
+     "max": 54.235627
+    },
+    {
+     "year": "3",
+     "min": 29.450762,
+     "max": 54.235627
+    },
+    {
+     "year": "5",
+     "min": 29.450762,
+     "max": 58.145588
+    }
+   ]
+  },
+  "volatility": {
+   "categoryAvg": 81.639221,
+   "indexAvg": 63.478542,
+   "percentile": 57.925934,
+   "historicRange": [
+    {
+     "year": "1",
+     "min": 53.63572,
+     "max": 62.520154
+    },
+    {
+     "year": "3",
+     "min": 53.63572,
+     "max": 72.633005
+    },
+    {
+     "year": "5",
+     "min": 53.63572,
+     "max": 72.633005
+    }
+   ]
+  },
+  "liquidity": {
+   "categoryAvg": 89.467181,
+   "indexAvg": 78.833266,
+   "percentile": 72.344299,
+   "historicRange": [
+    {
+     "year": "1",
+     "min": 62.901236,
+     "max": 73.003172
+    },
+    {
+     "year": "3",
+     "min": 62.901236,
+     "max": 75.765568
+    },
+    {
+     "year": "5",
+     "min": 62.901236,
+     "max": 75.765568
+    }
+   ]
+  },
+  "size": {
+   "categoryAvg": 81.920129,
+   "indexAvg": 78.839508,
+   "percentile": 77.795468,
+   "historicRange": [
+    {
+     "year": "1",
+     "min": 75.825336,
+     "max": 78.290492
+    },
+    {
+     "year": "3",
+     "min": 75.825336,
+     "max": 81.24757
+    },
+    {
+     "year": "5",
+     "min": 75.825336,
+     "max": 83.447796
+    }
+   ]
+  }
+ }
+}

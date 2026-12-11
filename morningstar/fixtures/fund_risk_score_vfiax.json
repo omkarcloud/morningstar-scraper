@@ -1,0 +1,55 @@
+{
+ "riskScore": "73",
+ "riskLevel": "Aggressive",
+ "asOfDate": "2026-10-31T05:00:00.000",
+ "portfolioDate": null,
+ "privateAllocationPercent": null,
+ "pricingFrequencyName": "Daily",
+ "riskScoreRangeList": [
+  {
+   "riskScoreRegion": "US",
+   "rangeName": "Conservative",
+   "effectiveDate": "1900-01-01",
+   "riskLevel": "1",
+   "maximumScore": 28,
+   "minimumScore": 0,
+   "rangeDisplay": "0-28"
+  },
+  {
+   "riskScoreRegion": "US",
+   "rangeName": "Moderate",
+   "effectiveDate": "1900-01-01",
+   "riskLevel": "2",
+   "maximumScore": 54,
+   "minimumScore": 29,
+   "rangeDisplay": "29-54"
+  },
+  {
+   "riskScoreRegion": "US",
+   "rangeName": "Aggressive",
+   "effectiveDate": "1900-01-01",
+   "riskLevel": "3",
+   "maximumScore": 78,
+   "minimumScore": 55,
+   "rangeDisplay": "55-78"
+  },
+  {
+   "riskScoreRegion": "US",
+   "rangeName": "Very Aggressive",
+   "effectiveDate": "1900-01-01",
+   "riskLevel": "4",
+   "maximumScore": 99,
+   "minimumScore": 79,
+   "rangeDisplay": "79-99"
+  },
+  {
+   "riskScoreRegion": "US",
+   "rangeName": "Extreme",
+   "effectiveDate": "1900-01-01",
+   "riskLevel": "5",
+   "maximumScore": 500,
+   "minimumScore": 100,
+   "rangeDisplay": "100+"
+  }
+ ]
+}

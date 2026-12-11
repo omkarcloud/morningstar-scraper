@@ -1,0 +1,963 @@
+{
+ "rows": [
+  {
+   "type": "person",
+   "personId": "PS0000G3N9",
+   "name": "John Ternus",
+   "title": "Director and Chief Executive Officer",
+   "holding": "59567.0000",
+   "memberSince": "2013",
+   "age": "50",
+   "totalCompensation": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "compensation": [
+    {
+     "nameId": "salary",
+     "name": "Salary",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "bonus",
+     "name": "Bonus",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "otherAnnualIncome",
+     "name": "Annual Other Income",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "restrictedStockAward",
+     "name": "Restricted Stock Award",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "securitiesOptions",
+     "name": "Securities Options",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "LTIP-Payout",
+     "name": "LTIP Payout",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "non-EquityCompensation",
+     "name": "Non-Equity Compensation",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "otherCompensation",
+     "name": "Other Compensation",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   ]
+  },
+  {
+   "type": "person",
+   "personId": "PS0000F8K5",
+   "name": "Kevan Parekh",
+   "title": "Chief Financial Officer and Senior Vice President",
+   "holding": "17539.0000",
+   "memberSince": "2025",
+   "age": "54",
+   "totalCompensation": [
+    null,
+    null,
+    null,
+    null,
+    "22467309.00"
+   ],
+   "compensation": [
+    {
+     "nameId": "salary",
+     "name": "Salary",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      "891519.00"
+     ]
+    },
+    {
+     "nameId": "bonus",
+     "name": "Bonus",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "otherAnnualIncome",
+     "name": "Annual Other Income",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "restrictedStockAward",
+     "name": "Restricted Stock Award",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      "18433135.00"
+     ]
+    },
+    {
+     "nameId": "securitiesOptions",
+     "name": "Securities Options",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "LTIP-Payout",
+     "name": "LTIP Payout",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "non-EquityCompensation",
+     "name": "Non-Equity Compensation",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      "3120317.00"
+     ]
+    },
+    {
+     "nameId": "otherCompensation",
+     "name": "Other Compensation",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      "22338.00"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "person",
+   "personId": "PS000028BK",
+   "name": "Timothy D. Cook",
+   "title": "Executive Chairman of the Board",
+   "holding": "3237843.0000",
+   "memberSince": "1998",
+   "age": "65",
+   "totalCompensation": [
+    "98734394.00",
+    "99420097.00",
+    "63209845.00",
+    "74609802.00",
+    "74294811.00"
+   ],
+   "compensation": [
+    {
+     "nameId": "salary",
+     "name": "Salary",
+     "datum": [
+      "3000000.00",
+      "3000000.00",
+      "3000000.00",
+      "3000000.00",
+      "3000000.00"
+     ]
+    },
+    {
+     "nameId": "bonus",
+     "name": "Bonus",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "otherAnnualIncome",
+     "name": "Annual Other Income",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "restrictedStockAward",
+     "name": "Restricted Stock Award",
+     "datum": [
+      "82347835.00",
+      "82994164.00",
+      "46970283.00",
+      "58088946.00",
+      "57535293.00"
+     ]
+    },
+    {
+     "nameId": "securitiesOptions",
+     "name": "Securities Options",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "LTIP-Payout",
+     "name": "LTIP Payout",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "non-EquityCompensation",
+     "name": "Non-Equity Compensation",
+     "datum": [
+      "12000000.00",
+      "12000000.00",
+      "10713450.00",
+      "12000000.00",
+      "12000000.00"
+     ]
+    },
+    {
+     "nameId": "otherCompensation",
+     "name": "Other Compensation",
+     "datum": [
+      "1386559.00",
+      "1425933.00",
+      "2526112.00",
+      "1520856.00",
+      "1759518.00"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "person",
+   "personId": "PS0000B6SC",
+   "name": "Deirdre O'Brien",
+   "title": "Senior Vice President, Retail and People",
+   "holding": "136810.0000",
+   "memberSince": "2019",
+   "age": "59",
+   "totalCompensation": [
+    "27020811.00",
+    "27151798.00",
+    "26937010.00",
+    "27179257.00",
+    "27047633.00"
+   ],
+   "compensation": [
+    {
+     "nameId": "salary",
+     "name": "Salary",
+     "datum": [
+      "1000000.00",
+      "1000000.00",
+      "1000000.00",
+      "1000000.00",
+      "1000000.00"
+     ]
+    },
+    {
+     "nameId": "bonus",
+     "name": "Bonus",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "otherAnnualIncome",
+     "name": "Annual Other Income",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "restrictedStockAward",
+     "name": "Restricted Stock Award",
+     "datum": [
+      "21959620.00",
+      "22132015.00",
+      "22323641.00",
+      "22157075.00",
+      "22009766.00"
+     ]
+    },
+    {
+     "nameId": "securitiesOptions",
+     "name": "Securities Options",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "LTIP-Payout",
+     "name": "LTIP Payout",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "non-EquityCompensation",
+     "name": "Non-Equity Compensation",
+     "datum": [
+      "4000000.00",
+      "4000000.00",
+      "3571150.00",
+      "4000000.00",
+      "4000000.00"
+     ]
+    },
+    {
+     "nameId": "otherCompensation",
+     "name": "Other Compensation",
+     "datum": [
+      "61191.00",
+      "19783.00",
+      "42219.00",
+      "22182.00",
+      "37867.00"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "person",
+   "personId": "PS00003BJC",
+   "name": "Katherine L. Adams",
+   "title": "Senior Vice President",
+   "holding": "175408.0000",
+   "memberSince": "2017",
+   "age": "60",
+   "totalCompensation": [
+    "26974153.00",
+    "27147223.00",
+    "26941705.00",
+    "27179257.00",
+    "27032248.00"
+   ],
+   "compensation": [
+    {
+     "nameId": "salary",
+     "name": "Salary",
+     "datum": [
+      "1000000.00",
+      "1000000.00",
+      "1000000.00",
+      "1000000.00",
+      "1000000.00"
+     ]
+    },
+    {
+     "nameId": "bonus",
+     "name": "Bonus",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "otherAnnualIncome",
+     "name": "Annual Other Income",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "restrictedStockAward",
+     "name": "Restricted Stock Award",
+     "datum": [
+      "21959620.00",
+      "22132015.00",
+      "22323641.00",
+      "22157075.00",
+      "22009766.00"
+     ]
+    },
+    {
+     "nameId": "securitiesOptions",
+     "name": "Securities Options",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "LTIP-Payout",
+     "name": "LTIP Payout",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "non-EquityCompensation",
+     "name": "Non-Equity Compensation",
+     "datum": [
+      "4000000.00",
+      "4000000.00",
+      "3571150.00",
+      "4000000.00",
+      "4000000.00"
+     ]
+    },
+    {
+     "nameId": "otherCompensation",
+     "name": "Other Compensation",
+     "datum": [
+      "14533.00",
+      "15208.00",
+      "46914.00",
+      "22182.00",
+      "22482.00"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "person",
+   "personId": "PS0000FPWL",
+   "name": "Sabih Khan",
+   "title": "Chief Operating Officer",
+   "holding": "1010919.0000",
+   "memberSince": "1995",
+   "age": "59",
+   "totalCompensation": [
+    null,
+    null,
+    null,
+    null,
+    "27031671.00"
+   ],
+   "compensation": [
+    {
+     "nameId": "salary",
+     "name": "Salary",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      "1000000.00"
+     ]
+    },
+    {
+     "nameId": "bonus",
+     "name": "Bonus",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "otherAnnualIncome",
+     "name": "Annual Other Income",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "restrictedStockAward",
+     "name": "Restricted Stock Award",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      "22009766.00"
+     ]
+    },
+    {
+     "nameId": "securitiesOptions",
+     "name": "Securities Options",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "LTIP-Payout",
+     "name": "LTIP Payout",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "non-EquityCompensation",
+     "name": "Non-Equity Compensation",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      "4000000.00"
+     ]
+    },
+    {
+     "nameId": "otherCompensation",
+     "name": "Other Compensation",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      "21905.00"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "person",
+   "personId": "PS0000FV7I",
+   "name": "Ben Borders",
+   "title": "Principal Accounting Officer and Senior Director, Corporate Accounting",
+   "holding": "38288.0000",
+   "memberSince": "2010",
+   "age": "45",
+   "totalCompensation": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "compensation": [
+    {
+     "nameId": "salary",
+     "name": "Salary",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "bonus",
+     "name": "Bonus",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "otherAnnualIncome",
+     "name": "Annual Other Income",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "restrictedStockAward",
+     "name": "Restricted Stock Award",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "securitiesOptions",
+     "name": "Securities Options",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "LTIP-Payout",
+     "name": "LTIP Payout",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "non-EquityCompensation",
+     "name": "Non-Equity Compensation",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "otherCompensation",
+     "name": "Other Compensation",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   ]
+  },
+  {
+   "type": "person",
+   "personId": "PS0000BD4C",
+   "name": "Jennifer G. Newstead",
+   "title": "Senior Vice President, General Counsel and Secretary",
+   "holding": "20404.0000",
+   "memberSince": "2026",
+   "age": null,
+   "totalCompensation": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "compensation": [
+    {
+     "nameId": "salary",
+     "name": "Salary",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "bonus",
+     "name": "Bonus",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "otherAnnualIncome",
+     "name": "Annual Other Income",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "restrictedStockAward",
+     "name": "Restricted Stock Award",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "securitiesOptions",
+     "name": "Securities Options",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "LTIP-Payout",
+     "name": "LTIP Payout",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "non-EquityCompensation",
+     "name": "Non-Equity Compensation",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "otherCompensation",
+     "name": "Other Compensation",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   ]
+  },
+  {
+   "type": "total",
+   "personId": "totalKeyCompensation",
+   "name": "Compensation for all Key Executives",
+   "totalCompensation": [
+    "152729358.00",
+    "153719118.00",
+    "117088560.00",
+    "128968316.00",
+    "177873672.00"
+   ],
+   "compensation": [
+    {
+     "nameId": "totalSalary",
+     "name": "Salary",
+     "datum": [
+      "5000000.00",
+      "5000000.00",
+      "5000000.00",
+      "5000000.00",
+      "6891519.00"
+     ]
+    },
+    {
+     "nameId": "totalBonus",
+     "name": "Bonus",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "totalOtherAnnualIncome",
+     "name": "Annual Other Income",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "totalStockAward",
+     "name": "Restricted Stock Award",
+     "datum": [
+      "126267075.00",
+      "127258194.00",
+      "91617565.00",
+      "102403096.00",
+      "141997726.00"
+     ]
+    },
+    {
+     "nameId": "totalOptions",
+     "name": "Securities Options",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "totalLTIP-Payout",
+     "name": "LTIP Payout",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "totalNon-Equity",
+     "name": "Non-Equity Compensation",
+     "datum": [
+      "20000000.00",
+      "20000000.00",
+      "17855750.00",
+      "20000000.00",
+      "27120317.00"
+     ]
+    },
+    {
+     "nameId": "totalOther",
+     "name": "Other Compensation",
+     "datum": [
+      "1462283.00",
+      "1460924.00",
+      "2615245.00",
+      "1565220.00",
+      "1864110.00"
+     ]
+    }
+   ]
+  }
+ ],
+ "datesDef": [
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "currency": "USD",
+ "template": ""
+}

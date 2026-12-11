@@ -1,0 +1,48 @@
+{
+ "year": 3,
+ "maxDrawDownAsOfDate": "2026-11-30T06:00:00.000",
+ "fundName": "Vanguard 500 Index Admiral",
+ "indexName": "Morningstar US Large Cap TR USD",
+ "categoryName": "Large Blend",
+ "peakDate": "2025-02-01T00:00:00.000",
+ "valleyDate": "2025-04-30T00:00:00.000",
+ "duration": 3.0,
+ "inceptionDate": "2000-11-13T06:00:00.000",
+ "calculationBenchmark": "Morningstar US Total Market TR USD",
+ "cur": "USD",
+ "measureMap": {
+  "fund": {
+   "secId": "FOUSA00L8W",
+   "asOfDate": "2026-11-30T06:00:00.000",
+   "upside": 98.901,
+   "downside": 95.264,
+   "maxDrawDown": -7.5067222631,
+   "peakDate": "2025-02-01T00:00:00.000",
+   "valleyDate": "2025-04-30T00:00:00.000",
+   "duration": 3.0,
+   "isAddExtendedFlag": false
+  },
+  "index": {
+   "secId": "F00000P7NH",
+   "asOfDate": "2026-11-30T06:00:00.000",
+   "upside": null,
+   "downside": null,
+   "maxDrawDown": -7.6257727378,
+   "peakDate": "2025-02-01T00:00:00.000",
+   "valleyDate": "2025-04-30T00:00:00.000",
+   "duration": 3.0,
+   "isAddExtendedFlag": false
+  },
+  "category": {
+   "secId": "$FOCA$LB$$",
+   "asOfDate": "2026-11-30T06:00:00.000",
+   "upside": 92.706,
+   "downside": 95.942,
+   "maxDrawDown": -7.6721620513,
+   "peakDate": "2024-12-01T00:00:00.000",
+   "valleyDate": "2025-04-30T00:00:00.000",
+   "duration": 5.0,
+   "isAddExtendedFlag": false
+  }
+ }
+}

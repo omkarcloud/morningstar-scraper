@@ -1,0 +1,315 @@
+{
+ "currency": "USD",
+ "asOfDate": "2026-09-30T05:00:00.000",
+ "expectedFiscalYearEnd": "2027-09-25T05:00:00.000",
+ "dataList": [
+  {
+   "fiscalPeriodDate": "2017-09-30T05:00:00.000",
+   "fiscalPeriodYearMonth": "2017-09",
+   "revenuePer": {
+    "yearOverYear": 6.3,
+    "threeYearAvg": 7.84,
+    "fiveYearAvg": 7.93,
+    "tenYearAvg": 25.02
+   },
+   "operatingIncome": {
+    "yearOverYear": 2.2,
+    "threeYearAvg": 5.32,
+    "fiveYearAvg": 2.12,
+    "tenYearAvg": 30.13
+   },
+   "netIncomePer": {
+    "yearOverYear": 5.83,
+    "threeYearAvg": 6.96,
+    "fiveYearAvg": 2.99,
+    "tenYearAvg": 30.05
+   },
+   "epsPer": {
+    "yearOverYear": 10.83,
+    "threeYearAvg": 12.61,
+    "fiveYearAvg": 7.86,
+    "tenYearAvg": 32.28
+   }
+  },
+  {
+   "fiscalPeriodDate": "2018-09-30T05:00:00.000",
+   "fiscalPeriodYearMonth": "2018-09",
+   "revenuePer": {
+    "yearOverYear": 15.86,
+    "threeYearAvg": 4.35,
+    "fiveYearAvg": 9.22,
+    "tenYearAvg": 21.63
+   },
+   "operatingIncome": {
+    "yearOverYear": 15.57,
+    "threeYearAvg": -0.16,
+    "fiveYearAvg": 7.67,
+    "tenYearAvg": 23.88
+   },
+   "netIncomePer": {
+    "yearOverYear": 23.12,
+    "threeYearAvg": 3.69,
+    "fiveYearAvg": 9.96,
+    "tenYearAvg": 25.55
+   },
+   "epsPer": {
+    "yearOverYear": 29.32,
+    "threeYearAvg": 8.91,
+    "fiveYearAvg": 15.96,
+    "tenYearAvg": 28.52
+   }
+  },
+  {
+   "fiscalPeriodDate": "2019-09-30T05:00:00.000",
+   "fiscalPeriodYearMonth": "2019-09",
+   "revenuePer": {
+    "yearOverYear": -2.04,
+    "threeYearAvg": 6.46,
+    "fiveYearAvg": 7.31,
+    "tenYearAvg": 19.75
+   },
+   "operatingIncome": {
+    "yearOverYear": -9.83,
+    "threeYearAvg": 2.12,
+    "fiveYearAvg": 4.02,
+    "tenYearAvg": 18.47
+   },
+   "netIncomePer": {
+    "yearOverYear": -7.18,
+    "threeYearAvg": 6.54,
+    "fiveYearAvg": 6.94,
+    "tenYearAvg": 20.97
+   },
+   "epsPer": {
+    "yearOverYear": -0.25,
+    "threeYearAvg": 12.68,
+    "fiveYearAvg": 13.01,
+    "tenYearAvg": 24.8
+   }
+  },
+  {
+   "fiscalPeriodDate": "2020-09-30T05:00:00.000",
+   "fiscalPeriodYearMonth": "2020-09",
+   "revenuePer": {
+    "yearOverYear": 5.51,
+    "threeYearAvg": 6.19,
+    "fiveYearAvg": 3.27,
+    "tenYearAvg": 15.46
+   },
+   "operatingIncome": {
+    "yearOverYear": 3.69,
+    "threeYearAvg": 2.62,
+    "fiveYearAvg": -1.43,
+    "tenYearAvg": 13.68
+   },
+   "netIncomePer": {
+    "yearOverYear": 3.9,
+    "threeYearAvg": 5.89,
+    "fiveYearAvg": 1.46,
+    "tenYearAvg": 15.15
+   },
+   "epsPer": {
+    "yearOverYear": 10.44,
+    "threeYearAvg": 12.52,
+    "fiveYearAvg": 7.31,
+    "tenYearAvg": 19.75
+   }
+  },
+  {
+   "fiscalPeriodDate": "2021-09-30T05:00:00.000",
+   "fiscalPeriodYearMonth": "2021-09",
+   "revenuePer": {
+    "yearOverYear": 33.26,
+    "threeYearAvg": 11.26,
+    "fiveYearAvg": 11.15,
+    "tenYearAvg": 12.95
+   },
+   "operatingIncome": {
+    "yearOverYear": 64.36,
+    "threeYearAvg": 15.4,
+    "fiveYearAvg": 12.66,
+    "tenYearAvg": 12.42
+   },
+   "netIncomePer": {
+    "yearOverYear": 64.92,
+    "threeYearAvg": 16.73,
+    "fiveYearAvg": 15.69,
+    "tenYearAvg": 13.83
+   },
+   "epsPer": {
+    "yearOverYear": 71.04,
+    "threeYearAvg": 23.48,
+    "fiveYearAvg": 21.98,
+    "tenYearAvg": 18.96
+   }
+  },
+  {
+   "fiscalPeriodDate": "2022-09-30T05:00:00.000",
+   "fiscalPeriodYearMonth": "2022-09",
+   "revenuePer": {
+    "yearOverYear": 7.79,
+    "threeYearAvg": 14.87,
+    "fiveYearAvg": 11.46,
+    "tenYearAvg": 9.68
+   },
+   "operatingIncome": {
+    "yearOverYear": 9.63,
+    "threeYearAvg": 23.16,
+    "fiveYearAvg": 14.25,
+    "tenYearAvg": 8.02
+   },
+   "netIncomePer": {
+    "yearOverYear": 5.41,
+    "threeYearAvg": 21.78,
+    "fiveYearAvg": 15.6,
+    "tenYearAvg": 9.11
+   },
+   "epsPer": {
+    "yearOverYear": 8.91,
+    "threeYearAvg": 27.18,
+    "fiveYearAvg": 21.55,
+    "tenYearAvg": 14.5
+   }
+  },
+  {
+   "fiscalPeriodDate": "2023-09-30T05:00:00.000",
+   "fiscalPeriodYearMonth": "2023-09",
+   "revenuePer": {
+    "yearOverYear": -2.8,
+    "threeYearAvg": 11.77,
+    "fiveYearAvg": 7.61,
+    "tenYearAvg": 8.41
+   },
+   "operatingIncome": {
+    "yearOverYear": -4.3,
+    "threeYearAvg": 19.91,
+    "fiveYearAvg": 10.02,
+    "tenYearAvg": 8.84
+   },
+   "netIncomePer": {
+    "yearOverYear": -2.81,
+    "threeYearAvg": 19.1,
+    "fiveYearAvg": 10.26,
+    "tenYearAvg": 10.11
+   },
+   "epsPer": {
+    "yearOverYear": 0.33,
+    "threeYearAvg": 23.18,
+    "fiveYearAvg": 15.52,
+    "tenYearAvg": 15.75
+   }
+  },
+  {
+   "fiscalPeriodDate": "2024-09-30T05:00:00.000",
+   "fiscalPeriodYearMonth": "2024-09",
+   "revenuePer": {
+    "yearOverYear": 2.02,
+    "threeYearAvg": 2.25,
+    "fiveYearAvg": 8.49,
+    "tenYearAvg": 7.9
+   },
+   "operatingIncome": {
+    "yearOverYear": 7.8,
+    "threeYearAvg": 4.19,
+    "fiveYearAvg": 14.02,
+    "tenYearAvg": 8.91
+   },
+   "netIncomePer": {
+    "yearOverYear": -3.36,
+    "threeYearAvg": -0.33,
+    "fiveYearAvg": 11.15,
+    "tenYearAvg": 9.02
+   },
+   "epsPer": {
+    "yearOverYear": -0.82,
+    "threeYearAvg": 2.72,
+    "fiveYearAvg": 15.41,
+    "tenYearAvg": 14.19
+   }
+  },
+  {
+   "fiscalPeriodDate": "2025-09-30T05:00:00.000",
+   "fiscalPeriodYearMonth": "2025-09",
+   "revenuePer": {
+    "yearOverYear": 6.43,
+    "threeYearAvg": 1.81,
+    "fiveYearAvg": 8.68,
+    "tenYearAvg": 5.94
+   },
+   "operatingIncome": {
+    "yearOverYear": 7.98,
+    "threeYearAvg": 3.66,
+    "fiveYearAvg": 14.95,
+    "tenYearAvg": 6.45
+   },
+   "netIncomePer": {
+    "yearOverYear": 19.5,
+    "threeYearAvg": 3.92,
+    "fiveYearAvg": 14.3,
+    "tenYearAvg": 7.69
+   },
+   "epsPer": {
+    "yearOverYear": 22.7,
+    "threeYearAvg": 6.88,
+    "fiveYearAvg": 17.86,
+    "tenYearAvg": 12.46
+   }
+  },
+  {
+   "fiscalPeriodDate": "2026-09-30T05:00:00.000",
+   "fiscalPeriodYearMonth": "2026-09",
+   "revenuePer": {
+    "yearOverYear": 15.06,
+    "threeYearAvg": 7.7,
+    "fiveYearAvg": 5.53,
+    "tenYearAvg": 8.3
+   },
+   "operatingIncome": {
+    "yearOverYear": 18.8,
+    "threeYearAvg": 11.41,
+    "fiveYearAvg": 7.73,
+    "tenYearAvg": 10.17
+   },
+   "netIncomePer": {
+    "yearOverYear": 18.0,
+    "threeYearAvg": 10.87,
+    "fiveYearAvg": 6.9,
+    "tenYearAvg": 11.21
+   },
+   "epsPer": {
+    "yearOverYear": 20.38,
+    "threeYearAvg": 13.57,
+    "fiveYearAvg": 9.87,
+    "tenYearAvg": 15.76
+   }
+  },
+  {
+   "fiscalPeriodDate": "2026-09-30T05:00:00.000",
+   "fiscalPeriodYearMonth": "Latest Qtr",
+   "revenuePer": {
+    "yearOverYear": null,
+    "threeYearAvg": null,
+    "fiveYearAvg": null,
+    "tenYearAvg": null
+   },
+   "operatingIncome": {
+    "yearOverYear": null,
+    "threeYearAvg": null,
+    "fiveYearAvg": null,
+    "tenYearAvg": null
+   },
+   "netIncomePer": {
+    "yearOverYear": null,
+    "threeYearAvg": null,
+    "fiveYearAvg": null,
+    "tenYearAvg": null
+   },
+   "epsPer": {
+    "yearOverYear": null,
+    "threeYearAvg": null,
+    "fiveYearAvg": null,
+    "tenYearAvg": null
+   }
+  }
+ ]
+}

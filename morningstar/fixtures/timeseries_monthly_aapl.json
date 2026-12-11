@@ -1,0 +1,124 @@
+[
+ {
+  "queryKey": "0P000000GY",
+  "series": [
+   {
+    "open": 278.01,
+    "high": 288.62,
+    "low": 266.95,
+    "close": 271.86,
+    "volume": 924529010,
+    "previousClose": 278.85,
+    "date": "2025-12-31"
+   },
+   {
+    "open": 272.255,
+    "high": 277.84,
+    "low": 243.42,
+    "close": 259.48,
+    "volume": 1040017271,
+    "previousClose": 271.86,
+    "date": "2026-01-31"
+   },
+   {
+    "open": 260.03,
+    "high": 280.905,
+    "low": 255.45,
+    "close": 264.18,
+    "volume": 986636681,
+    "previousClose": 259.48,
+    "date": "2026-02-28"
+   },
+   {
+    "open": 262.41,
+    "high": 266.53,
+    "low": 245.51,
+    "close": 253.79,
+    "volume": 895384616,
+    "previousClose": 264.18,
+    "date": "2026-03-31"
+   },
+   {
+    "open": 254.08,
+    "high": 276.0,
+    "low": 245.7,
+    "close": 271.35,
+    "volume": 907538475,
+    "previousClose": 253.79,
+    "date": "2026-04-30"
+   },
+   {
+    "open": 278.855,
+    "high": 315.0,
+    "low": 274.8601,
+    "close": 312.06,
+    "volume": 981286386,
+    "previousClose": 271.35,
+    "date": "2026-05-31"
+   },
+   {
+    "open": 309.625,
+    "high": 317.4,
+    "low": 273.75,
+    "close": 289.36,
+    "volume": 1401452677,
+    "previousClose": 312.06,
+    "date": "2026-06-30"
+   },
+   {
+    "open": 293.44,
+    "high": 344.5699,
+    "low": 289.195,
+    "close": 308.91,
+    "volume": 1198909236,
+    "previousClose": 289.36,
+    "date": "2026-07-31"
+   },
+   {
+    "open": 309.58,
+    "high": 322.37,
+    "low": 300.57,
+    "close": 316.85,
+    "volume": 902409129,
+    "previousClose": 308.91,
+    "date": "2026-08-31"
+   },
+   {
+    "open": 316.98,
+    "high": 345.34,
+    "low": 309.9,
+    "close": 333.02,
+    "volume": 899301954,
+    "previousClose": 316.85,
+    "date": "2026-09-30"
+   },
+   {
+    "open": 330.0,
+    "high": 351.73,
+    "low": 325.81,
+    "close": 344.63,
+    "volume": 877798612,
+    "previousClose": 333.02,
+    "date": "2026-10-31"
+   },
+   {
+    "open": 342.67,
+    "high": 360.83,
+    "low": 325.33,
+    "close": 354.0,
+    "volume": 1005355457,
+    "previousClose": 344.63,
+    "date": "2026-11-30"
+   },
+   {
+    "open": 350.985,
+    "high": 354.7,
+    "low": 343.72,
+    "close": 352.27,
+    "volume": 237040411,
+    "previousClose": 354.0,
+    "date": "2026-12-09"
+   }
+  ]
+ }
+]

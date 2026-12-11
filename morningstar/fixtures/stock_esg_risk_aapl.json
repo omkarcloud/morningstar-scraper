@@ -1,0 +1,17 @@
+{
+ "susEsgRiskScore": 16.63,
+ "susEsgRiskGlobes": null,
+ "susEsgRiskCategory": "Low",
+ "comHighestControversyLevel": 3,
+ "comControversyLevelDescriptor": "Significant",
+ "comHighestControversyTopics": "Customer",
+ "notableIssue1Name": "Overall",
+ "notableIssue2Name": "Overall",
+ "notableIssue3Name": "Overall",
+ "notableIssue1": "Human Capital",
+ "notableIssue2": "Business Ethics",
+ "notableIssue3": "Data Privacy & Cybersecurity",
+ "asOfDate": "2026-12-03T06:00:00.000",
+ "subIndustry": "Technology Hardware",
+ "controversyAsOfDate": "2026-12-08T06:00:00.000"
+}

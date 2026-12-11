@@ -1,0 +1,739 @@
+{
+ "rows": [
+  {
+   "type": "person",
+   "personId": "PS000028BK",
+   "name": "Timothy D. Cook",
+   "title": "Executive Chairman of the Board",
+   "memberSince": "2011",
+   "age": "65",
+   "committee": null,
+   "totalCompensation": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "compensation": [
+    {
+     "nameId": "salary",
+     "name": "Salary",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "restrictedStockAward",
+     "name": "Restricted Stock Award",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "securitiesOptions",
+     "name": "Securities Options",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "non-EquityCompensation",
+     "name": "Non-Equity Compensation",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "OTHER_COMPENSATION",
+     "name": "Other Compensation",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   ]
+  },
+  {
+   "type": "person",
+   "personId": "PS0000AIJC",
+   "name": "Wanda M. Austin",
+   "title": "Independent Director",
+   "memberSince": "2024",
+   "age": "71",
+   "committee": "Audit",
+   "totalCompensation": [
+    null,
+    null,
+    null,
+    "375966.00",
+    "412850.00"
+   ],
+   "compensation": [
+    {
+     "nameId": "salary",
+     "name": "Salary",
+     "datum": [
+      null,
+      null,
+      null,
+      "75000.00",
+      "100000.00"
+     ]
+    },
+    {
+     "nameId": "restrictedStockAward",
+     "name": "Restricted Stock Award",
+     "datum": [
+      null,
+      null,
+      null,
+      "275033.00",
+      "310035.00"
+     ]
+    },
+    {
+     "nameId": "securitiesOptions",
+     "name": "Securities Options",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "non-EquityCompensation",
+     "name": "Non-Equity Compensation",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "OTHER_COMPENSATION",
+     "name": "Other Compensation",
+     "datum": [
+      null,
+      null,
+      null,
+      "25933.00",
+      "2815.00"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "person",
+   "personId": "PS0000012M",
+   "name": "Alex Gorsky",
+   "title": "Independent Director",
+   "memberSince": "2021",
+   "age": "65",
+   "committee": "Nominating, People and Compensation",
+   "totalCompensation": [
+    null,
+    "453185.00",
+    "377043.00",
+    "380017.00",
+    "416492.00"
+   ],
+   "compensation": [
+    {
+     "nameId": "salary",
+     "name": "Salary",
+     "datum": [
+      null,
+      "100000.00",
+      "100000.00",
+      "100000.00",
+      "100000.00"
+     ]
+    },
+    {
+     "nameId": "restrictedStockAward",
+     "name": "Restricted Stock Award",
+     "datum": [
+      null,
+      "348235.00",
+      "275022.00",
+      "275033.00",
+      "310035.00"
+     ]
+    },
+    {
+     "nameId": "securitiesOptions",
+     "name": "Securities Options",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "non-EquityCompensation",
+     "name": "Non-Equity Compensation",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "OTHER_COMPENSATION",
+     "name": "Other Compensation",
+     "datum": [
+      null,
+      "4950.00",
+      "2021.00",
+      "4984.00",
+      "6457.00"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "person",
+   "personId": "PS00001PVY",
+   "name": "Andrea Jung",
+   "title": "Independent Director",
+   "memberSince": "2008",
+   "age": "67",
+   "committee": "Nominating, People and Compensation",
+   "totalCompensation": [
+    "392382.00",
+    "409509.00",
+    "414431.00",
+    "425532.00",
+    "458020.00"
+   ],
+   "compensation": [
+    {
+     "nameId": "salary",
+     "name": "Salary",
+     "datum": [
+      "130000.00",
+      "130000.00",
+      "132500.00",
+      "140000.00",
+      "140000.00"
+     ]
+    },
+    {
+     "nameId": "restrictedStockAward",
+     "name": "Restricted Stock Award",
+     "datum": [
+      "249958.00",
+      "274941.00",
+      "275022.00",
+      "275033.00",
+      "310035.00"
+     ]
+    },
+    {
+     "nameId": "securitiesOptions",
+     "name": "Securities Options",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "non-EquityCompensation",
+     "name": "Non-Equity Compensation",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "OTHER_COMPENSATION",
+     "name": "Other Compensation",
+     "datum": [
+      "12424.00",
+      "4568.00",
+      "6909.00",
+      "10499.00",
+      "7985.00"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "person",
+   "personId": "PS000005FA",
+   "name": "Arthur D. Levinson",
+   "title": "Lead Independent Director",
+   "memberSince": "2000",
+   "age": "75",
+   "committee": "People and Compensation",
+   "totalCompensation": [
+    "556756.00",
+    "562458.00",
+    "555276.00",
+    "562744.00",
+    "557231.00"
+   ],
+   "compensation": [
+    {
+     "nameId": "salary",
+     "name": "Salary",
+     "datum": [
+      "300000.00",
+      "275000.00",
+      "275000.00",
+      "275000.00",
+      "275000.00"
+     ]
+    },
+    {
+     "nameId": "restrictedStockAward",
+     "name": "Restricted Stock Award",
+     "datum": [
+      "249958.00",
+      "274941.00",
+      "275022.00",
+      "275033.00",
+      "274956.00"
+     ]
+    },
+    {
+     "nameId": "securitiesOptions",
+     "name": "Securities Options",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "non-EquityCompensation",
+     "name": "Non-Equity Compensation",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "OTHER_COMPENSATION",
+     "name": "Other Compensation",
+     "datum": [
+      "6798.00",
+      "12517.00",
+      "5254.00",
+      "12711.00",
+      "7275.00"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "person",
+   "personId": "PS000025SE",
+   "name": "Monica C. Lozano",
+   "title": "Independent Director",
+   "memberSince": "2021",
+   "age": "69",
+   "committee": "Audit",
+   "totalCompensation": [
+    "368905.00",
+    "376474.00",
+    "377902.00",
+    "381125.00",
+    "412956.00"
+   ],
+   "compensation": [
+    {
+     "nameId": "salary",
+     "name": "Salary",
+     "datum": [
+      "75000.00",
+      "100000.00",
+      "100000.00",
+      "100000.00",
+      "100000.00"
+     ]
+    },
+    {
+     "nameId": "restrictedStockAward",
+     "name": "Restricted Stock Award",
+     "datum": [
+      "286322.00",
+      "274941.00",
+      "275022.00",
+      "275033.00",
+      "310035.00"
+     ]
+    },
+    {
+     "nameId": "securitiesOptions",
+     "name": "Securities Options",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "non-EquityCompensation",
+     "name": "Non-Equity Compensation",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "OTHER_COMPENSATION",
+     "name": "Other Compensation",
+     "datum": [
+      "7583.00",
+      "1533.00",
+      "2880.00",
+      "6092.00",
+      "2921.00"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "person",
+   "personId": "PS00001H7L",
+   "name": "Ronald D. Sugar",
+   "title": "Independent Director",
+   "memberSince": "2010",
+   "age": "77",
+   "committee": "Audit",
+   "totalCompensation": [
+    "400145.00",
+    "423947.00",
+    "426850.00",
+    "436551.00",
+    "471283.00"
+   ],
+   "compensation": [
+    {
+     "nameId": "salary",
+     "name": "Salary",
+     "datum": [
+      "135000.00",
+      "135000.00",
+      "137500.00",
+      "145000.00",
+      "145000.00"
+     ]
+    },
+    {
+     "nameId": "restrictedStockAward",
+     "name": "Restricted Stock Award",
+     "datum": [
+      "249958.00",
+      "274941.00",
+      "275022.00",
+      "275033.00",
+      "310035.00"
+     ]
+    },
+    {
+     "nameId": "securitiesOptions",
+     "name": "Securities Options",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "non-EquityCompensation",
+     "name": "Non-Equity Compensation",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "OTHER_COMPENSATION",
+     "name": "Other Compensation",
+     "datum": [
+      "15187.00",
+      "14006.00",
+      "14328.00",
+      "16518.00",
+      "16248.00"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "person",
+   "personId": "PS0000G3N9",
+   "name": "John Ternus",
+   "title": "Director and Chief Executive Officer",
+   "memberSince": "2026",
+   "age": "50",
+   "committee": null,
+   "totalCompensation": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "compensation": [
+    {
+     "nameId": "salary",
+     "name": "Salary",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "restrictedStockAward",
+     "name": "Restricted Stock Award",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "securitiesOptions",
+     "name": "Securities Options",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "non-EquityCompensation",
+     "name": "Non-Equity Compensation",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "OTHER_COMPENSATION",
+     "name": "Other Compensation",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   ]
+  },
+  {
+   "type": "person",
+   "personId": "PS00001M37",
+   "name": "Susan L. Wagner",
+   "title": "Independent Director",
+   "memberSince": "2014",
+   "age": "64",
+   "committee": "Audit, Nominating",
+   "totalCompensation": [
+    "379037.00",
+    "405418.00",
+    "406522.00",
+    "416275.00",
+    "445373.00"
+   ],
+   "compensation": [
+    {
+     "nameId": "salary",
+     "name": "Salary",
+     "datum": [
+      "125000.00",
+      "125000.00",
+      "127500.00",
+      "135000.00",
+      "135000.00"
+     ]
+    },
+    {
+     "nameId": "restrictedStockAward",
+     "name": "Restricted Stock Award",
+     "datum": [
+      "249958.00",
+      "274941.00",
+      "275022.00",
+      "275033.00",
+      "310035.00"
+     ]
+    },
+    {
+     "nameId": "securitiesOptions",
+     "name": "Securities Options",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "non-EquityCompensation",
+     "name": "Non-Equity Compensation",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "OTHER_COMPENSATION",
+     "name": "Other Compensation",
+     "datum": [
+      "4079.00",
+      "5477.00",
+      "4000.00",
+      "6242.00",
+      "338.00"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "total",
+   "personId": "totalBoardOfDirectors",
+   "name": "Compensation for all Board of Directors",
+   "totalCompensation": [
+    "2097225.00",
+    "2630991.00",
+    "2558024.00",
+    "2978210.00",
+    "3174205.00"
+   ],
+   "compensation": [
+    {
+     "nameId": "totalSalary",
+     "name": "Salary",
+     "datum": [
+      "765000.00",
+      "865000.00",
+      "872500.00",
+      "970000.00",
+      "995000.00"
+     ]
+    },
+    {
+     "nameId": "totalStockAward",
+     "name": "Restricted Stock Award",
+     "datum": [
+      "1286154.00",
+      "1722940.00",
+      "1650132.00",
+      "1925231.00",
+      "2135166.00"
+     ]
+    },
+    {
+     "nameId": "totalOptions",
+     "name": "Securities Options",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "totalNon-Equity",
+     "name": "Non-Equity Compensation",
+     "datum": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "nameId": "totalOther",
+     "name": "Other Compensation",
+     "datum": [
+      "46071.00",
+      "43051.00",
+      "35392.00",
+      "82979.00",
+      "44039.00"
+     ]
+    }
+   ]
+  }
+ ],
+ "datesDef": [
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "currency": "USD",
+ "template": ""
+}

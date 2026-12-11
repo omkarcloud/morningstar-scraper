@@ -1,0 +1,19 @@
+[
+ {
+  "name": "Vanguard 500 Index Admiral",
+  "performanceID": "0P00002YHQ",
+  "securityID": "FOUSA00L8W",
+  "masterPortfolioID": "3530",
+  "fundID": "FSUSA002QH",
+  "ticker": "VFIAX",
+  "exchange": "XNAS",
+  "exchangeCountry": "USA",
+  "investmentType": "FO",
+  "cusip": "922908710",
+  "isin": "US9229087104",
+  "type": "FO",
+  "performanceId": "0P00002YHQ",
+  "secId": "FOUSA00L8W",
+  "securityId": "FOUSA00L8W"
+ }
+]

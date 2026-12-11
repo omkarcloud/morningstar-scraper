@@ -1,0 +1,18 @@
+{
+ "categoryEndDate": "2026-11-30T06:00:00.000",
+ "returnEndDate": "2026-11-30T06:00:00.000",
+ "trailing1YearTaxCostRatio": null,
+ "trailing3YearTaxCostRatio": 0.31,
+ "trailing5YearTaxCostRatio": null,
+ "trailing10YearTaxCostRatio": null,
+ "trailing15YearTaxCostRatio": null,
+ "sinceInceptionTaxCostRatio": null,
+ "potentialCapitalGain": 0.29225639999999997,
+ "trailing1YearTaxCostRatioCategory": null,
+ "trailing3YearTaxCostRatioCategory": 1.23989,
+ "trailing5YearTaxCostRatioCategory": null,
+ "trailing10YearTaxCostRatioCategory": null,
+ "trailing15YearTaxCostRatioCategory": null,
+ "sinceInceptionTaxCostRatioCategory": null,
+ "priceTemplate": "USA_OE"
+}

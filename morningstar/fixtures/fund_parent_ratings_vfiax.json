@@ -1,0 +1,50 @@
+[
+ {
+  "rating": null,
+  "medalistRating": "7",
+  "medalistRatingLabel": "GOLD",
+  "shareClassCount": 177,
+  "percent": 0.8946929535,
+  "noPremiumChinaFund": false
+ },
+ {
+  "rating": null,
+  "medalistRating": "6",
+  "medalistRatingLabel": "SILVER",
+  "shareClassCount": 33,
+  "percent": 0.0537222967,
+  "noPremiumChinaFund": false
+ },
+ {
+  "rating": null,
+  "medalistRating": "5",
+  "medalistRatingLabel": "BRONZE",
+  "shareClassCount": 42,
+  "percent": 0.0431556233,
+  "noPremiumChinaFund": false
+ },
+ {
+  "rating": null,
+  "medalistRating": "4",
+  "medalistRatingLabel": "NEUTRAL",
+  "shareClassCount": 19,
+  "percent": 0.0084291264,
+  "noPremiumChinaFund": false
+ },
+ {
+  "rating": null,
+  "medalistRating": "3",
+  "medalistRatingLabel": "NEGATIVE",
+  "shareClassCount": 0,
+  "percent": 0.0,
+  "noPremiumChinaFund": false
+ },
+ {
+  "rating": null,
+  "medalistRating": "2",
+  "medalistRatingLabel": "UNDER_REVIEW",
+  "shareClassCount": 0,
+  "percent": 0.0,
+  "noPremiumChinaFund": false
+ }
+]

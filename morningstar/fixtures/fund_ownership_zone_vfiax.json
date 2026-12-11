@@ -1,0 +1,62 @@
+{
+ "portfolioDate": "2026-10-31T05:00:00.000",
+ "fund": {
+  "secId": "FOUSA00L8W",
+  "name": "Vanguard 500 Index Admiral",
+  "portfolioDate": "2026-10-31T05:00:00.000",
+  "scaledSizeScore": 279.079,
+  "scaledStyleScore": 138.957,
+  "sizeVariance": 82.93,
+  "styleVariance": 128.722,
+  "rho": 0.343,
+  "objectZone75Percentile": 2.573
+ },
+ "benchmark": {
+  "secId": "F00000P7NH",
+  "name": "Morningstar US Large Cap TR USD",
+  "portfolioDate": "2026-11-30T06:00:00.000",
+  "scaledSizeScore": 279.775,
+  "scaledStyleScore": 135.168,
+  "sizeVariance": 79.444,
+  "styleVariance": 120.933,
+  "rho": 0.288,
+  "objectZone75Percentile": 2.373
+ },
+ "category": {
+  "secId": "$FOCA$LB$$",
+  "name": "US Fund Large Blend",
+  "portfolioDate": "2026-10-31T05:00:00.000",
+  "scaledSizeScore": 293.164,
+  "scaledStyleScore": 147.496,
+  "sizeVariance": 90.415,
+  "styleVariance": 120.841,
+  "rho": 0.329,
+  "objectZone75Percentile": 2.229
+ },
+ "metaData": [
+  {
+   "datapointName": "Scaled Size Score (Long)",
+   "datapointId": "HS08K"
+  },
+  {
+   "datapointName": "Scaled Style Score (Long)",
+   "datapointId": "HS08M"
+  },
+  {
+   "datapointName": "Size Variance",
+   "datapointId": "HS08L"
+  },
+  {
+   "datapointName": "Style Variance",
+   "datapointId": "HS08O"
+  },
+  {
+   "datapointName": "Rho",
+   "datapointId": "HS08J"
+  },
+  {
+   "datapointName": "ObjectZone 75 Percentile",
+   "datapointId": "HS08G"
+  }
+ ]
+}

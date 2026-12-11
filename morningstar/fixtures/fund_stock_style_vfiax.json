@@ -1,0 +1,52 @@
+{
+ "portfolioDate": "2026-10-31T05:00:00.000",
+ "assetType": "EQUITY",
+ "fund": {
+  "prospectiveEarningsYield": 18.29797,
+  "prospectiveBookValueYield": 4.36768,
+  "prospectiveRevenueYield": 3.1746,
+  "prospectiveCashFlowYield": 12.93429,
+  "prospectiveDividendYield": 1.19561,
+  "forecasted5YearEarningsGrowth": 17.75366,
+  "forecastedEarningsGrowth": 12.78932,
+  "forecastedBookValueGrowth": 10.28691,
+  "forecastedRevenueGrowth": 8.5555,
+  "forecastedCashFlowGrowth": 13.27974,
+  "portfolioDate": "2026-10-31T05:00:00.000",
+  "name": "Vanguard 500 Index Admiral",
+  "secId": "FOUSA00L8W",
+  "currencyId": "USD"
+ },
+ "categoryAverage": {
+  "prospectiveEarningsYield": 14.41744,
+  "prospectiveBookValueYield": 4.70105,
+  "prospectiveRevenueYield": 2.82304,
+  "prospectiveCashFlowYield": 14.06951,
+  "prospectiveDividendYield": 1.11024,
+  "forecasted5YearEarningsGrowth": 17.79129,
+  "forecastedEarningsGrowth": 13.51094,
+  "forecastedBookValueGrowth": 9.58404,
+  "forecastedRevenueGrowth": 2.39473,
+  "forecastedCashFlowGrowth": 13.39868,
+  "portfolioDate": "2026-10-31T05:00:00.000",
+  "name": "Large Blend",
+  "secId": "$FOCA$LB$$",
+  "currencyId": ""
+ },
+ "indexAverage": {
+  "prospectiveEarningsYield": 17.81281,
+  "prospectiveBookValueYield": 4.24538,
+  "prospectiveRevenueYield": 3.15123,
+  "prospectiveCashFlowYield": 11.3961,
+  "prospectiveDividendYield": 1.20893,
+  "forecasted5YearEarningsGrowth": 17.97984,
+  "forecastedEarningsGrowth": 13.95829,
+  "forecastedBookValueGrowth": 11.31739,
+  "forecastedRevenueGrowth": 8.84769,
+  "forecastedCashFlowGrowth": 14.05327,
+  "portfolioDate": "2026-11-30T06:00:00.000",
+  "name": "Morningstar US Large Cap TR USD",
+  "secId": "F00000P7NH",
+  "currencyId": ""
+ }
+}

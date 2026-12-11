@@ -1,0 +1,16 @@
+{
+ "secId": "FOUSA00L8W",
+ "fundId": "FSUSA002QH",
+ "companyId": "0C00001YUF",
+ "marketName": "US Open-end ex MM ex FoF ex Feeder",
+ "firmName": "Vanguard",
+ "currency": "USD",
+ "netAsset": 5782428797419.0,
+ "netFlowTTM": -197629726958.0,
+ "netAssetTTM": 6062657700741.0,
+ "assetGrowthRate": -0.0325978699,
+ "numFund": 149,
+ "managerRetention5Year": 91.43,
+ "template": "USA_OE",
+ "domicileCountryId": "USA"
+}

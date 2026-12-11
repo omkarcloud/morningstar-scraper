@@ -1,0 +1,106 @@
+{
+ "currency": "USD",
+ "asOfDate": "2026-09-30T05:00:00.000",
+ "expectedFiscalYearEnd": "2027-09-25T05:00:00.000",
+ "dataList": [
+  {
+   "fiscalPeriodDate": "2017-09-30T05:00:00.000",
+   "fiscalPeriodYearMonth": "2017-09",
+   "operatingCFGrowthPer": -3.38,
+   "freeCashFlowGrowthPer": -2.82,
+   "freeCFPerSales": 22.162070199010618,
+   "freeCashFlowPerNetIncome": 1.0507124981903166,
+   "freeCashFlowPerShare": 2.4149
+  },
+  {
+   "fiscalPeriodDate": "2018-09-30T05:00:00.000",
+   "fiscalPeriodYearMonth": "2018-09",
+   "operatingCFGrowthPer": 21.759999999999998,
+   "freeCashFlowGrowthPer": 26.22,
+   "freeCFPerSales": 24.142397258984545,
+   "freeCashFlowPerNetIncome": 1.0771026859955317,
+   "freeCashFlowPerShare": 2.8792
+  },
+  {
+   "fiscalPeriodDate": "2019-09-30T05:00:00.000",
+   "fiscalPeriodYearMonth": "2019-09",
+   "operatingCFGrowthPer": -10.39,
+   "freeCashFlowGrowthPer": -8.15,
+   "freeCFPerSales": 22.637158209505944,
+   "freeCashFlowPerNetIncome": 1.065875199073404,
+   "freeCashFlowPerShare": 3.078
+  },
+  {
+   "fiscalPeriodDate": "2020-09-30T05:00:00.000",
+   "fiscalPeriodYearMonth": "2020-09",
+   "operatingCFGrowthPer": 16.259999999999998,
+   "freeCashFlowGrowthPer": 24.57,
+   "freeCFPerSales": 26.725315556526965,
+   "freeCashFlowPerNetIncome": 1.2778909964989287,
+   "freeCashFlowPerShare": 4.0433
+  },
+  {
+   "fiscalPeriodDate": "2021-09-30T05:00:00.000",
+   "fiscalPeriodYearMonth": "2021-09",
+   "operatingCFGrowthPer": 28.96,
+   "freeCashFlowGrowthPer": 26.700000000000003,
+   "freeCFPerSales": 25.40969938521173,
+   "freeCashFlowPerNetIncome": 0.981759611322349,
+   "freeCashFlowPerShare": 5.5679
+  },
+  {
+   "fiscalPeriodDate": "2022-09-30T05:00:00.000",
+   "fiscalPeriodYearMonth": "2022-09",
+   "operatingCFGrowthPer": 17.41,
+   "freeCashFlowGrowthPer": 19.89,
+   "freeCFPerSales": 28.261498042238948,
+   "freeCashFlowPerNetIncome": 1.116629760628438,
+   "freeCashFlowPerShare": 6.538
+  },
+  {
+   "fiscalPeriodDate": "2023-09-30T05:00:00.000",
+   "fiscalPeriodYearMonth": "2023-09",
+   "operatingCFGrowthPer": -9.5,
+   "freeCashFlowGrowthPer": -10.639999999999999,
+   "freeCFPerSales": 25.981710737440807,
+   "freeCashFlowPerNetIncome": 1.0266920975308005,
+   "freeCashFlowPerShare": 6.3418
+  },
+  {
+   "fiscalPeriodDate": "2024-09-30T05:00:00.000",
+   "fiscalPeriodYearMonth": "2024-09",
+   "operatingCFGrowthPer": 6.98,
+   "freeCashFlowGrowthPer": 9.26,
+   "freeCFPerSales": 27.825386474356517,
+   "freeCashFlowPerNetIncome": 1.1607813433472731,
+   "freeCashFlowPerShare": 6.7248
+  },
+  {
+   "fiscalPeriodDate": "2025-09-30T05:00:00.000",
+   "fiscalPeriodYearMonth": "2025-09",
+   "operatingCFGrowthPer": -5.7299999999999995,
+   "freeCashFlowGrowthPer": -9.229999999999999,
+   "freeCFPerSales": 23.732882225869314,
+   "freeCashFlowPerNetIncome": 0.8817694848674226,
+   "freeCashFlowPerShare": 6.37
+  },
+  {
+   "fiscalPeriodDate": "2026-09-30T05:00:00.000",
+   "fiscalPeriodYearMonth": "2026-09",
+   "operatingCFGrowthPer": 30.15,
+   "freeCashFlowGrowthPer": 37.75,
+   "freeCFPerSales": 28.414022396070454,
+   "freeCashFlowPerNetIncome": 1.0293625874787213,
+   "freeCashFlowPerShare": 9.2487
+  },
+  {
+   "fiscalPeriodDate": "2026-09-30T05:00:00.000",
+   "fiscalPeriodYearMonth": "TTM",
+   "operatingCFGrowthPer": null,
+   "freeCashFlowGrowthPer": null,
+   "freeCFPerSales": 28.414022396070454,
+   "freeCashFlowPerNetIncome": 1.0293625874787213,
+   "freeCashFlowPerShare": 9.2487
+  }
+ ]
+}

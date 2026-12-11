@@ -1,0 +1,382 @@
+{
+ "results": [
+  {
+   "type": "security",
+   "score": 34.42932,
+   "value": {
+    "performanceID": "0P000000GY",
+    "securityID": "0P000000GY",
+    "companyID": "0C00000ADA",
+    "isin": "US0378331005",
+    "companyName": "Apple Inc",
+    "exchange": "XNAS",
+    "exchangeName": "Nasdaq",
+    "ticker": "AAPL",
+    "investmentType": "EQ",
+    "name": "Apple Inc",
+    "shortName": "Apple Inc",
+    "hasReport": true,
+    "exchangeCountry": "USA"
+   }
+  },
+  {
+   "type": "security",
+   "score": 29.109964,
+   "value": {
+    "performanceID": "0P000162G2",
+    "securityID": "0P000162G2",
+    "companyID": "0C0000AX4S",
+    "isin": "US03784Y2000",
+    "companyName": "Apple Hospitality REIT Inc",
+    "exchange": "XNYS",
+    "exchangeName": "NYSE",
+    "ticker": "APLE",
+    "investmentType": "EQ",
+    "name": "Apple Hospitality REIT Inc",
+    "shortName": "Apple Hospitality REIT Inc",
+    "hasReport": false,
+    "exchangeCountry": "USA"
+   }
+  },
+  {
+   "type": "security",
+   "score": 24.010864,
+   "value": {
+    "performanceID": "0P0000AHDO",
+    "securityID": "0P0000AHDO",
+    "companyID": "0C00006EDD",
+    "isin": "US03785R2040",
+    "companyName": "Apple Rush Co Inc",
+    "exchange": "OTCM",
+    "exchangeName": "OTC Markets",
+    "ticker": "APRU",
+    "investmentType": "EQ",
+    "name": "Apple Rush Co Inc",
+    "shortName": "Apple Rush Co Inc",
+    "hasReport": false,
+    "exchangeCountry": "USA"
+   }
+  },
+  {
+   "type": "security",
+   "score": 23.166115,
+   "value": {
+    "performanceID": "0P000006J5",
+    "securityID": "0P000006J5",
+    "companyID": "0C00000GCO",
+    "isin": "US7413753077",
+    "companyName": "Apple iSports Group Inc",
+    "exchange": "OTCM",
+    "exchangeName": "OTC Markets",
+    "ticker": "AAPI",
+    "investmentType": "EQ",
+    "name": "Apple iSports Group Inc",
+    "shortName": "Apple iSports Group Inc",
+    "hasReport": false,
+    "exchangeCountry": "USA"
+   }
+  },
+  {
+   "type": "security",
+   "score": 20.771952,
+   "value": {
+    "performanceID": "0P0000EQU7",
+    "securityID": "0P0000EQU7",
+    "companyID": "0C00002CBM",
+    "isin": "JP3121170009",
+    "companyName": "Apple International Co Ltd",
+    "exchange": "XTKS",
+    "exchangeName": "Tokyo Stock Exchange",
+    "ticker": "2788",
+    "investmentType": "EQ",
+    "name": "Apple International Co Ltd",
+    "shortName": "Apple International Co Ltd",
+    "hasReport": false,
+    "exchangeCountry": "JPN"
+   }
+  },
+  {
+   "type": "security",
+   "score": 17.756193,
+   "value": {
+    "performanceID": "0P0001SJ4H",
+    "securityID": "0P0001SJ4H",
+    "companyID": "0C0000DN49",
+    "isin": "JP3121250009",
+    "companyName": "Applepark Co Ltd",
+    "exchange": "XTKS",
+    "exchangeName": "Tokyo Stock Exchange",
+    "ticker": "164A",
+    "investmentType": "EQ",
+    "name": "Applepark Co Ltd",
+    "shortName": "Applepark Co Ltd",
+    "hasReport": false,
+    "exchangeCountry": "JPN"
+   }
+  },
+  {
+   "type": "security",
+   "score": 11.823998,
+   "value": {
+    "performanceID": "0P0000KU35",
+    "securityID": "0P0000KU35",
+    "companyID": "0C000017Q5",
+    "isin": "US11135F1012",
+    "companyName": "Broadcom Inc",
+    "exchange": "XNAS",
+    "exchangeName": "Nasdaq",
+    "ticker": "AVGO",
+    "investmentType": "EQ",
+    "name": "Broadcom Inc",
+    "shortName": "Broadcom Inc",
+    "hasReport": true,
+    "exchangeCountry": "USA"
+   }
+  },
+  {
+   "type": "security",
+   "score": 11.504123,
+   "value": {
+    "performanceID": "0P0000KUA9",
+    "securityID": "0P0000KUA9",
+    "companyID": "0C00003GSX",
+    "isin": "US4485791028",
+    "companyName": "Hyatt Hotels Corp",
+    "exchange": "XNYS",
+    "exchangeName": "NYSE",
+    "ticker": "H",
+    "investmentType": "EQ",
+    "name": "Hyatt Hotels Corp Class A",
+    "shortName": "Hyatt Hotels Corp Class A",
+    "hasReport": true,
+    "exchangeCountry": "USA"
+   }
+  },
+  {
+   "type": "security",
+   "score": 11.072535,
+   "value": {
+    "performanceID": "0P0000AGHZ",
+    "securityID": "0P0000AGHZ",
+    "companyID": "0C00008MNJ",
+    "isin": "US3807951047",
+    "companyName": "Golden Apple Oil and Gas Inc",
+    "exchange": "OTCM",
+    "exchangeName": "OTC Markets",
+    "ticker": "GAPJ",
+    "investmentType": "EQ",
+    "name": "Golden Apple Oil and Gas Inc",
+    "shortName": "Golden Apple Oil and Gas Inc",
+    "hasReport": false,
+    "exchangeCountry": "USA"
+   }
+  },
+  {
+   "type": "security",
+   "score": 10.557943,
+   "value": {
+    "performanceID": "0P000005AR",
+    "securityID": "0P000005AR",
+    "companyID": "0C00000CIF",
+    "isin": "US8740391003",
+    "companyName": "Taiwan Semiconductor Manufacturing Co Ltd",
+    "exchange": "XNYS",
+    "exchangeName": "NYSE",
+    "ticker": "TSM",
+    "investmentType": "EQ",
+    "name": "Taiwan Semiconductor Manufacturing Co Ltd ADR",
+    "shortName": "Taiwan Semiconductor Manufacturing Co Ltd ADR",
+    "hasReport": true,
+    "exchangeCountry": "USA"
+   }
+  },
+  {
+   "type": "security",
+   "score": 10.404813,
+   "value": {
+    "performanceID": "0P0001RJKB",
+    "securityID": "0P0001RJKB",
+    "companyID": "0C0000D2F4",
+    "isin": "US0420682058",
+    "companyName": "ARM Holdings PLC",
+    "exchange": "XNAS",
+    "exchangeName": "Nasdaq",
+    "ticker": "ARM",
+    "investmentType": "EQ",
+    "name": "ARM Holdings PLC ADR",
+    "shortName": "ARM Holdings PLC ADR",
+    "hasReport": true,
+    "exchangeCountry": "USA"
+   }
+  },
+  {
+   "type": "security",
+   "score": 10.037325,
+   "value": {
+    "performanceID": "0P0001R04T",
+    "securityID": "F00001FYDE",
+    "isin": "US5009485005",
+    "exchange": "BATS",
+    "exchangeName": "CBOE BZX (U.S. Equities)",
+    "ticker": "AAPY",
+    "investmentType": "FE",
+    "name": "Kurv Yield Premium Strategy Apple ETF",
+    "shortName": "Kurv Yield Premium Str Apple ETF",
+    "hasReport": false,
+    "exchangeCountry": "USA",
+    "baseCurrency": "USD"
+   }
+  },
+  {
+   "type": "security",
+   "score": 10.013486,
+   "value": {
+    "performanceID": "0P0006RI55",
+    "securityID": "0P0006RI55",
+    "companyID": "0C00006HAS",
+    "isin": "CNE100007QQ2",
+    "companyName": "Luxshare Precision Industry Co Ltd",
+    "exchange": "OTCM",
+    "exchangeName": "OTC Markets",
+    "ticker": "LXPIF",
+    "investmentType": "EQ",
+    "name": "Luxshare Precision Industry Co Ltd Ordinary Shares - Class H",
+    "shortName": "Luxshare Precision Industry Co Ltd Ordinary Shares - Class H",
+    "hasReport": false,
+    "exchangeCountry": "USA"
+   }
+  },
+  {
+   "type": "security",
+   "score": 9.932028,
+   "value": {
+    "performanceID": "0P0000AS0Q",
+    "securityID": "0P0000AS0Q",
+    "companyID": "0C000015J9",
+    "isin": "US4380908057",
+    "companyName": "Hon Hai Precision Industry Co Ltd",
+    "exchange": "OTCM",
+    "exchangeName": "OTC Markets",
+    "ticker": "HNHPF",
+    "investmentType": "EQ",
+    "name": "Hon Hai Precision Industry Co Ltd DR",
+    "shortName": "Hon Hai Precision Industry Co Ltd DR",
+    "hasReport": false,
+    "exchangeCountry": "USA"
+   }
+  },
+  {
+   "type": "security",
+   "score": 9.91872,
+   "value": {
+    "performanceID": "0P000004Z1",
+    "securityID": "0P000004Z1",
+    "companyID": "0C0000092B",
+    "isin": "US8299331004",
+    "companyName": "Sirius XM Holdings Inc",
+    "exchange": "XNAS",
+    "exchangeName": "Nasdaq",
+    "ticker": "SIRI",
+    "investmentType": "EQ",
+    "name": "Sirius XM Holdings Inc",
+    "shortName": "Sirius XM Holdings Inc",
+    "hasReport": true,
+    "exchangeCountry": "USA"
+   }
+  },
+  {
+   "type": "security",
+   "score": 9.918363,
+   "value": {
+    "performanceID": "0P00037H68",
+    "securityID": "0P00037H68",
+    "companyID": "0C00006HAS",
+    "isin": "US5506841049",
+    "companyName": "Luxshare Precision Industry Co Ltd",
+    "exchange": "OTCM",
+    "exchangeName": "OTC Markets",
+    "ticker": "LXSPY",
+    "investmentType": "EQ",
+    "name": "Luxshare Precision Industry Co Ltd ADR",
+    "shortName": "Luxshare Precision Industry Co Ltd ADR",
+    "hasReport": false,
+    "exchangeCountry": "USA"
+   }
+  },
+  {
+   "type": "security",
+   "score": 8.184906,
+   "value": {
+    "performanceID": "0P0001RSWU",
+    "securityID": "F00001HJK2",
+    "isin": "US26923N6296",
+    "exchange": "BATS",
+    "exchangeName": "CBOE BZX (U.S. Equities)",
+    "ticker": "AAPX",
+    "investmentType": "FE",
+    "name": "T-Rex 2X Long Apple Daily Target ETF",
+    "shortName": "T-Rex 2X Long Apple Daily Target ETF",
+    "hasReport": false,
+    "exchangeCountry": "USA",
+    "baseCurrency": "USD"
+   }
+  },
+  {
+   "type": "security",
+   "score": 6.051673,
+   "value": {
+    "performanceID": "0P0000C5BD",
+    "securityID": "0P0000C5BD",
+    "companyID": "0C00000Q34",
+    "isin": "CY1000031710",
+    "companyName": "Asbisc Enterprises PLC",
+    "exchange": "XWAR",
+    "exchangeName": "Warsaw Stock Exchange",
+    "ticker": "ASB",
+    "investmentType": "EQ",
+    "name": "Asbisc Enterprises PLC",
+    "shortName": "Asbisc Enterprises PLC",
+    "hasReport": false,
+    "exchangeCountry": "POL"
+   }
+  },
+  {
+   "type": "security",
+   "score": 5.096501,
+   "value": {
+    "performanceID": "0P0000D3X7",
+    "securityID": "0P0000D3X7",
+    "companyID": "0C00002CVX",
+    "isin": "JP3822600007",
+    "companyName": "Fuso Chemical Co Ltd",
+    "exchange": "XTKS",
+    "exchangeName": "Tokyo Stock Exchange",
+    "ticker": "4368",
+    "investmentType": "EQ",
+    "name": "Fuso Chemical Co Ltd",
+    "shortName": "Fuso Chemical Co Ltd",
+    "hasReport": false,
+    "exchangeCountry": "JPN"
+   }
+  },
+  {
+   "type": "security",
+   "score": 4.758318,
+   "value": {
+    "performanceID": "0P0001BVOW",
+    "securityID": "0P0001BVOW",
+    "companyID": "0C0000B499",
+    "isin": "SE0008294953",
+    "companyName": "Paradox Interactive AB",
+    "exchange": "OTCM",
+    "exchangeName": "OTC Markets",
+    "ticker": "PRXXF",
+    "investmentType": "EQ",
+    "name": "Paradox Interactive AB",
+    "shortName": "Paradox Interactive AB",
+    "hasReport": false,
+    "exchangeCountry": "USA"
+   }
+  }
+ ]
+}

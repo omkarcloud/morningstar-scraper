@@ -1,0 +1,118 @@
+{
+ "assetType": "EQUITY",
+ "portfolioDate": "2026-10-31T05:00:00.000",
+ "portfolioDateCategory": "2026-10-31T05:00:00.000",
+ "portfolioDateIndex": "2026-11-30T06:00:00.000",
+ "portfolioDateGlobal": "2026-10-31T05:00:00.000",
+ "portfolioDateCategoryGlobal": "2026-10-31T05:00:00.000",
+ "portfolioDateIndexGlobal": "2026-11-30T06:00:00.000",
+ "fundName": "Vanguard 500 Index Admiral",
+ "categoryName": "US Fund Large Blend",
+ "indexName": "Morningstar US Large Cap TR USD",
+ "allocationMap": {
+  "AssetAllocCash": {
+   "netAllocation": "0.06757",
+   "shortAllocation": null,
+   "longAllocation": "0.06757",
+   "longAllocationIndex": "0.00000",
+   "longAllocationCategory": "1.30094",
+   "targetAllocation": null
+  },
+  "AssetAllocNotClassified": {
+   "netAllocation": "0.00000",
+   "shortAllocation": "0.00000",
+   "longAllocation": "0.00000",
+   "longAllocationIndex": "0.00000",
+   "longAllocationCategory": "0.02496",
+   "targetAllocation": null
+  },
+  "AssetAllocNonUSEquity": {
+   "netAllocation": "0.47638",
+   "shortAllocation": null,
+   "longAllocation": "0.47638",
+   "longAllocationIndex": "0.48565",
+   "longAllocationCategory": "2.16356",
+   "targetAllocation": null
+  },
+  "AssetAllocOther": {
+   "netAllocation": "0.04745",
+   "shortAllocation": null,
+   "longAllocation": "0.04745",
+   "longAllocationIndex": "0.00000",
+   "longAllocationCategory": "1.89014",
+   "targetAllocation": null
+  },
+  "AssetAllocBond": {
+   "netAllocation": "0.00000",
+   "shortAllocation": null,
+   "longAllocation": "0.00000",
+   "longAllocationIndex": "0.00000",
+   "longAllocationCategory": "0.66641",
+   "targetAllocation": null
+  },
+  "AssetAllocUSEquity": {
+   "netAllocation": "99.40861",
+   "shortAllocation": null,
+   "longAllocation": "99.40861",
+   "longAllocationIndex": "99.51435",
+   "longAllocationCategory": "95.45804",
+   "targetAllocation": null
+  }
+ },
+ "japanAssetAllocation": null,
+ "countryCode": "USA",
+ "securityType": "FO",
+ "dualViewData": null,
+ "hasRegionalAssetAlloc": true,
+ "globalAllocationMap": {
+  "assetAllocPreferred": {
+   "netAllocation": "0.00000",
+   "shortAllocation": null,
+   "longAllocation": "0.00000",
+   "longAllocationIndex": "0.00000",
+   "longAllocationCategory": "0.02453",
+   "targetAllocation": null
+  },
+  "assetAllocOther": {
+   "netAllocation": "0.04745",
+   "shortAllocation": null,
+   "longAllocation": "0.04745",
+   "longAllocationIndex": "0.00000",
+   "longAllocationCategory": "1.89014",
+   "targetAllocation": null
+  },
+  "assetAllocEquity": {
+   "netAllocation": "99.88499",
+   "shortAllocation": null,
+   "longAllocation": "99.88499",
+   "longAllocationIndex": "100.00000",
+   "longAllocationCategory": "97.62160",
+   "targetAllocation": null
+  },
+  "assetAllocCash": {
+   "netAllocation": "0.06757",
+   "shortAllocation": null,
+   "longAllocation": "0.06757",
+   "longAllocationIndex": "0.00000",
+   "longAllocationCategory": "1.30094",
+   "targetAllocation": null
+  },
+  "assetAllocConvertible": {
+   "netAllocation": "0.00000",
+   "shortAllocation": null,
+   "longAllocation": "0.00000",
+   "longAllocationIndex": "0.00000",
+   "longAllocationCategory": "0.00043",
+   "targetAllocation": null
+  },
+  "assetAllocFixedIncome": {
+   "netAllocation": "0.00000",
+   "shortAllocation": null,
+   "longAllocation": "0.00000",
+   "longAllocationIndex": "0.00000",
+   "longAllocationCategory": "0.66641",
+   "targetAllocation": null
+  }
+ },
+ "targetDate": null
+}

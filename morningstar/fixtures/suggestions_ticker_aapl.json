@@ -1,0 +1,167 @@
+{
+ "results": [
+  {
+   "type": "security",
+   "score": 39.794525,
+   "value": {
+    "performanceID": "0P000000GY",
+    "securityID": "0P000000GY",
+    "companyID": "0C00000ADA",
+    "isin": "US0378331005",
+    "companyName": "Apple Inc",
+    "exchange": "XNAS",
+    "exchangeName": "Nasdaq",
+    "ticker": "AAPL",
+    "investmentType": "EQ",
+    "name": "Apple Inc",
+    "shortName": "Apple Inc",
+    "hasReport": true,
+    "exchangeCountry": "USA"
+   }
+  },
+  {
+   "type": "security",
+   "score": 11.978615,
+   "value": {
+    "performanceID": "0P0001OIPJ",
+    "securityID": "F00001DHL1",
+    "isin": "US25461A8743",
+    "exchange": "XNAS",
+    "exchangeName": "Nasdaq",
+    "ticker": "AAPU",
+    "investmentType": "FE",
+    "name": "Direxion Daily AAPL Bull 2X Shares",
+    "shortName": "Direxion Daily AAPL Bull 2X Shares",
+    "hasReport": false,
+    "exchangeCountry": "USA",
+    "baseCurrency": "USD"
+   }
+  },
+  {
+   "type": "security",
+   "score": 11.540966,
+   "value": {
+    "performanceID": "0P0001TKHP",
+    "securityID": "F00001MZAF",
+    "isin": "US77926X7912",
+    "exchange": "BATS",
+    "exchangeName": "CBOE BZX (U.S. Equities)",
+    "ticker": "AAPW",
+    "investmentType": "FE",
+    "name": "Roundhill AAPL WeeklyPay ETF",
+    "shortName": "Roundhill AAPL WeeklyPay ETF",
+    "hasReport": false,
+    "exchangeCountry": "USA",
+    "baseCurrency": "USD"
+   }
+  },
+  {
+   "type": "security",
+   "score": 11.176547,
+   "value": {
+    "performanceID": "0P0001PEWE",
+    "securityID": "F00001E69T",
+    "isin": "US88634T8577",
+    "exchange": "ARCX",
+    "exchangeName": "NYSE Arca",
+    "ticker": "APLY",
+    "investmentType": "FE",
+    "name": "YieldMax AAPL Option Income Strategy ETF",
+    "shortName": "YieldMax AAPL Option Income Strategy ETF",
+    "hasReport": false,
+    "exchangeCountry": "USA",
+    "baseCurrency": "USD"
+   }
+  },
+  {
+   "type": "security",
+   "score": 10.962739,
+   "value": {
+    "performanceID": "0P00021GTQ",
+    "securityID": "F00001UI6Y",
+    "isin": "US21874J5294",
+    "exchange": "BATS",
+    "exchangeName": "CBOE BZX (U.S. Equities)",
+    "ticker": "IOSX",
+    "investmentType": "FE",
+    "name": "Corgi AAPL 2x Daily ETF",
+    "shortName": "Corgi AAPL 2x Daily ETF",
+    "hasReport": false,
+    "exchangeCountry": "USA",
+    "baseCurrency": "USD"
+   }
+  },
+  {
+   "type": "security",
+   "score": 10.444686,
+   "value": {
+    "performanceID": "0P0001YLO6",
+    "securityID": "F00001TAYI",
+    "isin": "US33738D6307",
+    "exchange": "BATS",
+    "exchangeName": "CBOE BZX (U.S. Equities)",
+    "ticker": "XVAP",
+    "investmentType": "FE",
+    "name": "FT Vest AAPL & Target Income ETF",
+    "shortName": "FT Vest AAPL & Target Income ETF",
+    "hasReport": false,
+    "exchangeCountry": "USA",
+    "baseCurrency": "USD"
+   }
+  },
+  {
+   "type": "security",
+   "score": 10.357947,
+   "value": {
+    "performanceID": "0P0001OIPC",
+    "securityID": "F00001DHKU",
+    "isin": "US25461A3041",
+    "exchange": "XNAS",
+    "exchangeName": "Nasdaq",
+    "ticker": "AAPD",
+    "investmentType": "FE",
+    "name": "Direxion Daily AAPL Bear 1X Shares",
+    "shortName": "Direxion Daily AAPL Bear 1X Shares",
+    "hasReport": false,
+    "exchangeCountry": "USA",
+    "baseCurrency": "USD"
+   }
+  },
+  {
+   "type": "security",
+   "score": 9.893869,
+   "value": {
+    "performanceID": "0P0001TJCU",
+    "securityID": "F00001MUZZ",
+    "isin": "US8829276505",
+    "exchange": "BATS",
+    "exchangeName": "CBOE BZX (U.S. Equities)",
+    "ticker": "AAPE",
+    "investmentType": "FE",
+    "name": "Leverage Shares 2X Long AAPL Daily ETF",
+    "shortName": "Leverage Shares 2X Long AAPL Daily ETF",
+    "hasReport": false,
+    "exchangeCountry": "USA",
+    "baseCurrency": "USD"
+   }
+  },
+  {
+   "type": "security",
+   "score": 9.893869,
+   "value": {
+    "performanceID": "0P0001OM32",
+    "securityID": "F00001DKPN",
+    "isin": "US38747R8842",
+    "exchange": "XNAS",
+    "exchangeName": "Nasdaq",
+    "ticker": "AAPB",
+    "investmentType": "FE",
+    "name": "GraniteShares 2x Long AAPL Daily ETF",
+    "shortName": "GraniteShares 2x Long AAPL Daily ETF",
+    "hasReport": false,
+    "exchangeCountry": "USA",
+    "baseCurrency": "USD"
+   }
+  }
+ ]
+}

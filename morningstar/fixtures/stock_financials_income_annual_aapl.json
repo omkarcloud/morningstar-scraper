@@ -1,0 +1,801 @@
+{
+ "_meta": {
+  "companyId": "0C00000ADA",
+  "statementType": "income-statement"
+ },
+ "columnDefs": [
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "2026",
+  "TTM"
+ ],
+ "filingIdList": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  "414768168",
+  "476593548",
+  "546303341",
+  "627518997",
+  "687687878",
+  null
+ ],
+ "rows": [
+  {
+   "label": "IncomeStatement",
+   "dataPointId": "IFIS000000",
+   "subLevel": [
+    {
+     "label": "Gross Profit",
+     "dataPointId": "IFIS000590",
+     "datum": [
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      170782.0,
+      169148.0,
+      180683.0,
+      195201.0,
+      233602.0,
+      233602.0
+     ],
+     "subLevel": [
+      {
+       "label": "Total Revenue",
+       "dataPointId": "IFIS001170",
+       "collapsed": true,
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        394328.0,
+        383285.0,
+        391035.0,
+        416161.0,
+        478834.0,
+        478834.0
+       ],
+       "subLevel": [
+        {
+         "label": "Business Revenue",
+         "dataPointId": "IFIS001839",
+         "collapsed": true,
+         "datum": [
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          394328.0,
+          383285.0,
+          391035.0,
+          416161.0,
+          478834.0,
+          478834.0
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Cost of Revenue",
+       "dataPointId": "IFIS000200",
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        -223546.0,
+        -214137.0,
+        -210352.0,
+        -220960.0,
+        -245232.0,
+        -245232.0
+       ],
+       "subLevel": [
+        {
+         "label": "Cost of Goods and Services",
+         "dataPointId": "IFIS003118",
+         "collapsed": true,
+         "datum": [
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          -223546.0,
+          -214137.0,
+          -210352.0,
+          -220960.0,
+          -245232.0,
+          -245232.0
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Operating Income/Expenses",
+     "dataPointId": "IFIS001220",
+     "datum": [
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      -51345.0,
+      -54847.0,
+      -57467.0,
+      -62151.0,
+      -75539.0,
+      -75539.0
+     ],
+     "subLevel": [
+      {
+       "label": "Selling, General and Administrative Expenses",
+       "dataPointId": "IFIS001700",
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        -25094.0,
+        -24932.0,
+        -26097.0,
+        -27601.0,
+        -29774.0,
+        -29774.0
+       ]
+      },
+      {
+       "label": "Research and Development Expenses",
+       "dataPointId": "IFIS001620",
+       "collapsed": true,
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        -26251.0,
+        -29915.0,
+        -31370.0,
+        -34550.0,
+        -45765.0,
+        -45765.0
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Total Operating Profit/Loss",
+     "dataPointId": "IFIS001230",
+     "collapsed": true,
+     "datum": [
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      119437.0,
+      114301.0,
+      123216.0,
+      133050.0,
+      158063.0,
+      158063.0
+     ]
+    },
+    {
+     "label": "Non-Operating Income/Expenses, Total",
+     "dataPointId": "IFIS001917",
+     "datum": [
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      -334.0,
+      -565.0,
+      269.0,
+      -321.0,
+      1174.0,
+      1174.0
+     ],
+     "subLevel": [
+      {
+       "label": "Total Net Finance Income/Expense",
+       "dataPointId": "IFIS000930",
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        -106.0,
+        -183.0,
+        null,
+        null,
+        null,
+        null
+       ],
+       "subLevel": [
+        {
+         "label": "Net Interest Income/Expense",
+         "dataPointId": "IFIS002367",
+         "datum": [
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          -106.0,
+          -183.0,
+          null,
+          null,
+          null,
+          null
+         ],
+         "subLevel": [
+          {
+           "label": "Interest Expense Net of Capitalized Interest",
+           "dataPointId": "IFIS000800",
+           "datum": [
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            -2931.0,
+            -3933.0,
+            null,
+            null,
+            null,
+            null
+           ]
+          },
+          {
+           "label": "Interest Income",
+           "dataPointId": "IFIS000910",
+           "collapsed": true,
+           "datum": [
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            "_PO_",
+            2825.0,
+            3750.0,
+            null,
+            null,
+            null,
+            null
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Other Income/Expense, Non-Operating",
+       "dataPointId": "IFIS200292",
+       "collapsed": true,
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        -228.0,
+        -382.0,
+        269.0,
+        -321.0,
+        1174.0,
+        1174.0
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Pretax Income",
+     "dataPointId": "IFIS001490",
+     "collapsed": true,
+     "datum": [
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      119103.0,
+      113736.0,
+      123485.0,
+      132729.0,
+      159237.0,
+      159237.0
+     ]
+    },
+    {
+     "label": "Provision for Income Tax",
+     "dataPointId": "IFIS001560",
+     "datum": [
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      -19300.0,
+      -16741.0,
+      -29749.0,
+      -20719.0,
+      -27062.0,
+      -27062.0
+     ]
+    },
+    {
+     "label": "Net Income from Continuing Operations",
+     "dataPointId": "IFIS001110",
+     "collapsed": true,
+     "datum": [
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      99803.0,
+      96995.0,
+      93736.0,
+      112010.0,
+      132175.0,
+      132175.0
+     ]
+    },
+    {
+     "label": "Net Income after Extraordinary Items and Discontinued Operations",
+     "dataPointId": "IFIS001977",
+     "collapsed": true,
+     "datum": [
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      99803.0,
+      96995.0,
+      93736.0,
+      112010.0,
+      132175.0,
+      132175.0
+     ]
+    },
+    {
+     "label": "Net Income after Non-Controlling/Minority Interests",
+     "dataPointId": "IFIS001090",
+     "collapsed": true,
+     "datum": [
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      99803.0,
+      96995.0,
+      93736.0,
+      112010.0,
+      132175.0,
+      132175.0
+     ]
+    },
+    {
+     "label": "Net Income Available to Common Stockholders",
+     "dataPointId": "IFIS001100",
+     "collapsed": true,
+     "datum": [
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      99803.0,
+      96995.0,
+      93736.0,
+      112010.0,
+      132175.0,
+      132175.0
+     ]
+    },
+    {
+     "label": "Diluted Net Income Available to Common Stockholders",
+     "dataPointId": "IFIS002230",
+     "collapsed": true,
+     "datum": [
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      99803.0,
+      96995.0,
+      93736.0,
+      112010.0,
+      132175.0,
+      132175.0
+     ]
+    },
+    {
+     "label": "Total Gross Dividends",
+     "dataPointId": "IFIS101195",
+     "datum": [
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      null,
+      null,
+      null,
+      null,
+      15704.0,
+      15704.0
+     ],
+     "subLevel": [
+      {
+       "label": "Common Shares Gross Dividends",
+       "dataPointId": "IFIS101196",
+       "collapsed": true,
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        null,
+        null,
+        null,
+        null,
+        15704.0,
+        15704.0
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Income Statement Supplemental Section",
+     "dataPointId": "IFIS002156",
+     "datum": [
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "subLevel": [
+      {
+       "label": "Reported Normalized and Operating Income/Expense Supplemental Section",
+       "dataPointId": "IFIS003147",
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "subLevel": [
+        {
+         "label": "Total Revenue as Reported, Supplemental",
+         "dataPointId": "IFIS003203",
+         "collapsed": true,
+         "datum": [
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          394328.0,
+          383285.0,
+          391035.0,
+          416161.0,
+          478834.0,
+          478834.0
+         ]
+        },
+        {
+         "label": "Operating Expense as Reported, Supplemental",
+         "dataPointId": "IFIS003137",
+         "collapsed": true,
+         "datum": [
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          -51345.0,
+          -54847.0,
+          -57467.0,
+          -62151.0,
+          -75539.0,
+          -75539.0
+         ]
+        },
+        {
+         "label": "Total Operating Profit/Loss as Reported, Supplemental",
+         "dataPointId": "IFIS003138",
+         "collapsed": true,
+         "datum": [
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          119437.0,
+          114301.0,
+          123216.0,
+          133050.0,
+          158063.0,
+          158063.0
+         ]
+        },
+        {
+         "label": "Reported Normalized Income",
+         "dataPointId": "IFIS002229",
+         "collapsed": true,
+         "datum": [
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          null,
+          null,
+          103982.0,
+          null,
+          null,
+          null
+         ]
+        },
+        {
+         "label": "Reported Effective Tax Rate",
+         "dataPointId": "IFIS002303",
+         "collapsed": true,
+         "datum": [
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          "_PO_",
+          0.162,
+          0.147,
+          0.241,
+          0.156,
+          0.17,
+          0.17
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "EpsAndWaso",
+   "dataPointId": "IFES000000",
+   "subLevel": [
+    {
+     "label": "Basic EPS",
+     "dataPointId": "IFIS000100",
+     "datum": [
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      6.15,
+      6.16,
+      6.11,
+      7.49,
+      9.01,
+      9.01
+     ],
+     "subLevel": [
+      {
+       "label": "Basic EPS from Continuing Operations",
+       "dataPointId": "IFIS000120",
+       "collapsed": true,
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        6.15,
+        6.16,
+        6.11,
+        7.49,
+        9.01,
+        9.01
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Diluted EPS",
+     "dataPointId": "IFIS000280",
+     "datum": [
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      6.11,
+      6.13,
+      6.08,
+      7.46,
+      8.98,
+      8.98
+     ],
+     "subLevel": [
+      {
+       "label": "Diluted EPS from Continuing Operations",
+       "dataPointId": "IFIS000300",
+       "collapsed": true,
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        6.11,
+        6.13,
+        6.08,
+        7.46,
+        8.98,
+        8.98
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Basic Weighted Average Shares Outstanding",
+     "dataPointId": "IFIS000150",
+     "collapsed": true,
+     "datum": [
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      16215.96,
+      15744.23,
+      15343.78,
+      14948.5,
+      14661.94,
+      14661.94
+     ]
+    },
+    {
+     "label": "Diluted Weighted Average Shares Outstanding",
+     "dataPointId": "IFIS000330",
+     "collapsed": true,
+     "datum": [
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      16325.82,
+      15812.55,
+      15408.1,
+      15004.7,
+      14720.31,
+      14720.31
+     ]
+    },
+    {
+     "label": "Total Dividend Per Share",
+     "dataPointId": "ORISZ00026",
+     "datum": [
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      0.9,
+      0.94,
+      0.98,
+      1.02,
+      1.06,
+      1.06
+     ],
+     "subLevel": [
+      {
+       "label": "Regular Dividend Per Share Calc",
+       "dataPointId": "ORISZ00021",
+       "datum": [
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        "_PO_",
+        0.9,
+        0.94,
+        0.98,
+        1.02,
+        1.06,
+        1.06
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Reported Normalized Diluted EPS",
+     "dataPointId": "IFIS101199",
+     "collapsed": true,
+     "datum": [
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      null,
+      null,
+      6.75,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "label": "Common Dividend Per Share",
+     "dataPointId": "IFIS001841",
+     "collapsed": true,
+     "datum": [
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      "_PO_",
+      0.9,
+      0.94,
+      0.98,
+      1.02,
+      1.06,
+      1.06
+     ]
+    }
+   ]
+  }
+ ],
+ "footer": {
+  "currency": "USD",
+  "currencySymbol": "$",
+  "orderOfMagnitude": "Million",
+  "fiscalYearEndDate": "09-25"
+ },
+ "userType": "Free"
+}

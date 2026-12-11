@@ -1,0 +1,49 @@
+{
+ "prospectusDate": "2026-04-28T05:00:00.000",
+ "expectedReturn": 5.0,
+ "initial": 10000.0,
+ "mer": null,
+ "symbol": null,
+ "fundExpensesRatio": null,
+ "totalCostReportingEffectiveDate": null,
+ "priceTemplate": "USA_OE",
+ "baseCurrencyId": "USD",
+ "costItems": [
+  {
+   "year": 1,
+   "endNetAsset": 10499.90772386964,
+   "purchase": 0.0,
+   "ongoing": 4.0984318959,
+   "redemption": 0.0,
+   "total": 4.0984318959,
+   "purchasePer": 0.0,
+   "ongoingPer": 0.0003903303,
+   "redemptionPer": 0.0,
+   "totalPer": 0.0003903303
+  },
+  {
+   "year": 5,
+   "endNetAsset": 12759.994261123229,
+   "purchase": 0.0,
+   "ongoing": 22.6274729756,
+   "redemption": 0.0,
+   "total": 22.6274729756,
+   "purchasePer": 0.0,
+   "ongoingPer": 0.0017733137,
+   "redemptionPer": 0.0,
+   "totalPer": 0.0017733137
+  },
+  {
+   "year": 10,
+   "endNetAsset": 16275.500184834224,
+   "purchase": 0.0,
+   "ongoing": 51.4489152536,
+   "redemption": 0.0,
+   "total": 51.4489152536,
+   "purchasePer": 0.0,
+   "ongoingPer": 0.0031611265,
+   "redemptionPer": 0.0,
+   "totalPer": 0.0031611265
+  }
+ ]
+}

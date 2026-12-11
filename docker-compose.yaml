@@ -1,0 +1,12 @@
+services:
+  morningstar-scraper:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+      # Optional for a few symbols: Morningstar's firewall lets one address make about
+      # 6 site calls every 5 minutes. For steady use, set a rotating datacenter proxy
+      # (a new address on every connection).
+      # - MORNINGSTAR_PROXY=http://user:pass@host:port

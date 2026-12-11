@@ -1,0 +1,753 @@
+{
+ "page": [
+  {
+   "id": "202612101469",
+   "sourceId": "dow-jones",
+   "sourceName": "Global News Select",
+   "providerName": "Dow Jones",
+   "title": "Nestle to Invest $235 Million Across Malaysian Factories",
+   "publishedDate": "2026-12-10T01:32:00-06:00",
+   "securities": [
+    {
+     "name": "Nestle SA",
+     "performanceID": "0P0000LZ2U",
+     "securityID": "0P0000LZ2U",
+     "masterPortfolioID": null,
+     "fundID": null,
+     "ticker": "NSRGF",
+     "exchange": "OTCM",
+     "exchangeCountry": "USA",
+     "investmentType": "EQ",
+     "cusip": null,
+     "isin": "CH0038863350"
+    },
+    {
+     "name": "Nestle SA ADR",
+     "performanceID": "0P000003U8",
+     "securityID": "0P000003U8",
+     "masterPortfolioID": null,
+     "fundID": null,
+     "ticker": "NSRGY",
+     "exchange": "OTCM",
+     "exchangeCountry": "USA",
+     "investmentType": "EQ",
+     "cusip": "641069406",
+     "isin": "US6410694060"
+    }
+   ],
+   "websiteURL": "/news/dow-jones/202612101469/nestle-to-invest-235-million-across-malaysian-factories"
+  },
+  {
+   "id": "20261209971341",
+   "sourceId": "business-wire",
+   "sourceName": "Business Wire",
+   "providerName": "Business Wire",
+   "title": " VGW Rolls Out Your Play – an Industry-First Player Safety Brand, Reinforcing Healthy Gameplay and Empowering Player Control",
+   "publishedDate": "2026-12-10T01:16:00-06:00",
+   "securities": [],
+   "websiteURL": "/news/business-wire/20261209971341/vgw-rolls-out-your-play-an-industry-first-player-safety-brand-reinforcing-healthy-gameplay-and-empowering-player-control"
+  },
+  {
+   "id": "20261210cn16827",
+   "sourceId": "pr-newswire",
+   "sourceName": "PR Newswire",
+   "providerName": "PR Newswire",
+   "title": "\"Hubei's Harvest, Shared with the World\": Hubei Showcases Its Agricultural Products to the World at Beijing Launch",
+   "publishedDate": "2026-12-10T01:16:00-06:00",
+   "securities": [],
+   "websiteURL": "/news/pr-newswire/20261210cn16827/hubeis-harvest-shared-with-the-world-hubei-showcases-its-agricultural-products-to-the-world-at-beijing-launch"
+  },
+  {
+   "id": "20261210cn16829",
+   "sourceId": "pr-newswire",
+   "sourceName": "PR Newswire",
+   "providerName": "PR Newswire",
+   "title": "Film as a Bridge: ASEAN Section of 8th Hainan Island International Film Festival Held in Sanya",
+   "publishedDate": "2026-12-10T01:15:00-06:00",
+   "securities": [],
+   "websiteURL": "/news/pr-newswire/20261210cn16829/film-as-a-bridge-asean-section-of-8th-hainan-island-international-film-festival-held-in-sanya"
+  },
+  {
+   "id": "202612101346",
+   "sourceId": "dow-jones",
+   "sourceName": "Global News Select",
+   "providerName": "Dow Jones",
+   "title": "U.S. Treasury Yields Turn Higher as Investors Absorb Fed's Hawkish Shift",
+   "publishedDate": "2026-12-10T01:12:00-06:00",
+   "securities": [],
+   "websiteURL": "/news/dow-jones/202612101346/us-treasury-yields-turn-higher-as-investors-absorb-feds-hawkish-shift"
+  },
+  {
+   "id": "20261210la16771",
+   "sourceId": "pr-newswire",
+   "sourceName": "PR Newswire",
+   "providerName": "PR Newswire",
+   "title": "FRVO Investors Have Opportunity to Lead Fervo Energy Company Securities Fraud Lawsuit with SBS Law",
+   "publishedDate": "2026-12-10T01:02:00-06:00",
+   "securities": [
+    {
+     "name": "Fervo Energy Co Class A",
+     "performanceID": "0P0002PKBX",
+     "securityID": "0P0002PKBX",
+     "masterPortfolioID": null,
+     "fundID": null,
+     "ticker": "FRVO",
+     "exchange": "XNAS",
+     "exchangeCountry": "USA",
+     "investmentType": "EQ",
+     "cusip": "31556C106",
+     "isin": "US31556C1062"
+    }
+   ],
+   "websiteURL": "/news/pr-newswire/20261210la16771/frvo-investors-have-opportunity-to-lead-fervo-energy-company-securities-fraud-lawsuit-with-sbs-law"
+  },
+  {
+   "id": "20261210cn16841",
+   "sourceId": "pr-newswire",
+   "sourceName": "PR Newswire",
+   "providerName": "PR Newswire",
+   "title": "Envision Energy Nears 1 GW of Grid-Connected Wind Capacity in Egypt, Advancing the Region's Future Energy Systems",
+   "publishedDate": "2026-12-10T01:00:00-06:00",
+   "securities": [],
+   "websiteURL": "/news/pr-newswire/20261210cn16841/envision-energy-nears-1-gw-of-grid-connected-wind-capacity-in-egypt-advancing-the-regions-future-energy-systems"
+  },
+  {
+   "id": "20261210la16078",
+   "sourceId": "pr-newswire",
+   "sourceName": "PR Newswire",
+   "providerName": "PR Newswire",
+   "title": "Zurich Insurance Switzerland Advances Digital P&C Transformation with Guidewire Cloud",
+   "publishedDate": "2026-12-10T01:00:00-06:00",
+   "securities": [
+    {
+     "name": "Guidewire Software Inc",
+     "performanceID": "0P0000V3TZ",
+     "securityID": "0P0000V3TZ",
+     "masterPortfolioID": null,
+     "fundID": null,
+     "ticker": "GWRE",
+     "exchange": "XNYS",
+     "exchangeCountry": "USA",
+     "investmentType": "EQ",
+     "cusip": "40171V100",
+     "isin": "US40171V1008"
+    }
+   ],
+   "websiteURL": "/news/pr-newswire/20261210la16078/zurich-insurance-switzerland-advances-digital-pc-transformation-with-guidewire-cloud"
+  },
+  {
+   "id": "20261210ln11568",
+   "sourceId": "pr-newswire",
+   "sourceName": "PR Newswire",
+   "providerName": "PR Newswire",
+   "title": "Islamic University of Madinah Records Largest Gain in Saudi Arabia and Second-Largest in the Arab World in QS Arab Region University Rankings 2027",
+   "publishedDate": "2026-12-10T01:00:00-06:00",
+   "securities": [],
+   "websiteURL": "/news/pr-newswire/20261210ln11568/islamic-university-of-madinah-records-largest-gain-in-saudi-arabia-and-second-largest-in-the-arab-world-in-qs-arab-region-university-rankings-2027"
+  },
+  {
+   "id": "20261209527874",
+   "sourceId": "business-wire",
+   "sourceName": "Business Wire",
+   "providerName": "Business Wire",
+   "title": "lemlist, the Self-funded Sales Platform Behind Some of the Fastest-growing AI Companies, Completes $90M Secondary Transaction Led by Noteus Partners",
+   "publishedDate": "2026-12-10T01:00:00-06:00",
+   "securities": [],
+   "websiteURL": "/news/business-wire/20261209527874/lemlist-the-self-funded-sales-platform-behind-some-of-the-fastest-growing-ai-companies-completes-90m-secondary-transaction-led-by-noteus-partners"
+  },
+  {
+   "id": "20261210hk16681",
+   "sourceId": "pr-newswire",
+   "sourceName": "PR Newswire",
+   "providerName": "PR Newswire",
+   "title": "Distiller Kirishima Shuzo Launches Fruity Craft Gin Based on Traditional Japanese Spirit \"Shochu\" Made from Sweet Potatoes",
+   "publishedDate": "2026-12-10T01:00:00-06:00",
+   "securities": [],
+   "websiteURL": "/news/pr-newswire/20261210hk16681/distiller-kirishima-shuzo-launches-fruity-craft-gin-based-on-traditional-japanese-spirit-shochu-made-from-sweet-potatoes"
+  },
+  {
+   "id": "20261210cn16691",
+   "sourceId": "pr-newswire",
+   "sourceName": "PR Newswire",
+   "providerName": "PR Newswire",
+   "title": "Youdao 2026 Annual General Meeting of Shareholders",
+   "publishedDate": "2026-12-10T01:00:00-06:00",
+   "securities": [
+    {
+     "name": "Youdao Inc ADR",
+     "performanceID": "0P0001ILD1",
+     "securityID": "0P0001ILD1",
+     "masterPortfolioID": null,
+     "fundID": null,
+     "ticker": "DAO",
+     "exchange": "XNYS",
+     "exchangeCountry": "USA",
+     "investmentType": "EQ",
+     "cusip": "98741T104",
+     "isin": "US98741T1043"
+    }
+   ],
+   "websiteURL": "/news/pr-newswire/20261210cn16691/youdao-2026-annual-general-meeting-of-shareholders"
+  },
+  {
+   "id": "1552008msn",
+   "sourceId": "accesswire",
+   "sourceName": "ACCESS Newswire",
+   "providerName": "ACCESS Newswire",
+   "title": "Guardian Metal Resources PLC - Right of First Refusal Renewed",
+   "publishedDate": "2026-12-10T01:00:00-06:00",
+   "securities": [
+    {
+     "name": "Guardian Metal Resources PLC ADR",
+     "performanceID": "0P0002CJ7W",
+     "securityID": "0P0002CJ7W",
+     "masterPortfolioID": null,
+     "fundID": null,
+     "ticker": "GMTL",
+     "exchange": "XASE",
+     "exchangeCountry": "USA",
+     "investmentType": "EQ",
+     "cusip": "401382106",
+     "isin": "US4013821065"
+    }
+   ],
+   "websiteURL": "/news/accesswire/1552008msn/guardian-metal-resources-plc-right-of-first-refusal-renewed"
+  },
+  {
+   "id": "1552014msn",
+   "sourceId": "accesswire",
+   "sourceName": "ACCESS Newswire",
+   "providerName": "ACCESS Newswire",
+   "title": "Valeura Announces 2027 Guidance",
+   "publishedDate": "2026-12-10T01:00:00-06:00",
+   "securities": [],
+   "websiteURL": "/news/accesswire/1552014msn/valeura-announces-2027-guidance"
+  },
+  {
+   "id": "1552015msn",
+   "sourceId": "accesswire",
+   "sourceName": "ACCESS Newswire",
+   "providerName": "ACCESS Newswire",
+   "title": "Eco (Atlantic) Oil and Gas Ltd. Announces 3D Seismic Acquisition on Namibian Licences",
+   "publishedDate": "2026-12-10T01:00:00-06:00",
+   "securities": [],
+   "websiteURL": "/news/accesswire/1552015msn/eco-atlantic-oil-and-gas-ltd-announces-3d-seismic-acquisition-on-namibian-licences"
+  },
+  {
+   "id": "1552007msn",
+   "sourceId": "accesswire",
+   "sourceName": "ACCESS Newswire",
+   "providerName": "ACCESS Newswire",
+   "title": "InterContinental Hotels Group PLC Announces Transaction in Own Shares - December 10",
+   "publishedDate": "2026-12-10T01:00:00-06:00",
+   "securities": [
+    {
+     "name": "InterContinental Hotels Group PLC ADR",
+     "performanceID": "0P000002XU",
+     "securityID": "0P000002XU",
+     "masterPortfolioID": null,
+     "fundID": null,
+     "ticker": "IHG",
+     "exchange": "XNYS",
+     "exchangeCountry": "USA",
+     "investmentType": "EQ",
+     "cusip": "45857P806",
+     "isin": "US45857P8068"
+    },
+    {
+     "name": "InterContinental Hotels Group PLC",
+     "performanceID": "0P0000JKZ8",
+     "securityID": "0P0000JKZ8",
+     "masterPortfolioID": null,
+     "fundID": null,
+     "ticker": "ICHGF",
+     "exchange": "OTCM",
+     "exchangeCountry": "USA",
+     "investmentType": "EQ",
+     "cusip": null,
+     "isin": "GB00BHJYC057"
+    }
+   ],
+   "websiteURL": "/news/accesswire/1552007msn/intercontinental-hotels-group-plc-announces-transaction-in-own-shares-december-10"
+  },
+  {
+   "id": "20261210hs16856",
+   "sourceId": "pr-newswire",
+   "sourceName": "PR Newswire",
+   "providerName": "PR Newswire",
+   "title": "Skanska divests an office building in Copenhagen, Denmark for DKK 710M, about SEK 1.1 billion",
+   "publishedDate": "2026-12-10T00:58:00-06:00",
+   "securities": [],
+   "websiteURL": "/news/pr-newswire/20261210hs16856/skanska-divests-an-office-building-in-copenhagen-denmark-for-dkk-710m-about-sek-11-billion"
+  },
+  {
+   "id": "202612101139",
+   "sourceId": "dow-jones",
+   "sourceName": "Global News Select",
+   "providerName": "Dow Jones",
+   "title": "Munich Re Expects Net Profit to Fall Next Year",
+   "publishedDate": "2026-12-10T00:58:00-06:00",
+   "securities": [],
+   "websiteURL": "/news/dow-jones/202612101139/munich-re-expects-net-profit-to-fall-next-year"
+  },
+  {
+   "id": "20261210io16844",
+   "sourceId": "pr-newswire",
+   "sourceName": "PR Newswire",
+   "providerName": "PR Newswire",
+   "title": "MindMaze Therapeutics Expands Its U.S. Partner Network with Neurosuite",
+   "publishedDate": "2026-12-10T00:42:00-06:00",
+   "securities": [],
+   "websiteURL": "/news/pr-newswire/20261210io16844/mindmaze-therapeutics-expands-its-us-partner-network-with-neurosuite"
+  },
+  {
+   "id": "9893497",
+   "sourceId": "globe-newswire",
+   "sourceName": "GlobeNewswire",
+   "providerName": "GlobeNewswire",
+   "title": "EHang to Report Third Quarter 2026 Unaudited Financial Results on Tuesday, December 15, 2026",
+   "publishedDate": "2026-12-10T00:33:45-06:00",
+   "securities": [],
+   "websiteURL": "/news/globe-newswire/9893497/ehang-to-report-third-quarter-2026-unaudited-financial-results-on-tuesday-december-15-2026"
+  },
+  {
+   "id": "20261210476",
+   "sourceId": "dow-jones",
+   "sourceName": "Global News Select",
+   "providerName": "Dow Jones",
+   "title": "Dow Jones Top Company Headlines at 1 AM ET: A JPMorgan Veteran Who Clashed With Dimon Is Leaving With a $115 Million Bonus | Mamdani ...",
+   "publishedDate": "2026-12-10T00:15:00-06:00",
+   "securities": [],
+   "websiteURL": "/news/dow-jones/20261210476/dow-jones-top-company-headlines-at-1-am-et-a-jpmorgan-veteran-who-clashed-with-dimon-is-leaving-with-a-115-million-bonus-mamdani"
+  },
+  {
+   "id": "20261210477",
+   "sourceId": "dow-jones",
+   "sourceName": "Global News Select",
+   "providerName": "Dow Jones",
+   "title": "Dow Jones Top Markets Headlines at 1 AM ET: Asian Stock Markets Rise Post-Fed as AI Gains | The ...",
+   "publishedDate": "2026-12-10T00:15:00-06:00",
+   "securities": [],
+   "websiteURL": "/news/dow-jones/20261210477/dow-jones-top-markets-headlines-at-1-am-et-asian-stock-markets-rise-post-fed-as-ai-gains-the"
+  },
+  {
+   "id": "20261210281",
+   "sourceId": "dow-jones",
+   "sourceName": "Global News Select",
+   "providerName": "Dow Jones",
+   "title": "Asian Stock Markets Rise Tentatively Post-Fed as AI Gains — Update",
+   "publishedDate": "2026-12-10T00:06:00-06:00",
+   "securities": [
+    {
+     "name": "NVIDIA Corp",
+     "performanceID": "0P000003RE",
+     "securityID": "0P000003RE",
+     "masterPortfolioID": null,
+     "fundID": null,
+     "ticker": "NVDA",
+     "exchange": "XNAS",
+     "exchangeCountry": "USA",
+     "investmentType": "EQ",
+     "cusip": "67066G104",
+     "isin": "US67066G1040"
+    }
+   ],
+   "websiteURL": "/news/dow-jones/20261210281/asian-stock-markets-rise-tentatively-post-fed-as-ai-gains-update"
+  },
+  {
+   "id": "9893492",
+   "sourceId": "globe-newswire",
+   "sourceName": "GlobeNewswire",
+   "providerName": "GlobeNewswire",
+   "title": "American Fusion™ Inc. (OTCQB: AMFN) Announces Completion of Highly Positive Independent Third-Party Technology Review of Its Texatron™ Fusion Engine™",
+   "publishedDate": "2026-12-10T00:04:56-06:00",
+   "securities": [],
+   "websiteURL": "/news/globe-newswire/9893492/american-fusion-inc-otcqb-amfn-announces-completion-of-highly-positive-independent-third-party-technology-review-of-its-texatron-fusion-engine"
+  },
+  {
+   "id": "9893177",
+   "sourceId": "globe-newswire",
+   "sourceName": "GlobeNewswire",
+   "providerName": "GlobeNewswire",
+   "title": "Molecular Partners Launches Pentrix Bio to Advance MP0533 in Acute Myeloid Leukemia",
+   "publishedDate": "2026-12-10T00:00:00-06:00",
+   "securities": [
+    {
+     "name": "Molecular Partners AG ADR",
+     "performanceID": "0P0001MO40",
+     "securityID": "0P0001MO40",
+     "masterPortfolioID": null,
+     "fundID": null,
+     "ticker": "MOLN",
+     "exchange": "XNAS",
+     "exchangeCountry": "USA",
+     "investmentType": "EQ",
+     "cusip": "60853G106",
+     "isin": "US60853G1067"
+    }
+   ],
+   "websiteURL": "/news/globe-newswire/9893177/molecular-partners-launches-pentrix-bio-to-advance-mp0533-in-acute-myeloid-leukemia"
+  },
+  {
+   "id": "9893470",
+   "sourceId": "globe-newswire",
+   "sourceName": "GlobeNewswire",
+   "providerName": "GlobeNewswire",
+   "title": "DSC Holdings to Participate in Water Tower Research Fireside Chat on Thursday, December 10, 2026",
+   "publishedDate": "2026-12-10T00:00:00-06:00",
+   "securities": [],
+   "websiteURL": "/news/globe-newswire/9893470/dsc-holdings-to-participate-in-water-tower-research-fireside-chat-on-thursday-december-10-2026"
+  },
+  {
+   "id": "20261210cg16641",
+   "sourceId": "pr-newswire",
+   "sourceName": "PR Newswire",
+   "providerName": "PR Newswire",
+   "title": "Permag™ Opens New European Manufacturing and Engineering Design Center in Germany",
+   "publishedDate": "2026-12-10T00:00:00-06:00",
+   "securities": [],
+   "websiteURL": "/news/pr-newswire/20261210cg16641/permag-opens-new-european-manufacturing-and-engineering-design-center-in-germany"
+  },
+  {
+   "id": "20261210la16406",
+   "sourceId": "pr-newswire",
+   "sourceName": "PR Newswire",
+   "providerName": "PR Newswire",
+   "title": "Frontgrade Gaisler's GR716A Microcontroller Achieves TRL 9 Through OrbFIX In-Orbit Validation",
+   "publishedDate": "2026-12-10T00:00:00-06:00",
+   "securities": [],
+   "websiteURL": "/news/pr-newswire/20261210la16406/frontgrade-gaislers-gr716a-microcontroller-achieves-trl-9-through-orbfix-in-orbit-validation"
+  },
+  {
+   "id": "20261210123",
+   "sourceId": "dow-jones",
+   "sourceName": "Global News Select",
+   "providerName": "Dow Jones",
+   "title": "Australia's NextDC Open to Takeover as Digital Realty, Goodman Build Stake — 2nd Update",
+   "publishedDate": "2026-12-09T23:47:00-06:00",
+   "securities": [
+    {
+     "name": "Goodman Group",
+     "performanceID": "0P0000VOLK",
+     "securityID": "0P0000VOLK",
+     "masterPortfolioID": null,
+     "fundID": null,
+     "ticker": "GMGSF",
+     "exchange": "OTCM",
+     "exchangeCountry": "USA",
+     "investmentType": "EQ",
+     "cusip": null,
+     "isin": "AU000000GMG2"
+    },
+    {
+     "name": "Nextdc Ltd",
+     "performanceID": "0P00018PKS",
+     "securityID": "0P00018PKS",
+     "masterPortfolioID": null,
+     "fundID": null,
+     "ticker": "NXDCF",
+     "exchange": "OTCM",
+     "exchangeCountry": "USA",
+     "investmentType": "EQ",
+     "cusip": null,
+     "isin": "AU000000NXT8"
+    },
+    {
+     "name": "Digital Realty Trust Inc",
+     "performanceID": "0P000001Q1",
+     "securityID": "0P000001Q1",
+     "masterPortfolioID": null,
+     "fundID": null,
+     "ticker": "DLR",
+     "exchange": "XNYS",
+     "exchangeCountry": "USA",
+     "investmentType": "EQ",
+     "cusip": "253868103",
+     "isin": "US2538681030"
+    }
+   ],
+   "websiteURL": "/news/dow-jones/20261210123/australias-nextdc-open-to-takeover-as-digital-realty-goodman-build-stake-2nd-update"
+  },
+  {
+   "id": "20261210cn16788",
+   "sourceId": "pr-newswire",
+   "sourceName": "PR Newswire",
+   "providerName": "PR Newswire",
+   "title": "AutoFlight Unveils V5000 Matrix 1+9-Seat Passenger eVTOL at Airshow China 2026",
+   "publishedDate": "2026-12-09T23:47:00-06:00",
+   "securities": [],
+   "websiteURL": "/news/pr-newswire/20261210cn16788/autoflight-unveils-v5000-matrix-19-seat-passenger-evtol-at-airshow-china-2026"
+  },
+  {
+   "id": "9893482",
+   "sourceId": "globe-newswire",
+   "sourceName": "GlobeNewswire",
+   "providerName": "GlobeNewswire",
+   "title": "Hapbee Announces Next Stage: Letter of Intent with Naked Revival to Launch Naked Energy, Bringing the World's First Healthy Clothing to Market",
+   "publishedDate": "2026-12-09T23:29:58-06:00",
+   "securities": [],
+   "websiteURL": "/news/globe-newswire/9893482/hapbee-announces-next-stage-letter-of-intent-with-naked-revival-to-launch-naked-energy-bringing-the-worlds-first-healthy-clothing-to-market"
+  },
+  {
+   "id": "2026121033",
+   "sourceId": "dow-jones",
+   "sourceName": "Global News Select",
+   "providerName": "Dow Jones",
+   "title": "Chinese Chip-Equipment Makers Rally on Proposed U.S. Export Restrictions",
+   "publishedDate": "2026-12-09T23:19:00-06:00",
+   "securities": [],
+   "websiteURL": "/news/dow-jones/2026121033/chinese-chip-equipment-makers-rally-on-proposed-us-export-restrictions"
+  },
+  {
+   "id": "2026121020",
+   "sourceId": "dow-jones",
+   "sourceName": "Global News Select",
+   "providerName": "Dow Jones",
+   "title": "Dow Jones Top Financial Services Headlines at 12 AM ET: Fed Hikes Rates Again and Signals More Increases Are Likely | Apollo ...",
+   "publishedDate": "2026-12-09T23:15:00-06:00",
+   "securities": [],
+   "websiteURL": "/news/dow-jones/2026121020/dow-jones-top-financial-services-headlines-at-12-am-et-fed-hikes-rates-again-and-signals-more-increases-are-likely-apollo"
+  },
+  {
+   "id": "2026121021",
+   "sourceId": "dow-jones",
+   "sourceName": "Global News Select",
+   "providerName": "Dow Jones",
+   "title": "Dow Jones Top Energy Headlines at 12 AM ET: Oil Little Changed Amid Gulf Shipping Risks and Rising Stocks | Qatar ...",
+   "publishedDate": "2026-12-09T23:15:00-06:00",
+   "securities": [],
+   "websiteURL": "/news/dow-jones/2026121021/dow-jones-top-energy-headlines-at-12-am-et-oil-little-changed-amid-gulf-shipping-risks-and-rising-stocks-qatar"
+  },
+  {
+   "id": "2026121026",
+   "sourceId": "dow-jones",
+   "sourceName": "Global News Select",
+   "providerName": "Dow Jones",
+   "title": "European Morning Briefing: Fed Signals More Hikes to Come; U.S. CPI Awaited",
+   "publishedDate": "2026-12-09T23:15:00-06:00",
+   "securities": [],
+   "websiteURL": "/news/dow-jones/2026121026/european-morning-briefing-fed-signals-more-hikes-to-come-us-cpi-awaited"
+  },
+  {
+   "id": "20261210cn16711",
+   "sourceId": "pr-newswire",
+   "sourceName": "PR Newswire",
+   "providerName": "PR Newswire",
+   "title": "MAISEAT Named Official Ticketing Platform for 41st Golden Disc Awards, with Tickets Going on Sale Dec. 10",
+   "publishedDate": "2026-12-09T23:05:00-06:00",
+   "securities": [],
+   "websiteURL": "/news/pr-newswire/20261210cn16711/maiseat-named-official-ticketing-platform-for-41st-golden-disc-awards-with-tickets-going-on-sale-dec-10"
+  },
+  {
+   "id": "20261209057012",
+   "sourceId": "business-wire",
+   "sourceName": "Business Wire",
+   "providerName": "Business Wire",
+   "title": "e.l.f. Cosmetics’ Partnership with Wonder Women of Wrestling Foundation Brings Varsity Girls Tournament to Biggest Arena Yet",
+   "publishedDate": "2026-12-09T23:01:00-06:00",
+   "securities": [
+    {
+     "name": "e.l.f. Beauty Inc",
+     "performanceID": "0P00018NVI",
+     "securityID": "0P00018NVI",
+     "masterPortfolioID": null,
+     "fundID": null,
+     "ticker": "ELF",
+     "exchange": "XNYS",
+     "exchangeCountry": "USA",
+     "investmentType": "EQ",
+     "cusip": "26856L103",
+     "isin": "US26856L1035"
+    }
+   ],
+   "websiteURL": "/news/business-wire/20261209057012/elf-cosmetics-partnership-with-wonder-women-of-wrestling-foundation-brings-varsity-girls-tournament-to-biggest-arena-yet"
+  },
+  {
+   "id": "20261210dc16407",
+   "sourceId": "pr-newswire",
+   "sourceName": "PR Newswire",
+   "providerName": "PR Newswire",
+   "title": "New Global Data Finds Growing Strong Support for Climate Action Ahead of G20 Miami",
+   "publishedDate": "2026-12-09T23:01:00-06:00",
+   "securities": [],
+   "websiteURL": "/news/pr-newswire/20261210dc16407/new-global-data-finds-growing-strong-support-for-climate-action-ahead-of-g20-miami"
+  },
+  {
+   "id": "20261210da16369",
+   "sourceId": "pr-newswire",
+   "sourceName": "PR Newswire",
+   "providerName": "PR Newswire",
+   "title": "Silicon Labs and Antmicro Enable Virtual Hardware to Accelerate Software Development, Network Testing, and AI Agent Workflows",
+   "publishedDate": "2026-12-09T23:01:00-06:00",
+   "securities": [
+    {
+     "name": "Silicon Laboratories Inc",
+     "performanceID": "0P000004Y9",
+     "securityID": "0P000004Y9",
+     "masterPortfolioID": null,
+     "fundID": null,
+     "ticker": "SLAB",
+     "exchange": "XNAS",
+     "exchangeCountry": "USA",
+     "investmentType": "EQ",
+     "cusip": "826919102",
+     "isin": "US8269191024"
+    }
+   ],
+   "websiteURL": "/news/pr-newswire/20261210da16369/silicon-labs-and-antmicro-enable-virtual-hardware-to-accelerate-software-development-network-testing-and-ai-agent-workflows"
+  },
+  {
+   "id": "20261209536079",
+   "sourceId": "business-wire",
+   "sourceName": "Business Wire",
+   "providerName": "Business Wire",
+   "title": "Cooler Master & Aleria Announce Strategic Partnership for Data Center Cooling Infrastructure",
+   "publishedDate": "2026-12-09T23:00:00-06:00",
+   "securities": [],
+   "websiteURL": "/news/business-wire/20261209536079/cooler-master-aleria-announce-strategic-partnership-for-data-center-cooling-infrastructure"
+  },
+  {
+   "id": "20261210hk16676",
+   "sourceId": "pr-newswire",
+   "sourceName": "PR Newswire",
+   "providerName": "PR Newswire",
+   "title": "Daicel to Expand LCP Polymer Production Capacity at Kaohsiung Plant in Taiwan",
+   "publishedDate": "2026-12-09T23:00:00-06:00",
+   "securities": [],
+   "websiteURL": "/news/pr-newswire/20261210hk16676/daicel-to-expand-lcp-polymer-production-capacity-at-kaohsiung-plant-in-taiwan"
+  },
+  {
+   "id": "20261210ny16374",
+   "sourceId": "pr-newswire",
+   "sourceName": "PR Newswire",
+   "providerName": "PR Newswire",
+   "title": "Beebop Raises $20M Led by Left Lane Capital to Speed Up Grid Connections and Lower Energy Bills",
+   "publishedDate": "2026-12-09T23:00:00-06:00",
+   "securities": [],
+   "websiteURL": "/news/pr-newswire/20261210ny16374/beebop-raises-20m-led-by-left-lane-capital-to-speed-up-grid-connections-and-lower-energy-bills"
+  },
+  {
+   "id": "2026120910761",
+   "sourceId": "dow-jones",
+   "sourceName": "Global News Select",
+   "providerName": "Dow Jones",
+   "title": "Nscale Pauses Anthropic Data Center Project Amid Cash Crunch",
+   "publishedDate": "2026-12-09T22:37:00-06:00",
+   "securities": [
+    {
+     "name": "Anthropic, PBC Ordinary Shares - Class A",
+     "performanceID": "0P00035T2Z",
+     "securityID": "0P00035T2Z",
+     "masterPortfolioID": null,
+     "fundID": null,
+     "ticker": "ANT",
+     "exchange": "XNAS",
+     "exchangeCountry": "USA",
+     "investmentType": "EQ",
+     "cusip": "03703U107",
+     "isin": "US03703U1079"
+    }
+   ],
+   "websiteURL": "/news/dow-jones/2026120910761/nscale-pauses-anthropic-data-center-project-amid-cash-crunch"
+  },
+  {
+   "id": "2026120910753",
+   "sourceId": "dow-jones",
+   "sourceName": "Global News Select",
+   "providerName": "Dow Jones",
+   "title": "Coal Magnate Named Preferred Bidder for Troubled Australian Steelworks",
+   "publishedDate": "2026-12-09T22:31:00-06:00",
+   "securities": [],
+   "websiteURL": "/news/dow-jones/2026120910753/coal-magnate-named-preferred-bidder-for-troubled-australian-steelworks"
+  },
+  {
+   "id": "2026120910749",
+   "sourceId": "dow-jones",
+   "sourceName": "Global News Select",
+   "providerName": "Dow Jones",
+   "title": "Honda Motor Names Mahito Shikama, 49, as New Chief — Update",
+   "publishedDate": "2026-12-09T22:30:00-06:00",
+   "securities": [
+    {
+     "name": "Honda Motor Co Ltd",
+     "performanceID": "0P0000BWAB",
+     "securityID": "0P0000BWAB",
+     "masterPortfolioID": null,
+     "fundID": null,
+     "ticker": "HNDAF",
+     "exchange": "OTCM",
+     "exchangeCountry": "USA",
+     "investmentType": "EQ",
+     "cusip": null,
+     "isin": "JP3854600008"
+    },
+    {
+     "name": "Honda Motor Co Ltd ADR",
+     "performanceID": "0P000002PB",
+     "securityID": "0P000002PB",
+     "masterPortfolioID": null,
+     "fundID": null,
+     "ticker": "HMC",
+     "exchange": "XNYS",
+     "exchangeCountry": "USA",
+     "investmentType": "EQ",
+     "cusip": "438128308",
+     "isin": "US4381283088"
+    }
+   ],
+   "websiteURL": "/news/dow-jones/2026120910749/honda-motor-names-mahito-shikama-49-as-new-chief-update"
+  },
+  {
+   "id": "2026120910711",
+   "sourceId": "dow-jones",
+   "sourceName": "Global News Select",
+   "providerName": "Dow Jones",
+   "title": "Dow Jones Top Company Headlines at 11 PM ET: Nvidia Cuts Jensen Huang's Pay to $1 and Discloses New Legal Challenges | JetBlue ...",
+   "publishedDate": "2026-12-09T22:15:00-06:00",
+   "securities": [],
+   "websiteURL": "/news/dow-jones/2026120910711/dow-jones-top-company-headlines-at-11-pm-et-nvidia-cuts-jensen-huangs-pay-to-1-and-discloses-new-legal-challenges-jetblue"
+  },
+  {
+   "id": "2026120910712",
+   "sourceId": "dow-jones",
+   "sourceName": "Global News Select",
+   "providerName": "Dow Jones",
+   "title": "Dow Jones Top Markets Headlines at 11 PM ET: Asian Stock Markets Rise Post-Fed as AI Gains | The ...",
+   "publishedDate": "2026-12-09T22:15:00-06:00",
+   "securities": [],
+   "websiteURL": "/news/dow-jones/2026120910712/dow-jones-top-markets-headlines-at-11-pm-et-asian-stock-markets-rise-post-fed-as-ai-gains-the"
+  },
+  {
+   "id": "20261209hk12439",
+   "sourceId": "pr-newswire",
+   "sourceName": "PR Newswire",
+   "providerName": "PR Newswire",
+   "title": "THE LAGUNA BALI CELEBRATES 35 YEARS AS AN ICONIC DESTINATION",
+   "publishedDate": "2026-12-09T22:00:00-06:00",
+   "securities": [],
+   "websiteURL": "/news/pr-newswire/20261209hk12439/the-laguna-bali-celebrates-35-years-as-an-iconic-destination"
+  },
+  {
+   "id": "20261209cn14665",
+   "sourceId": "pr-newswire",
+   "sourceName": "PR Newswire",
+   "providerName": "PR Newswire",
+   "title": "HUAWEI Service Month 2026 Kicks Off",
+   "publishedDate": "2026-12-09T22:00:00-06:00",
+   "securities": [],
+   "websiteURL": "/news/pr-newswire/20261209cn14665/huawei-service-month-2026-kicks-off"
+  },
+  {
+   "id": "20261209cl15604",
+   "sourceId": "pr-newswire",
+   "sourceName": "PR Newswire",
+   "providerName": "PR Newswire",
+   "title": "DDB Capital Identifies 55-Plus Housing as a Key Investment Theme for 2027",
+   "publishedDate": "2026-12-09T21:39:00-06:00",
+   "securities": [],
+   "websiteURL": "/news/pr-newswire/20261209cl15604/ddb-capital-identifies-55-plus-housing-as-a-key-investment-theme-for-2027"
+  }
+ ],
+ "pageMeta": {},
+ "components": {}
+}

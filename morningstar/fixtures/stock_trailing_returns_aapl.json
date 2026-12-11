@@ -1,0 +1,75 @@
+{
+ "returnDate": "2026-12-09T06:00:00.000",
+ "trailingTotalReturnsList": [
+  {
+   "name": "AAPL",
+   "trailing1DayReturn": "-0.50275",
+   "trailing1WeekReturn": "0.37612",
+   "trailing1MonthReturn": "0.52753",
+   "trailing3MonthReturn": "11.79679",
+   "trailing6MonthReturn": "21.42833",
+   "trailingYearToDateReturn": "29.97131",
+   "trailing1YearReturn": "27.47673",
+   "trailing3YearReturn": "21.99776",
+   "trailing5YearReturn": "15.39798",
+   "trailing10YearReturn": "28.90863",
+   "trailing15YearReturn": "24.20562"
+  },
+  {
+   "name": "Consumer Electronics",
+   "trailing1DayReturn": "0.00000",
+   "trailing1WeekReturn": "4.01952",
+   "trailing1MonthReturn": "4.39464",
+   "trailing3MonthReturn": "9.13955",
+   "trailing6MonthReturn": "26.14557",
+   "trailingYearToDateReturn": "28.27125",
+   "trailing1YearReturn": "28.61616",
+   "trailing3YearReturn": "27.36405",
+   "trailing5YearReturn": "18.34655",
+   "trailing10YearReturn": "28.76325",
+   "trailing15YearReturn": "24.30882"
+  },
+  {
+   "name": "Morningstar US Market TR USD",
+   "trailing1DayReturn": "0.05332",
+   "trailing1WeekReturn": "-1.78806",
+   "trailing1MonthReturn": "-3.541",
+   "trailing3MonthReturn": "-4.58487",
+   "trailing6MonthReturn": "-1.17426",
+   "trailingYearToDateReturn": "7.39337",
+   "trailing1YearReturn": "7.43141",
+   "trailing3YearReturn": "17.60781",
+   "trailing5YearReturn": "10.19483",
+   "trailing10YearReturn": "13.76285",
+   "trailing15YearReturn": "14.13463"
+  },
+  {
+   "name": "+/-Consumer Electronics",
+   "trailing1DayReturn": "-0.50275",
+   "trailing1WeekReturn": "-3.64340",
+   "trailing1MonthReturn": "-3.86711",
+   "trailing3MonthReturn": "2.65724",
+   "trailing6MonthReturn": "-4.71724",
+   "trailingYearToDateReturn": "1.70006",
+   "trailing1YearReturn": "-1.13943",
+   "trailing3YearReturn": "-5.36629",
+   "trailing5YearReturn": "-2.94857",
+   "trailing10YearReturn": "0.14538",
+   "trailing15YearReturn": "-0.10320"
+  },
+  {
+   "name": "+/-Morningstar US Market TR USD",
+   "trailing1DayReturn": "-0.55607",
+   "trailing1WeekReturn": "2.16418",
+   "trailing1MonthReturn": "4.06853",
+   "trailing3MonthReturn": "16.38166",
+   "trailing6MonthReturn": "22.60259",
+   "trailingYearToDateReturn": "22.57794",
+   "trailing1YearReturn": "20.04532",
+   "trailing3YearReturn": "4.38995",
+   "trailing5YearReturn": "5.20315",
+   "trailing10YearReturn": "15.14578",
+   "trailing15YearReturn": "10.07099"
+  }
+ ]
+}

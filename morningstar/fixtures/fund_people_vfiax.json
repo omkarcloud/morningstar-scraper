@@ -1,0 +1,114 @@
+{
+ "inceptionDate": "2000-11-13T06:00:00.000",
+ "averageManagerTenure": 4.75,
+ "longestManagerTenure": 9.08,
+ "advisorType": "Vanguard Group, Inc. (via Vanguard Capital Mgmt)",
+ "subadvised": "0",
+ "managerCount": 3,
+ "womenOnTeams": 33.15,
+ "advisorList": [
+  {
+   "advisorId": "0C00015RYO",
+   "advisorDisplayName": "Vanguard Group, Inc. (via Vanguard Capital Mgmt)",
+   "regionId": null,
+   "languageId": null,
+   "subAdvisorId": null,
+   "subAdvisorName": null
+  }
+ ],
+ "subAdvisorList": [],
+ "currentManagerList": [
+  {
+   "personId": "182724",
+   "familyName": "Louie",
+   "middleName": null,
+   "givenName": "Michelle",
+   "startDate": "2017-11-30T06:00:00.000",
+   "ownershipLevelId": "1",
+   "endDate": null,
+   "gender": "female",
+   "genderSourceType": "derived"
+  },
+  {
+   "personId": "205451",
+   "familyName": "Birkett",
+   "middleName": null,
+   "givenName": "Nick",
+   "startDate": "2023-08-04T05:00:00.000",
+   "ownershipLevelId": "1",
+   "endDate": null,
+   "gender": "male",
+   "genderSourceType": "derived"
+  },
+  {
+   "personId": "213548",
+   "familyName": "Denis",
+   "middleName": null,
+   "givenName": "Aurélie",
+   "startDate": "2025-02-18T06:00:00.000",
+   "ownershipLevelId": "3",
+   "endDate": null,
+   "gender": "female",
+   "genderSourceType": "reported"
+  }
+ ],
+ "pastManagerList": [
+  {
+   "personId": "1597",
+   "familyName": "Sauter",
+   "middleName": "U.",
+   "givenName": "George",
+   "startDate": "1987-10-05T05:00:00.000",
+   "ownershipLevelId": null,
+   "endDate": "2005-04-29T05:00:00.000",
+   "gender": "male",
+   "genderSourceType": "reported"
+  },
+  {
+   "personId": "98960",
+   "familyName": "Buek",
+   "middleName": "H.",
+   "givenName": "Michael",
+   "startDate": "1991-12-31T06:00:00.000",
+   "ownershipLevelId": "5",
+   "endDate": "2016-04-27T05:00:00.000",
+   "gender": "male",
+   "genderSourceType": "reported"
+  },
+  {
+   "personId": "98672",
+   "familyName": "Butler",
+   "middleName": "M.",
+   "givenName": "Donald",
+   "startDate": "2016-04-27T05:00:00.000",
+   "ownershipLevelId": "1",
+   "endDate": "2023-12-21T06:00:00.000",
+   "gender": "male",
+   "genderSourceType": "reported"
+  },
+  {
+   "personId": "181967",
+   "familyName": "Geiger",
+   "middleName": "E.",
+   "givenName": "Scott",
+   "startDate": "2016-04-27T05:00:00.000",
+   "ownershipLevelId": "1",
+   "endDate": "2017-11-30T06:00:00.000",
+   "gender": "male",
+   "genderSourceType": "derived"
+  },
+  {
+   "personId": "209412",
+   "familyName": "Choi",
+   "middleName": null,
+   "givenName": "Aaron",
+   "startDate": "2023-08-04T05:00:00.000",
+   "ownershipLevelId": "5",
+   "endDate": "2025-06-18T05:00:00.000",
+   "gender": "male",
+   "genderSourceType": "derived"
+  }
+ ],
+ "lastTurnoverRatio": 0.02,
+ "longestTenureStartDate": "2017-11-30"
+}
